@@ -1173,5 +1173,395 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "gamma"
+  },
+  {
+    "id": "031-spectrum-bevel",
+    "number": 31,
+    "name": "Spectrum bevel",
+    "category": "Gradient & Mesh",
+    "author": "Spacious74",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_horrible-horse-4.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_horrible-horse-4.html",
+        "sha256": "53963c4c1424d8174f315afd863e85a787d4828e801e773bb8c31d049d4e01d8"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Ordinary rainbow frame has little character beyond color",
+    "improvements": [
+      "Alternating bevel geometry",
+      "Localized gradient mesh appears beneath label",
+      "Depth and controlled highlight"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "minimalist, gradient, button, hover, dark, gradients, border, click effect "
+  },
+  {
+    "id": "032-lilac-slipstream",
+    "number": 32,
+    "name": "Lilac slipstream",
+    "category": "Gradient & Mesh",
+    "author": "deepak16375",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/deepak16375_ugly-crab-3.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/deepak16375_ugly-crab-3.html",
+        "sha256": "be57cbadc3d54c3f54c485e20a027b4443b08a392cef3e78ae81967ecc2bafa8"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Blue resting rectangle hides its gradients",
+    "improvements": [
+      "Sky mesh has three anchor points",
+      "Tapered base and sidewall",
+      "Single traveling slipstream"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gradient, button, animated, gradients, hover effect, hoverme, hover button "
+  },
+  {
+    "id": "033-spectral-slot",
+    "number": 33,
+    "name": "Spectral slot",
+    "category": "Gradient & Mesh",
+    "author": "JaydipPrajapati1910",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_wonderful-walrus-87.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_wonderful-walrus-87.html",
+        "sha256": "e1ead70a234ead011ab0de66ae41a292d599bd28565802a4ec04a6b8b9081954"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dark bar hides all spectral signals",
+    "improvements": [
+      "Visible side spectrum slot",
+      "Device status tick and typography",
+      "Slot expands without text shift"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "gradient, button, gradients, effects, css effect "
+  },
+  {
+    "id": "034-botanical-current",
+    "number": 34,
+    "name": "Botanical current",
+    "category": "Gradient & Mesh",
+    "author": "JaydipPrajapati1910",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_lazy-mouse-44.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_lazy-mouse-44.html",
+        "sha256": "1250b25eb5eaae41b7efb253a26e6a7f381881a4e849017b8206a9bd656f6f21"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Gradient letters dim against the charcoal plane",
+    "improvements": [
+      "Leaf-shaped profile",
+      "Distinct gradient leaf emblem",
+      "Leaf turns and shell recedes"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gradient, button, gradients, css "
+  },
+  {
+    "id": "035-chromatic-tile",
+    "number": 35,
+    "name": "Chromatic tile",
+    "category": "Gradient & Mesh",
+    "author": "htwarriors108",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/htwarriors108_lazy-owl-9.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/htwarriors108_lazy-owl-9.html",
+        "sha256": "5d295fd3a61152037522736476d40280458da0337c6d8e69032111ea8d88b4bc"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Huge rainbow background obscures the actual small action",
+    "improvements": [
+      "Gradient confined to a solid tile",
+      "Three-anchor mesh and inset reading pane",
+      "Raised plinth travels"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "gradient, button, animated, colorful, hover effect, click effect, click animation, box-shadow, multicolor "
+  },
+  {
+    "id": "036-violet-constellation",
+    "number": 36,
+    "name": "Violet constellation",
+    "category": "Gradient & Mesh",
+    "author": "AlimurtuzaCodes",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AlimurtuzaCodes_average-liger-0.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AlimurtuzaCodes_average-liger-0.html",
+        "sha256": "fb45f5b95c2b6c4a3719f9df9ebdf75e0800faa652ca1e22c71286f030d3479b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Muted stars and text resemble disabled action",
+    "improvements": [
+      "Cut corner constellation",
+      "Independent star hierarchy",
+      "Tactile compression with stable label"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "gradient, button, stars, css effect, css button, generate "
+  },
+  {
+    "id": "037-sunset-ribbon",
+    "number": 37,
+    "name": "Sunset ribbon",
+    "category": "Gradient & Mesh",
+    "author": "adamgiebl",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_soft-gecko-85.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_soft-gecko-85.html",
+        "sha256": "587fdd8594ed675c3f547cbed84a9b3117ef458e50a3b0d8d15fa96f3103835e"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Pastel oval has generic shape and white on yellow is weak",
+    "improvements": [
+      "Diagonal ribbon edges",
+      "Anchored sun and twilight material",
+      "Lower highlight expands independently"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "flashy, pink, gradient, button "
+  },
+  {
+    "id": "038-coal-pearl",
+    "number": 38,
+    "name": "Coal pearl",
+    "category": "Gradient & Mesh",
+    "author": "roufkp",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/roufkp_empty-earwig-5.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/roufkp_empty-earwig-5.html",
+        "sha256": "ddffb5e33c1a005aa9a5beedc3b64562538f0850861b9677fade2d69407c56fa"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Small dark oval weakly shows the optical gradient",
+    "improvements": [
+      "Dual optical reflections",
+      "Defined pearl rim and letter contrast",
+      "Crescent moves and cap recedes"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gradient, button, light, hover effect "
+  },
+  {
+    "id": "039-mint-dispatch",
+    "number": 39,
+    "name": "Mint dispatch",
+    "category": "Gradient & Mesh",
+    "author": "vinodjangid07",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_new-mole-80.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_new-mole-80.html",
+        "sha256": "6bedff1b27b50de38478ae59d10e2e12948c88f33042f6c036a0da7c4638d9f8"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin white text and tiny glyph lack message recognition",
+    "improvements": [
+      "Envelope with distinct fitted shell",
+      "Dark typography on specific mint source",
+      "Coherent envelope lift and recessed state"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gradient, button, message, hover effect "
+  },
+  {
+    "id": "040-ember-buckle",
+    "number": 40,
+    "name": "Ember buckle",
+    "category": "Gradient & Mesh",
+    "author": "virus231",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/virus231_fat-mouse-84.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/virus231_fat-mouse-84.html",
+        "sha256": "7e00dd4fd60ab8323a8676a5b3d971d2b1d5018e306aa55071fe6b77e634f515"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Ordinary glossy orange rounded bar",
+    "improvements": [
+      "Clipped buckle silhouette",
+      "Recessed metal side channels",
+      "Forged base physical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, gradients, hover effect, advanced "
   }
 ]
