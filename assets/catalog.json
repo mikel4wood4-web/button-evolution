@@ -1563,5 +1563,400 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "button, gradients, hover effect, advanced "
+  },
+  {
+    "id": "041-obsidian-invitation",
+    "number": 41,
+    "name": "Obsidian invitation",
+    "category": "Minimal & Luxury",
+    "author": "McHaXYT",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/McHaXYT_fresh-turkey-35.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/McHaXYT_fresh-turkey-35.html",
+        "sha256": "b61084cd25f504423441be801a7495fa72ec7f4ee64f862e8f05ecf4084fcca5"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Free indication is subordinate gray inline text; flat casing and generic lift provide weak affordance",
+    "improvements": [
+      "Distinct inset warm free badge, visually separated without changing label rhythm",
+      "Obsidian beveled chassis and hairline casing seam",
+      "Independent badge travel and recessed press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, minimalist, white, black, button, dark, light, modern "
+  },
+  {
+    "id": "042-ink-seal",
+    "number": 42,
+    "name": "Ink seal",
+    "category": "Minimal & Luxury",
+    "author": "RichestsoftSukhbir",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/RichestsoftSukhbir_big-liger-46.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/RichestsoftSukhbir_big-liger-46.html",
+        "sha256": "42fdc92ef5b9fa0234e8d65c147546dde7b4fb01973e90b9430eb723429193df"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Generic pill fill and spreading circle dilute the original black/white editorial identity",
+    "improvements": [
+      "Double stitched seal rim",
+      "Serif editorial type on warm paper",
+      "Controlled inkwell fill and tactile compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, minimalist, white, black, button, hover, hover effect, hover button "
+  },
+  {
+    "id": "043-noir-compass",
+    "number": 43,
+    "name": "Noir compass",
+    "category": "Minimal & Luxury",
+    "author": "iZOXVL",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/iZOXVL_wise-goat-75.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/iZOXVL_wise-goat-75.html",
+        "sha256": "f34f3af095e46f6f811c1061ecf576760387586d943326a29f222cda475055f4"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Generic expandable radial flash lacks a directional cue",
+    "improvements": [
+      "Charcoal case and bronze seam",
+      "Separate compass medallion with accurate directional symbol",
+      "Compass rotates independently and case compresses"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, material design, animation, minimalist, black, button "
+  },
+  {
+    "id": "044-editorial-rule",
+    "number": 44,
+    "name": "Editorial rule",
+    "category": "Minimal & Luxury",
+    "author": "MuhammadHasann",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_happy-cobra-7.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_happy-cobra-7.html",
+        "sha256": "013dafeac5ac93bc23c88e73ae0959d4bd7eab42ebb3b3089d018bdb94b7961c"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Opening icon changes width, shifting the text; no stable directional marker",
+    "improvements": [
+      "Stable diamond lead ornament",
+      "Fine serif hierarchy and editorial rule",
+      "Underline extends independently with no text shift"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, icon, minimalist, button "
+  },
+  {
+    "id": "045-amethyst-stationery",
+    "number": 45,
+    "name": "Amethyst stationery",
+    "category": "Minimal & Luxury",
+    "author": "ercnersoy",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ercnersoy_good-fly-51.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ercnersoy_good-fly-51.html",
+        "sha256": "12c3d70e6a05226c0cc0c5547a07b21e3c89a89fb0475d6f1b7ad240626e81c1"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Slow 900ms hard-edge bar and accent emerging underneath feel blocky",
+    "improvements": [
+      "Letterpress stationery surface with violet ink",
+      "Printed registration corners and offset shadow",
+      "Short diagonal press and fast baseline extension"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, purple, minimalist, button "
+  },
+  {
+    "id": "046-jade-signet",
+    "number": 46,
+    "name": "Jade signet",
+    "category": "Minimal & Luxury",
+    "author": "AhSiber",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AhSiber_great-gecko-98.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AhSiber_great-gecko-98.html",
+        "sha256": "170482bae9260e497b3a15e7f31ddeceafeafdeedaf86b9922b5ac5d4f26b030"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin green rectangular border and instantaneous flat fill provide little material depth",
+    "improvements": [
+      "Ivory signet silhouette with asymmetric corners",
+      "Inset jade diamond and engraved edge",
+      "Stable green ink with shape-led fill and press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, minimalist, button "
+  },
+  {
+    "id": "047-indigo-lapel",
+    "number": 47,
+    "name": "Indigo lapel",
+    "category": "Minimal & Luxury",
+    "author": "mi-series",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_terrible-sheep-85.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_terrible-sheep-85.html",
+        "sha256": "f3f3920a0c9934f7b981c18f683307d6298e22a8c94d995a6b89d24ec87e9d1a"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Entire panel flips away and makes contrast depend on animation timing",
+    "improvements": [
+      "Tailored asymmetric indigo silhouette",
+      "Permanent blush folded lapel accent",
+      "Lapel flips while main typography stays legible, followed by contained press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "minimalist, button, minimal "
+  },
+  {
+    "id": "048-gilded-ingot",
+    "number": 48,
+    "name": "Gilded ingot",
+    "category": "Minimal & Luxury",
+    "author": "elijahgummer",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_stale-fireant-57.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_stale-fireant-57.html",
+        "sha256": "a4f1ac9d4c5ceedc3ed582c69a7aef1c4ba884b9af89675be14805bc75c343bf"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Single diagonal gold gradient resembles a stamped wrapper, lettering competes with specular stripe",
+    "improvements": [
+      "Stepped cast-metal profile and realistic multi-facet reflections",
+      "Inner engraved frame and readable dark serif",
+      "Guided specular slide and sinking pressure"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, animation, button, shadow, realistic, click effect, gold, golden effect  "
+  },
+  {
+    "id": "049-blue-shortcut-chip",
+    "number": 49,
+    "name": "Blue shortcut chip",
+    "category": "Minimal & Luxury",
+    "author": "SelfMadeSystem",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SelfMadeSystem_tough-fireant-47.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SelfMadeSystem_tough-fireant-47.html",
+        "sha256": "a166dddef516ca75fe565cca63b74ae8fdacffa7b2372722d1c08cc16c47f006"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Original badge and button share similar blue value and heavy border changes on hover",
+    "improvements": [
+      "Sculpted blue chassis with unfixed color seam",
+      "Contrasting physical shortcut key",
+      "Key raises and compresses independently without border layout shift"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, neumorphism, animation, blue, minimalist, button "
+  },
+  {
+    "id": "050-forest-stamp",
+    "number": 50,
+    "name": "Forest stamp",
+    "category": "Minimal & Luxury",
+    "author": "Louis-Olivier Brassard",
+    "source_repository": "loup-brun/buttons",
+    "source_commit": "5b44621dcd82dbff924398f4fd12a780a8012112",
+    "source_url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source-index.html",
+        "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+        "sha256": "ac570cab1d4bf8de477261faa2c596811fe888d03b1094c18152f91c88dae1d8"
+      },
+      {
+        "path": "original/source-main.css",
+        "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/main.css",
+        "sha256": "627399653c894beaa103229a03a9395dab2ca785d9b94e0228c1d854372adbc4"
+      }
+    ],
+    "preview_conversion": "Exact original HTML and CSS files preserved; preview extracts the primary button for sigma, preserves its wrapper and omits remote font import.",
+    "original_weaknesses": "Green-on-bright-green contrast and heavy drop shadow weaken readability",
+    "improvements": [
+      "Deep forest ink on pale textured stamp",
+      "Double perimeter ring with editorial type",
+      "Bottom stamp rule and flattened press retain original button weight"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "sigma"
   }
 ]
