@@ -388,5 +388,395 @@
     "background": "#191b28",
     "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
     "original_tags": "neon, #button "
+  },
+  {
+    "id": "011-sapphire-lens",
+    "number": 11,
+    "name": "Sapphire lens",
+    "category": "Glassmorphism",
+    "author": "Dashrath-Sharma",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_chatty-tiger-70.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_chatty-tiger-70.html",
+        "sha256": "17a9aa1587679ac04294529913686dec11a224d4b1f76ff7d62b7d2659d55c02"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Two equal rounded frames lack distinct lens depth",
+    "improvements": [
+      "Asymmetric inset lens",
+      "Defined specular line",
+      "Deepening physical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, flashy, button, shadow, glow, border, box-shadow, buttons "
+  },
+  {
+    "id": "012-charge-chamber",
+    "number": 12,
+    "name": "Charge chamber",
+    "category": "Glassmorphism",
+    "author": "TemRevil",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TemRevil_shaggy-donkey-83.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TemRevil_shaggy-donkey-83.html",
+        "sha256": "2ee3a8259a1d34e3296d3189f00267d7c5434ca331eafdc8872561c5c881d9aa"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dark text loses contrast, no tangible charge cue",
+    "improvements": [
+      "Light optical capsule",
+      "Charged fitted module",
+      "Independent icon and physical compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "material design, neumorphism, glassmorphism, animation, subscription, button, hover, smooth "
+  },
+  {
+    "id": "013-liquid-bloom",
+    "number": 13,
+    "name": "Liquid bloom",
+    "category": "Glassmorphism",
+    "author": "Lakshay-art",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Lakshay-art_nice-insect-63.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Lakshay-art_nice-insect-63.html",
+        "sha256": "ddb4d377ae3d56be1e7f216cf1c69ab16e30f650fa20671c0b84b4a90c8536bb"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Oversized blurred multi-layer stack is awkward in compact UI",
+    "improvements": [
+      "Compact multi-source liquid lens",
+      "Sculpted inner border/reflection",
+      "Dark stable typography and press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "material design, neumorphism, glassmorphism, 3d, button, rounded, glow, creative "
+  },
+  {
+    "id": "014-ruby-frost-tooltip",
+    "number": 14,
+    "name": "Ruby frost tooltip",
+    "category": "Glassmorphism",
+    "author": "bociKond",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/bociKond_tidy-panda-85.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/bociKond_tidy-panda-85.html",
+        "sha256": "3f14a22f98535e4ae474a5fb42ad2edd8c88691ce0db01efb51b5702450a9f7c"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dashed outer border looks like a placeholder; tooltip hover-dependent",
+    "improvements": [
+      "Layered ruby glass and inset seam",
+      "Persistent question badge",
+      "Badge lift and inset pressure"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "tooltip, button, hover, click, transition, hover effect, transparent, dashed "
+  },
+  {
+    "id": "015-ice-tile",
+    "number": 15,
+    "name": "Ice tile",
+    "category": "Glassmorphism",
+    "author": "akshat-patel28",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/akshat-patel28_grumpy-lizard-55.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/akshat-patel28_grumpy-lizard-55.html",
+        "sha256": "00eede23881893fb4dbc717bf3798cef5a3ba56f2ac75653feae8639c89ef76f"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Square glass hides its rear color and lacks a shaped facet",
+    "improvements": [
+      "Carved asymmetric tile",
+      "Visible rotating ice facet",
+      "Independent recessed pressure"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, button, square, css, hover effect, css effect, hover button "
+  },
+  {
+    "id": "016-tidal-capsule",
+    "number": 16,
+    "name": "Tidal capsule",
+    "category": "Glassmorphism",
+    "author": "VashonG",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_hot-baboon-9.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_hot-baboon-9.html",
+        "sha256": "9cea91cbce679787293b15396112fee0d4d7ecc89e1e5aba246b1fa64c9c496b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Glowing hinge beneath low-opacity film, label tracks on hover",
+    "improvements": [
+      "Layered tidal underglow",
+      "Lens-arrow independent of text",
+      "Glow and arrow travel without reflow"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, button, glow "
+  },
+  {
+    "id": "017-smoked-prism",
+    "number": 17,
+    "name": "Smoked prism",
+    "category": "Glassmorphism",
+    "author": "elijahgummer",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_short-bird-25.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_short-bird-25.html",
+        "sha256": "ecdc63798e11f89ae5a03dc85d05ffe3036dd096a2e18af5126f16812baee7fa"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Static split gray strip obscures shimmer",
+    "improvements": [
+      "Oblique smoked-glass corners",
+      "Continuous traveling specular highlight",
+      "Stable white label and darker pressure plane"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, animation, black, button, hover effect, shimmer "
+  },
+  {
+    "id": "018-cobalt-orb",
+    "number": 18,
+    "name": "Cobalt orb",
+    "category": "Glassmorphism",
+    "author": "JaydipPrajapati1910",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_big-horse-30.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/JaydipPrajapati1910_big-horse-30.html",
+        "sha256": "ad52aace20b194af54a00ab429bc1ae8d1836cd24edffdbfdccd9e360464193a"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Blue word and scattered discs are difficult to read",
+    "improvements": [
+      "Single sculpted luminous orb",
+      "White reading plane and pill shell",
+      "Orb rolls while body depresses"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, animation, blue, button, circle "
+  },
+  {
+    "id": "019-aqua-aperture",
+    "number": 19,
+    "name": "Aqua aperture",
+    "category": "Glassmorphism",
+    "author": "MuhammadHasann",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_tough-tiger-78.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_tough-tiger-78.html",
+        "sha256": "a423032c231e950cfa6aeb28a81982093c32169282d8ebb595cc1ee2c8202143"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Passive border glint; generic cyan pill",
+    "improvements": [
+      "Optical aperture",
+      "Asymmetric hinge profile",
+      "Lens blooms and enclosure depresses"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, glassmorphism, blue, button, shadow "
+  },
+  {
+    "id": "020-crystal-cell",
+    "number": 20,
+    "name": "Crystal cell",
+    "category": "Glassmorphism",
+    "author": "SanthoshSJ-Dev",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SanthoshSJ-Dev_slimy-lionfish-25.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/SanthoshSJ-Dev_slimy-lionfish-25.html",
+        "sha256": "e395f8947be291759b1a8fde081b887e613b520ec684c68a5e62b6e361522a24"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Overlaid glass stripes obscure label and battery geometry",
+    "improvements": [
+      "Simplified refractive shell",
+      "Segmented cell and separate terminal",
+      "Segment illumination with physical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "glassmorphism, button, colorful, battery "
   }
 ]
