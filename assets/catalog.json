@@ -3138,5 +3138,395 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "pixel console"
+  },
+  {
+    "id": "081-heart-keepsake",
+    "number": 81,
+    "name": "Heart keepsake",
+    "category": "Experimental & Creative",
+    "author": "simontheonlyone",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_ordinary-starfish-54.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_ordinary-starfish-54.html",
+        "sha256": "eefed26814986e83a31335ca3d41047ce7b0a7e7556da7e10fccaf50a6405e9b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Large square tile hides the label behind an effect and needs a second cue for selection",
+    "improvements": [
+      "Compact peach keepsake with fitted heart badge",
+      "Heart lifts independently without obscuring text",
+      "Real local toggle with aria-pressed and visible selection"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "animation, orange, button, heart, unique, text animation, focus, creative, minimal "
+  },
+  {
+    "id": "082-chromatic-signature",
+    "number": 82,
+    "name": "Chromatic signature",
+    "category": "Experimental & Creative",
+    "author": "MikeAndrewDesigner",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MikeAndrewDesigner_evil-snake-57.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MikeAndrewDesigner_evil-snake-57.html",
+        "sha256": "5a39646c93b8db6cdcf1e4c67f4a296b91d63560b4d6e0ba951519955b2e6be6"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin gradient text and uneven bold treatment dilute the signature",
+    "improvements": [
+      "Inset prism badge renders the spectrum as a material instead of tiny text",
+      "Spectral baseline and restrained typography organize the mark",
+      "Prism rotates on hover and the baseline recedes on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, creative, cool btn "
+  },
+  {
+    "id": "083-paper-cascade",
+    "number": 83,
+    "name": "Paper cascade",
+    "category": "Experimental & Creative",
+    "author": "Rodrypaladin",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_pink-hound-35.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_pink-hound-35.html",
+        "sha256": "8a4cf39c5e956d5f3a578c7cec139039890ff14298a0e85cbd093ee31fb117fb"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Repeated stacked text shadows harm legibility, especially on smaller panels",
+    "improvements": [
+      "Separate angled paper leaves replace duplicated typography",
+      "Warm white face gives crisp editorial italic text",
+      "Stack separates on hover and closes exactly on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, animation, black, button, text animation, creative, click effect, click animation "
+  },
+  {
+    "id": "084-embossed-slate",
+    "number": 84,
+    "name": "Embossed slate",
+    "category": "Experimental & Creative",
+    "author": "Rodrypaladin",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_smart-puma-20.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_smart-puma-20.html",
+        "sha256": "94415090ea788a95cd748657c142c58f68e2624a04dffc8989052682c5bafad4"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dark engraving lacks usable text contrast, and active state resizes the control",
+    "improvements": [
+      "High-contrast machined slate face with readable embossed label",
+      "Recessed engraved rim and polished edge",
+      "Relief reverses on press without resizing the button"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, animation, minimalist, black, button, creative, hover effect, click animation "
+  },
+  {
+    "id": "085-peek-orbit",
+    "number": 85,
+    "name": "Peek orbit",
+    "category": "Experimental & Creative",
+    "author": "kevkevkevin",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_bright-monkey-48.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_bright-monkey-48.html",
+        "sha256": "40371920c3c3d2487168e69dcfb432b5b21671742b81b18afda8d8ccf49c400b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Wide capsule relies on emoji rendering and moving fills for its playful gesture",
+    "improvements": [
+      "Cobalt capsule with visible eye fixture drawn in CSS",
+      "Eye peeks across a bounded medallion without hiding the text",
+      "Press makes the pupil retreat and preserves stable touch geometry"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, hover, creative, css, css effect, hoverme "
+  },
+  {
+    "id": "086-origami-hinge",
+    "number": 86,
+    "name": "Origami hinge",
+    "category": "Experimental & Creative",
+    "author": "misaraadel",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/misaraadel_dry-cow-55.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/misaraadel_dry-cow-55.html",
+        "sha256": "fe9acadb0c2c73a79ada36ab2a1f397dcee5d14e71249d71531be78742002334"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dark rounded shape relies on changing decoration rather than a clear tactile hinge",
+    "improvements": [
+      "Black asymmetrical origami silhouette and fitted folded corner",
+      "Distinct paper facets with a measurable 3D fold",
+      "Pressed crease and stable, centered high-contrast label"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, creative, 3d button, css animation, hover idea "
+  },
+  {
+    "id": "087-pocket-file",
+    "number": 87,
+    "name": "Pocket file",
+    "category": "Experimental & Creative",
+    "author": "simontheonlyone",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_happy-baboon-60.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/simontheonlyone_happy-baboon-60.html",
+        "sha256": "c7bfd4169844b4880f8227eb9f2474f1d74353a2e8469022171fbda333892045"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Square folder tile keeps its text separate from the graphic and takes extra space",
+    "improvements": [
+      "Compact warm manila folder silhouette with true tab",
+      "Document and folder front rendered as distinct CSS surfaces",
+      "Document lifts within the icon compartment and settles on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": ""
+  },
+  {
+    "id": "088-sunbeam-wink",
+    "number": 88,
+    "name": "Sunbeam wink",
+    "category": "Experimental & Creative",
+    "author": "kevkevkevin",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_tall-horse-10.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/kevkevkevin_tall-horse-10.html",
+        "sha256": "2d3af4e55fdfd2d60b1e03f33e7b5052b2314d064de0ce1df6d81559b66c35e9"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Unbounded diffuse shadow and emoji glyph give inconsistent visual expression",
+    "improvements": [
+      "Warm yellow sunface medallion with CSS-drawn eyes",
+      "Ribbed sunny highlight and precisely bounded elevation",
+      "A gentle wink on hover and flattened expression on touch"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, creative "
+  },
+  {
+    "id": "089-holographic-fold",
+    "number": 89,
+    "name": "Holographic fold",
+    "category": "Experimental & Creative",
+    "author": "mayurd8862",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_itchy-elephant-78.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_itchy-elephant-78.html",
+        "sha256": "ded106dbaacf7b03dc35da614f3245424f01f45e9e77159b58fa3ee732868ca3"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The flat pink-to-blue gradient uses a heavy text shadow for contrast",
+    "improvements": [
+      "Opalescent surface uses a folded triangle instead of a single gradient",
+      "Dark text remains readable without hard shadow",
+      "Iridescent facets move on hover and collapse on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, cool btn "
+  },
+  {
+    "id": "090-golden-bell",
+    "number": 90,
+    "name": "Golden bell",
+    "category": "Experimental & Creative",
+    "author": "gharsh11032000",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_foolish-sloth-90.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_foolish-sloth-90.html",
+        "sha256": "73be1ffae0f829d5bfdb85b6870d48d94512906430867c58ae8876b5d1d1f2bb"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Gold outline and expanding fill give weak affordance and no selected state",
+    "improvements": [
+      "Bronze-plated case and independent CSS bell silhouette",
+      "Bell swings only on interaction, reduced-motion remains supported",
+      "Local aria-pressed toggle replaces ambiguous subscription feedback"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, hover effect, cool btn "
   }
 ]
