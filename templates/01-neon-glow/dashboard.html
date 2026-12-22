@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="01-neon-glow">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lumina Pulse interactive dashboard">
+  <title>Dashboard — Lumina Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">L</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Lumina Pulse</span>
+          <span class="brand-sub" data-config="category-label">Neon &amp; Glow</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Signal Operations</h1>
+          <p class="muted" style="margin:0;">Live cluster performance and node diagnostics</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-001-prismatic-capsule" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Active Streams</div>
+            <div class="kpi-value">14,820</div>
+            <div class="kpi-delta">+12.4%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Avg Latency</div>
+            <div class="kpi-value">0.42ms</div>
+            <div class="kpi-delta">-8.1%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Packet Health</div>
+            <div class="kpi-value">99.98%</div>
+            <div class="kpi-delta">+0.04%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Edge Alerts</div>
+            <div class="kpi-value">3</div>
+            <div class="kpi-delta">-2</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 42%;" data-value="42" title="Mon: 42%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 58%;" data-value="58" title="Tue: 58%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 51%;" data-value="51" title="Wed: 51%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 69%;" data-value="69" title="Thu: 69%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 74%;" data-value="74" title="Fri: 74%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 82%;" data-value="82" title="Sat: 82%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 91%;" data-value="91" title="Sun: 91%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>SIG-401</strong></td>
+              <td>Frankfurt Optical Relay</td>
+              <td>Tariq N.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>0.38ms</td>
+              <td class="muted">2m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>SIG-402</strong></td>
+              <td>Tokyo Edge Matrix</td>
+              <td>Maya K.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>0.44ms</td>
+              <td class="muted">7m ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>SIG-403</strong></td>
+              <td>Virginia Pulse Core</td>
+              <td>Samir H.</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>0.71ms</td>
+              <td class="muted">19m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>SIG-404</strong></td>
+              <td>London Mirror Bus</td>
+              <td>Elena R.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>0.41ms</td>
+              <td class="muted">34m ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>SIG-405</strong></td>
+              <td>Singapore Ion Gateway</td>
+              <td>Omar Z.</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>0.89ms</td>
+              <td class="muted">1h ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Signal Operations", "subtitle": "Live cluster performance and node diagnostics", "kpis": {"7d": [{"label": "Active Streams", "value": "14,820", "delta": "+12.4%", "up": true}, {"label": "Avg Latency", "value": "0.42ms", "delta": "-8.1%", "up": true}, {"label": "Packet Health", "value": "99.98%", "delta": "+0.04%", "up": true}, {"label": "Edge Alerts", "value": "3", "delta": "-2", "up": true}], "30d": [{"label": "Active Streams", "value": "58,410", "delta": "+24.8%", "up": true}, {"label": "Avg Latency", "value": "0.46ms", "delta": "-5.2%", "up": true}, {"label": "Packet Health", "value": "99.95%", "delta": "+0.11%", "up": true}, {"label": "Edge Alerts", "value": "11", "delta": "-6", "up": true}], "90d": [{"label": "Active Streams", "value": "182,900", "delta": "+41.2%", "up": true}, {"label": "Avg Latency", "value": "0.51ms", "delta": "-14.0%", "up": true}, {"label": "Packet Health", "value": "99.94%", "delta": "+0.18%", "up": true}, {"label": "Edge Alerts", "value": "29", "delta": "-19", "up": true}]}, "chart_series": {"7d": [42, 58, 51, 69, 74, 82, 91], "30d": [36, 48, 62, 57, 79, 85, 94], "90d": [28, 41, 53, 66, 72, 88, 96]}, "rows": [{"id": "SIG-401", "name": "Frankfurt Optical Relay", "owner": "Tariq N.", "status": "Active", "metric": "0.38ms", "updated": "2m ago"}, {"id": "SIG-402", "name": "Tokyo Edge Matrix", "owner": "Maya K.", "status": "Active", "metric": "0.44ms", "updated": "7m ago"}, {"id": "SIG-403", "name": "Virginia Pulse Core", "owner": "Samir H.", "status": "Review", "metric": "0.71ms", "updated": "19m ago"}, {"id": "SIG-404", "name": "London Mirror Bus", "owner": "Elena R.", "status": "Active", "metric": "0.41ms", "updated": "34m ago"}, {"id": "SIG-405", "name": "Singapore Ion Gateway", "owner": "Omar Z.", "status": "Paused", "metric": "0.89ms", "updated": "1h ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Lumina Pulse</strong> · Neon &amp; Glow Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

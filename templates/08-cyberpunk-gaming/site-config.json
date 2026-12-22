@@ -1,0 +1,37 @@
+{
+  "template": "08-cyberpunk-gaming",
+  "category": "Cyberpunk & Gaming",
+  "categoryAr": "سايبربانك وألعاب",
+  "brandName": "Nexus Grid",
+  "brandNameAr": "نيكسوس غريد",
+  "dir": "ltr",
+  "heroEyebrow": "SECTOR 08 // LIVE ARENA HUD",
+  "heroTitle": "Command every match with zero-lag tactical clarity.",
+  "heroSubtitle": "Chamfered HUD containers, live tournament leaderboards, squad authentication, and arcade-grade interactive controls.",
+  "colors": {
+    "--accent": "#f3e600",
+    "--accent-2": "#00e5ff"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "071-purple-circuit-gate",
+    "072-arcade-ignition",
+    "073-retro-cartridge",
+    "074-hazard-race-pedal",
+    "075-voxel-console",
+    "076-spectral-terminal",
+    "077-warp-conduit",
+    "078-crosshair-launch",
+    "079-glitch-split",
+    "080-pixel-blue-relay"
+  ]
+}

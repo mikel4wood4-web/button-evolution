@@ -1,0 +1,37 @@
+{
+  "template": "10-modern-saas",
+  "category": "Modern SaaS",
+  "categoryAr": "تطبيقات SaaS الحديثة",
+  "brandName": "Orbit Cloud",
+  "brandNameAr": "أوربت كلاود",
+  "dir": "ltr",
+  "heroEyebrow": "ENTERPRISE WORKSPACE v3",
+  "heroTitle": "Ship product roadmaps with calm, measurable velocity.",
+  "heroSubtitle": "Linear-inspired clarity, real-time revenue and usage dashboards, SSO-ready authentication, and modular UI cards built for scale.",
+  "colors": {
+    "--accent": "#2563eb",
+    "--accent-2": "#0f172a"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

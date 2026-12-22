@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="02-glassmorphism">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for Glassmorphism">
+  <title>Cards &amp; UI Kit — Aether Glass</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">A</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Aether Glass</span>
+          <span class="brand-sub" data-config="category-label">Glassmorphism</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">Glassmorphism COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Sapphire Reserve Account" data-desc="Automated overnight sweeps into sovereign treasury yields with instant liquidity." data-price="5.25% APY" data-meta="FDIC Insured">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="110" cy="80" r="46" fill="#5eead4" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#60a5fa" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">VAULT</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Sapphire Reserve Account" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Sapphire Reserve Account</h3>
+          <p class="muted" style="font-size:0.92rem;">Automated overnight sweeps into sovereign treasury yields with instant liquidity.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">5.25% APY</div>
+              <div class="muted" style="font-size:0.78rem;">FDIC Insured</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Zero-Spread FX Desk" data-desc="Convert across 48 currencies at live interbank rates with transparent audit logs." data-price="0.05% fee" data-meta="Instant">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#5eead4" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">FX</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Zero-Spread FX Desk" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Zero-Spread FX Desk</h3>
+          <p class="muted" style="font-size:0.92rem;">Convert across 48 currencies at live interbank rates with transparent audit logs.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">0.05% fee</div>
+              <div class="muted" style="font-size:0.78rem;">Instant</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Monthly Cash Velocity" data-desc="98.4% of scheduled vendor payouts cleared within 3 minutes of approval." data-price="+19.2%" data-meta="Auto-cleared">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><polygon points="160,26 232,126 88,126" fill="#60a5fa" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#5eead4" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">FLOW</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Monthly Cash Velocity" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Monthly Cash Velocity</h3>
+          <p class="muted" style="font-size:0.92rem;">98.4% of scheduled vendor payouts cleared within 3 minutes of approval.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">+19.2%</div>
+              <div class="muted" style="font-size:0.78rem;">Auto-cleared</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Layla Mansour" data-desc="VP of Treasury Operations — Overseeing global liquidity and compliance controls." data-price="Verified" data-meta="Dubai, UAE">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="120" cy="78" r="34" fill="#5eead4" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#60a5fa" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">CFO</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Layla Mansour" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Layla Mansour</h3>
+          <p class="muted" style="font-size:0.92rem;">VP of Treasury Operations — Overseeing global liquidity and compliance controls.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Verified</div>
+              <div class="muted" style="font-size:0.78rem;">Dubai, UAE</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="Aether Enterprise" data-desc="Unlimited entities, custom approval policies, ERP sync, and dedicated advisor." data-price="$349/mo" data-meta="Multi-entity">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#5eead4" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#60a5fa" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#5eead4" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">SCALE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Aether Enterprise" data-fav-id="c5">☆</button>
+          </div>
+          <h3>Aether Enterprise</h3>
+          <p class="muted" style="font-size:0.92rem;">Unlimited entities, custom approval policies, ERP sync, and dedicated advisor.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$349/mo</div>
+              <div class="muted" style="font-size:0.78rem;">Multi-entity</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Noah Lindqvist" data-desc="Head of Financial Risk — Real-time hedging and multi-currency exposure modeling." data-price="Online" data-meta="Zurich, CH">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#60a5fa" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#5eead4"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">RISK</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Noah Lindqvist" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Noah Lindqvist</h3>
+          <p class="muted" style="font-size:0.92rem;">Head of Financial Risk — Real-time hedging and multi-currency exposure modeling.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Online</div>
+              <div class="muted" style="font-size:0.78rem;">Zurich, CH</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included Glassmorphism Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-011-sapphire-lens" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#011 Sapphire lens</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-012-charge-chamber" type="button"><span class="be-label">Charge &amp; go</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#012 Charge chamber</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-013-liquid-bloom" type="button"><span class="be-label">Join now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#013 Liquid bloom</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-014-ruby-frost-tooltip" type="button"><span class="be-label">Button tooltip</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#014 Ruby frost tooltip</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-015-ice-tile" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#015 Ice tile</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-016-tidal-capsule" type="button"><span class="be-label">Read more</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#016 Tidal capsule</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-017-smoked-prism" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#017 Smoked prism</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-018-cobalt-orb" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#018 Cobalt orb</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-019-aqua-aperture" type="button"><span class="be-label">Light button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#019 Aqua aperture</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-020-crystal-cell" type="button"><span class="be-label">Battery</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#020 Crystal cell</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Aether Glass</strong> · Glassmorphism Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

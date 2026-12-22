@@ -1,0 +1,37 @@
+{
+  "template": "09-experimental-creative",
+  "category": "Experimental & Creative",
+  "categoryAr": "تجريبي وإبداعي",
+  "brandName": "Forma Studio",
+  "brandNameAr": "فورما ستوديو",
+  "dir": "ltr",
+  "heroEyebrow": "ISSUE 09 // EXPERIMENTAL ARCHIVE",
+  "heroTitle": "Break polite templates. Ship unapologetically human interfaces.",
+  "heroSubtitle": "Ink-black framing, warm newsprint paper, bold cobalt accents, and playful experimental interactions for studios and exhibitions.",
+  "colors": {
+    "--accent": "#1f4fff",
+    "--accent-2": "#ff4d2e"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "081-heart-keepsake",
+    "082-chromatic-signature",
+    "083-paper-cascade",
+    "084-embossed-slate",
+    "085-peek-orbit",
+    "086-origami-hinge",
+    "087-pocket-file",
+    "088-sunbeam-wink",
+    "089-holographic-fold",
+    "090-golden-bell"
+  ]
+}

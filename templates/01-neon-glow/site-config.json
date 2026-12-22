@@ -1,0 +1,37 @@
+{
+  "template": "01-neon-glow",
+  "category": "Neon & Glow",
+  "categoryAr": "نيون وإضاءة",
+  "brandName": "Lumina Pulse",
+  "brandNameAr": "لومينا بالس",
+  "dir": "ltr",
+  "heroEyebrow": "SIGNAL ENGINE v4.2",
+  "heroTitle": "Build luminous interfaces that respond at sub-millisecond speed.",
+  "heroSubtitle": "Monitor live optical streams, orchestrate edge clusters, and ship precision-lit components with zero runtime overhead.",
+  "colors": {
+    "--accent": "#38d9ff",
+    "--accent-2": "#ff6b6b"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "001-prismatic-capsule",
+    "002-crimson-interlock",
+    "003-ion-latch",
+    "004-signal-brackets",
+    "005-halo-power",
+    "006-aurora-sign-up",
+    "007-night-orbit",
+    "008-phosphor-copy",
+    "009-mirror-tube",
+    "010-rose-filament"
+  ]
+}

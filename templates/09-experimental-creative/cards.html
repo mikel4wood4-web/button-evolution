@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="09-experimental-creative">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for Experimental &amp; Creative">
+  <title>Cards &amp; UI Kit — Forma Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">F</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Forma Studio</span>
+          <span class="brand-sub" data-config="category-label">Experimental &amp; Creative</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">Experimental &amp; Creative COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Paper Cascade Exhibit" data-desc="Interactive kinetic sculpture blending folded printmaking with generative audio." data-price="Free Entry" data-meta="Hall A">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#1f4fff" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#ff4d2e" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">SHOW 01</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Paper Cascade Exhibit" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Paper Cascade Exhibit</h3>
+          <p class="muted" style="font-size:0.92rem;">Interactive kinetic sculpture blending folded printmaking with generative audio.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Free Entry</div>
+              <div class="muted" style="font-size:0.78rem;">Hall A</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Issue 09 Monograph" data-desc="160-page risograph anthology featuring 10 experimental interface studies." data-price="$42" data-meta="Signed">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#1f4fff" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#1f4fff" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">PRINT</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Issue 09 Monograph" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Issue 09 Monograph</h3>
+          <p class="muted" style="font-size:0.92rem;">160-page risograph anthology featuring 10 experimental interface studies.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$42</div>
+              <div class="muted" style="font-size:0.78rem;">Signed</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Open-Source Artifacts" data-desc="Every exhibition web experiment is published under MIT for community remixing." data-price="100%" data-meta="MIT License">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#ff4d2e" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#1f4fff" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ARCHIVE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Open-Source Artifacts" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Open-Source Artifacts</h3>
+          <p class="muted" style="font-size:0.92rem;">Every exhibition web experiment is published under MIT for community remixing.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">100%</div>
+              <div class="muted" style="font-size:0.78rem;">MIT License</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Laila Zaki" data-desc="Exhibition Director — Bridging print typography and experimental web craft." data-price="In Studio" data-meta="Cairo / Berlin">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#1f4fff" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#ff4d2e" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">CURATOR</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Laila Zaki" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Laila Zaki</h3>
+          <p class="muted" style="font-size:0.92rem;">Exhibition Director — Bridging print typography and experimental web craft.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">In Studio</div>
+              <div class="muted" style="font-size:0.78rem;">Cairo / Berlin</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="Weekend Creative Lab" data-desc="Two-day hands-on workshop on expressive CSS, motion, and editorial web systems." data-price="$180" data-meta="12 seats">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#1f4fff" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#ff4d2e" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#1f4fff" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">WORKSHOP</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Weekend Creative Lab" data-fav-id="c5">☆</button>
+          </div>
+          <h3>Weekend Creative Lab</h3>
+          <p class="muted" style="font-size:0.92rem;">Two-day hands-on workshop on expressive CSS, motion, and editorial web systems.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$180</div>
+              <div class="muted" style="font-size:0.78rem;">12 seats</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Badr Mansour" data-desc="Creative Coder — Building interactive posters and browser-native instruments." data-price="Online" data-meta="Amsterdam">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#ff4d2e" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#1f4fff"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ARTIST</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Badr Mansour" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Badr Mansour</h3>
+          <p class="muted" style="font-size:0.92rem;">Creative Coder — Building interactive posters and browser-native instruments.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Online</div>
+              <div class="muted" style="font-size:0.78rem;">Amsterdam</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included Experimental &amp; Creative Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-081-heart-keepsake" type="button"><span class="be-label">Love it</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#081 Heart keepsake</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-082-chromatic-signature" type="button"><span class="be-label">UI Verse</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#082 Chromatic signature</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-083-paper-cascade" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#083 Paper cascade</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-084-embossed-slate" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#084 Embossed slate</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-085-peek-orbit" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#085 Peek orbit</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-086-origami-hinge" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#086 Origami hinge</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-087-pocket-file" type="button"><span class="be-label">Files</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#087 Pocket file</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-088-sunbeam-wink" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#088 Sunbeam wink</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-089-holographic-fold" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#089 Holographic fold</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-090-golden-bell" type="button"><span class="be-label">Subscribe</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#090 Golden bell</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Forma Studio</strong> · Experimental &amp; Creative Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

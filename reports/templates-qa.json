@@ -1,0 +1,926 @@
+{
+  "hub": {
+    "status": 200,
+    "cards_count": 10,
+    "page_errors": [],
+    "horizontal_overflow": false,
+    "pass": true
+  },
+  "templates": {
+    "01-neon-glow": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "02-glassmorphism": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "03-3d-physical": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "04-gradient-mesh": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "05-minimal-luxury": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "06-animated-hover": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "07-ecommerce-cta": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "08-cyberpunk-gaming": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "09-experimental-creative": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "10-modern-saas": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "estimator_updates": true,
+            "rtl_toggle": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "range_updates_kpis": true,
+            "status_filter_works": true,
+            "add_entry_modal_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "validation_error_shown": true,
+            "password_toggle_works": true,
+            "valid_login_success": true,
+            "signup_tab_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {
+            "card_filter_works": true,
+            "bookmark_works": true,
+            "quick_view_modal_works": true,
+            "all_10_evolution_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1_count": 1,
+          "overflow": false,
+          "page_errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_checks": 80,
+    "passed": 80,
+    "failed": 0
+  }
+}
