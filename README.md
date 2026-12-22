@@ -33,10 +33,4 @@ buttons/<number-design-name>/
 
 **الاستخدام:** اختر فرع المجموعة، افتح مجلد الزر المطلوب وانسخ HTML/CSS/JS المناسب من `original/` أو `evolution/`. احتفظ بحقوق المؤلف والترخيص. ستضاف روابط ZIP والمعاينات الفعلية لكل دفعة بعد التحقق منها.
 
-## Original sources | المصادر الأصلية
-
-- [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy)
-- [loup-brun/buttons](https://github.com/loup-brun/buttons)
-- [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css)
-
-Originals remain credited to their authors; detailed license texts and file links will be included with each batch. / ستُنسب التصاميم لأصحابها، وتُرفق نصوص التراخيص وروابط الملفات عند النشر.
+تفاصيل الترخيص وحقوق المؤلف ضمن ملفات كل تصميم. / License and attribution details are included in each design’s files.
