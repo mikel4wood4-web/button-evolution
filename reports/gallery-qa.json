@@ -1,0 +1,130 @@
+[
+  {
+    "viewport": 1440,
+    "category": "Neon & Glow",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Glassmorphism",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "3D & Physical",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Gradient & Mesh",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Minimal & Luxury",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Animated Hover",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "E-commerce & CTA",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Cyberpunk & Gaming",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Experimental & Creative",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "category": "Modern SaaS",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 1440,
+    "tests": "search/favorites persistence/theme/direct link/no JS errors passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Neon & Glow",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Glassmorphism",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "3D & Physical",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Gradient & Mesh",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Minimal & Luxury",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Animated Hover",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "E-commerce & CTA",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Cyberpunk & Gaming",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Experimental & Creative",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "category": "Modern SaaS",
+    "designs": 10,
+    "tests": "category/mode/inspect/label/copy CSS/HTML/JS/overflow passed"
+  },
+  {
+    "viewport": 390,
+    "tests": "search/favorites persistence/theme/direct link/no JS errors passed"
+  }
+]
