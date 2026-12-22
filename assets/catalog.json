@@ -778,5 +778,400 @@
     ],
     "background": "#191b28",
     "original_tags": "glassmorphism, button, colorful, battery "
+  },
+  {
+    "id": "021-berry-rocker",
+    "number": 21,
+    "name": "Berry rocker",
+    "category": "3D & Physical",
+    "author": "njesenberger",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/njesenberger_thin-owl-11.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/njesenberger_thin-owl-11.html",
+        "sha256": "b121e6fac37ff6623efde857340eb65fb8806703009a1d3e0085f487ae477feb"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin flat red face, depth mostly appears in interaction",
+    "improvements": [
+      "Molded rocker silhouette",
+      "Inner bevel and status notch",
+      "Push equal to sidewall depth"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "skeuomorphism, 3d, button, active, css, btn "
+  },
+  {
+    "id": "022-porcelain-saddle",
+    "number": 22,
+    "name": "Porcelain saddle",
+    "category": "3D & Physical",
+    "author": "faxriddin20",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/faxriddin20_tall-kangaroo-61.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/faxriddin20_tall-kangaroo-61.html",
+        "sha256": "ed0b11200e2f4f836016eae391b4cd41fa6168bbb9705ff20798963fb19e9ec1"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "White on gray is weak; floating blur",
+    "improvements": [
+      "Ceramic saddle geometry",
+      "Dark reading plane with cap and base",
+      "Defined travel and recessed state"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, neumorphism, 3d, minimalist, button "
+  },
+  {
+    "id": "023-tilted-graphite",
+    "number": 23,
+    "name": "Tilted graphite",
+    "category": "3D & Physical",
+    "author": "seyed-mohsen-mousavi",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_bitter-snail-5.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/seyed-mohsen-mousavi_bitter-snail-5.html",
+        "sha256": "12419958f736a6320ba4461fbb1d87b33083533dd9aaa5b450dc9092094aa1bd"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Blurred tilted block lacks readable defined edge",
+    "improvements": [
+      "Asymmetric bevel and exposed side face",
+      "Specular graphite seam",
+      "Diagonal physical travel"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "3d, black, button, dark, shadow, rotate, box-shadow "
+  },
+  {
+    "id": "024-iridescent-slab",
+    "number": 24,
+    "name": "Iridescent slab",
+    "category": "3D & Physical",
+    "author": "Spacious74",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_helpless-tiger-55.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Spacious74_helpless-tiger-55.html",
+        "sha256": "4c8d2d87e86bb6c81d495edddf17db0aef050a51cc6375bbe12144de2334ecf5"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin rainbow rim with little chassis depth",
+    "improvements": [
+      "Anodized dual-layer rim",
+      "Longer specular tick",
+      "Five-pixel physical chassis press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "3d, button, realistic, code, social media, neo "
+  },
+  {
+    "id": "025-ceramic-blue-cap",
+    "number": 25,
+    "name": "Ceramic blue cap",
+    "category": "3D & Physical",
+    "author": "AqFox",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AqFox_fat-ladybug-84.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AqFox_fat-ladybug-84.html",
+        "sha256": "325f6fcc5c427c0d719d55a8be949935bbbc794ce5ad519af114fe1c7d50de15"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Stark square, large text and subtle optical separation",
+    "improvements": [
+      "Curved lower keycap profile",
+      "Layered enamel shading",
+      "Key travels into housing"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "3d, blue, button, glossy "
+  },
+  {
+    "id": "026-winter-tram",
+    "number": 26,
+    "name": "Winter tram",
+    "category": "3D & Physical",
+    "author": "KhelVers",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/KhelVers_orange-lionfish-62.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/KhelVers_orange-lionfish-62.html",
+        "sha256": "cea5e4620c8a0c8e4c87bfdab028e50e759df09c0b6b8325024bdfc9c1b11e24"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Simple drawn white/lilac outlined stack",
+    "improvements": [
+      "Double physical plinth",
+      "Seasonal snow crystal",
+      "Four-stage cap shadow and press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, 3d, button "
+  },
+  {
+    "id": "027-safety-mushroom",
+    "number": 27,
+    "name": "Safety mushroom",
+    "category": "3D & Physical",
+    "author": "NguyenHaiNam24082000",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/NguyenHaiNam24082000_nervous-insect-23.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/NguyenHaiNam24082000_nervous-insect-23.html",
+        "sha256": "dbd357a2822b7eeefd345beb4d499a05bae07c8454bbabbb0bcddaf9f0aa89e4"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Hazard surround dominates the giant square",
+    "improvements": [
+      "Compact red molded mushroom",
+      "Hazard flange masked to rim",
+      "Physical travel separate from flange design"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "skeuomorphism, button, emergency "
+  },
+  {
+    "id": "028-ivory-return-key",
+    "number": 28,
+    "name": "Ivory return key",
+    "category": "3D & Physical",
+    "author": "r7chardgh",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_stale-wombat-66.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_stale-wombat-66.html",
+        "sha256": "7b340a49df7667e67809a73d0b843f944ca46bc89c3d1d74e8c055bb4b29a1c0"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Tiny isometric key and diagonal word",
+    "improvements": [
+      "Wider beveled return key",
+      "Return arrow and bottom material ridge",
+      "Press follows diagonal depth"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "3d, button, keyboard style "
+  },
+  {
+    "id": "029-inset-porcelain-well",
+    "number": 29,
+    "name": "Inset porcelain well",
+    "category": "3D & Physical",
+    "author": "adamgiebl",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_good-mouse-67.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_good-mouse-67.html",
+        "sha256": "742f1ce42408c63d345f2be6196eb3caa192c9d491bfa45987a0706d23b30421"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Shallow grayscale indent lacks definition",
+    "improvements": [
+      "Ceramic retaining frame",
+      "Dark copy and inset material mark",
+      "Concavity deepens on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "neumorphism, button "
+  },
+  {
+    "id": "030-candy-green-lever",
+    "number": 30,
+    "name": "Candy green lever",
+    "category": "3D & Physical",
+    "author": "Louis-Olivier Brassard",
+    "source_repository": "loup-brun/buttons",
+    "source_commit": "5b44621dcd82dbff924398f4fd12a780a8012112",
+    "source_url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source-index.html",
+        "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/index.html",
+        "sha256": "ac570cab1d4bf8de477261faa2c596811fe888d03b1094c18152f91c88dae1d8"
+      },
+      {
+        "path": "original/source-main.css",
+        "url": "https://github.com/loup-brun/buttons/blob/5b44621dcd82dbff924398f4fd12a780a8012112/main.css",
+        "sha256": "627399653c894beaa103229a03a9395dab2ca785d9b94e0228c1d854372adbc4"
+      }
+    ],
+    "preview_conversion": "Exact original HTML and CSS files preserved; preview extracts the primary button for gamma, preserves its wrapper and omits remote font import.",
+    "original_weaknesses": "Original candy has weak white contrast, generic pill",
+    "improvements": [
+      "Distinct lever geometry and candy rivet",
+      "Enamel highlight and dark lettering",
+      "Five-pixel green plinth compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gamma"
   }
 ]
