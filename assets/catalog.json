@@ -2738,5 +2738,405 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "button, download "
+  },
+  {
+    "id": "071-purple-circuit-gate",
+    "number": 71,
+    "name": "Purple circuit gate",
+    "category": "Cyberpunk & Gaming",
+    "author": "Dashrath-Sharma",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_popular-cobra-99.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_popular-cobra-99.html",
+        "sha256": "4f4544cc3459f814d601567b3dd704c91e31db27a36b4c8285b09a880c331fca"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The clipped transparent parallelogram hides rails until hover, and its long delays postpone feedback.",
+    "improvements": [
+      "Futuristic circuit gate visible at rest",
+      "Opposing violet brackets and unskewed label improve reading",
+      "Instant border travel and compressed illuminated state"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, active, neon, futuristic, animated, border, advanced, transparent "
+  },
+  {
+    "id": "072-arcade-ignition",
+    "number": 72,
+    "name": "Arcade ignition",
+    "category": "Cyberpunk & Gaming",
+    "author": "vishal2231179",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vishal2231179_breezy-insect-31.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vishal2231179_breezy-insect-31.html",
+        "sha256": "38a5077f83c6e285b0756b1d8b1a2e32f96216736ce0a87aa58f3fe98d0fed1e"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The nearly black surface and muted gray text lose the sense of a launch action; hover changes text size.",
+    "improvements": [
+      "Warm amber launch triangle inside a graphite machine key",
+      "Carved lower casing and clean high-contrast text",
+      "Raised hover and deep arcade compression without type resizing"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "black, button, game, click animation, hover button, #button, 3d button, button hover effect  "
+  },
+  {
+    "id": "073-retro-cartridge",
+    "number": 73,
+    "name": "Retro cartridge",
+    "category": "Cyberpunk & Gaming",
+    "author": "TanimMahbub",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TanimMahbub_selfish-goat-90.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/TanimMahbub_selfish-goat-90.html",
+        "sha256": "a31683a2d3e43f5f6d7fc96ae2e67f0a8555f35d7f2ed67cc0bf893b5b4976fa"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Flat orange box offers little arcade character beyond a square shadow.",
+    "improvements": [
+      "Stepped cartridge housing with dark ribbed vent",
+      "Cream pixel-like uppercase with a chamfered opposite edge",
+      "Vent lights under hover; physical cartridge travels to its docking edge"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, button, shadow, retro, click, click effect, box-shadow "
+  },
+  {
+    "id": "074-hazard-race-pedal",
+    "number": 74,
+    "name": "Hazard race pedal",
+    "category": "Cyberpunk & Gaming",
+    "author": "VashonG",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_rotten-frog-52.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/VashonG_rotten-frog-52.html",
+        "sha256": "83f63e46df1541203e87f20dc31e1ac7a63d5917546e682272fbe18fdda3b76b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "A heavy continuous glare competes with the label during the tilt.",
+    "improvements": [
+      "Racing pedal perspective with a distinct checker-edge panel",
+      "High-contrast chevron signal and stationary reading area",
+      "Single springy pedal tilt on hover and deliberate downward travel"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "flashy, button, game, 3d button, shimmer, cred, neopop "
+  },
+  {
+    "id": "075-voxel-console",
+    "number": 75,
+    "name": "Voxel console",
+    "category": "Cyberpunk & Gaming",
+    "author": "asgardOP",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/asgardOP_quiet-panther-30.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/asgardOP_quiet-panther-30.html",
+        "sha256": "51fa8307819dd313eb46a06b0ffff3804ff48d4792bef6cc8842fd023d8f9215"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Original solid gray block uses a bright green full-face hover with white text, obscuring foreground contrast.",
+    "improvements": [
+      "Embossed stone-grid texture and green voxel status block",
+      "Dark readable mono label remains stable over stone",
+      "Voxel rises on hover; bevel reverses during step-like mechanical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, button, hover, smooth, game, html, css "
+  },
+  {
+    "id": "076-spectral-terminal",
+    "number": 76,
+    "name": "Spectral terminal",
+    "category": "Cyberpunk & Gaming",
+    "author": "isfandiyor132",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/isfandiyor132_witty-falcon-39.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/isfandiyor132_witty-falcon-39.html",
+        "sha256": "5ece4b6e321d682df2b7397b49c4b616478e87d6f78a21ed1604fbca8152fcc6"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Rapid continuous hue rotation can distract; the bright flat frame has little dimensionality.",
+    "improvements": [
+      "Chiseled spectral bevel encloses charcoal readout",
+      "Separate square data indicator with legible static colors",
+      "One discrete indicator rotation, then inset active pressure"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, hover, square, neon, futuristic "
+  },
+  {
+    "id": "077-warp-conduit",
+    "number": 77,
+    "name": "Warp conduit",
+    "category": "Cyberpunk & Gaming",
+    "author": "flxderdev",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/flxderdev_fast-treefrog-50.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/flxderdev_fast-treefrog-50.html",
+        "sha256": "ceb8fd0c76bd4c93591c69fee502b8755172216a3341610642e657c7ab97f943"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The original conventional gradient pill relies on moving background colors and diffuse glow.",
+    "improvements": [
+      "Twisted conduit silhouette with serialized light trace",
+      "High-contrast typography against a deep-violet core",
+      "Finite diagonal pulse and compact press; no looping animation"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "gradient, button, modern, futuristic "
+  },
+  {
+    "id": "078-crosshair-launch",
+    "number": 78,
+    "name": "Crosshair launch",
+    "category": "Cyberpunk & Gaming",
+    "author": "Cevorob",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cevorob_serious-shrimp-82.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cevorob_serious-shrimp-82.html",
+        "sha256": "5c9e00af6bb485b42e3c15065f0b0a4c5c110f6e7767099f198352b0246e3b23"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin expanding crosshair frame changes silhouette on hover and can obscure focus affordance.",
+    "improvements": [
+      "Layered target sight with visible static crosshair",
+      "Chiseled pale casing and deliberate game typography",
+      "Target ring contracts on hover while click moves physical face"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, game, crosshair "
+  },
+  {
+    "id": "079-glitch-split",
+    "number": 79,
+    "name": "Glitch split",
+    "category": "Cyberpunk & Gaming",
+    "author": "r7chardgh",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/r7chardgh_shaggy-octopus-89.html",
+        "sha256": "ec2e732f40b6bb8bb7e25f1b2b171cef01a4076e0335cdfef86676aa5cc49b3a"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Infinite shaking and repeated color shifts undermine readability and can be uncomfortable.",
+    "improvements": [
+      "Offset cyan and rose channel edges are static at rest",
+      "Dark scanline texture and stable white type",
+      "Single channel separation on hover with decisive pressed offset; no flashing"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, hover, glitch "
+  },
+  {
+    "id": "080-pixel-blue-relay",
+    "number": 80,
+    "name": "Pixel blue relay",
+    "category": "Cyberpunk & Gaming",
+    "author": "B.C.Rikko",
+    "source_repository": "nostalgic-css/NES.css",
+    "source_commit": "b1cc9944aae3274461c747d7ad1cab31df45e78c",
+    "source_url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/docs/script.js",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source-docs.js",
+        "url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/docs/script.js",
+        "sha256": "6b3d371a469a79d54d04a5a57ee83168a04f2b1b55cf0cba78075bee6fde4e7b"
+      },
+      {
+        "path": "original/source-buttons.scss",
+        "url": "https://github.com/nostalgic-css/NES.css/blob/b1cc9944aae3274461c747d7ad1cab31df45e78c/scss/elements/buttons.scss",
+        "sha256": "21c5cb306fe86a8e010df39b67eba9d168a883afe89ccf0b92b20d69968da1a2"
+      },
+      {
+        "path": "original/compiled-v2.3.0.css",
+        "url": "https://unpkg.com/nes.css@2.3.0/css/nes.min.css",
+        "sha256": "c0b52769a408118ac6ca92d8940e77dba8ab92e97809c43658484f81ea83b756"
+      }
+    ],
+    "preview_conversion": "Pinned docs and SCSS preserved; separate preview uses compiled official NES.css v2.3.0.",
+    "original_weaknesses": "NES primary has a recognizable hard-pixel silhouette; the generic block lacks an action/status cue and stronger physical contrast.",
+    "improvements": [
+      "Retained pixel-style blue frame with stepped double edge",
+      "Contrasting amber relay indicator adds arcade affordance",
+      "Step-motion illumination and reversed keycap edges on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "pixel console"
   }
 ]
