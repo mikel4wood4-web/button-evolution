@@ -3528,5 +3528,395 @@
     ],
     "background": "#191b28",
     "original_tags": "button, hover effect, cool btn "
+  },
+  {
+    "id": "091-porcelain-access",
+    "number": 91,
+    "name": "Porcelain access",
+    "category": "Modern SaaS",
+    "author": "elijahgummer",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_sweet-rabbit-5.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/elijahgummer_sweet-rabbit-5.html",
+        "sha256": "9b19b5fb6adc1def6320265da0081b244606462ec1eb96ef8a3f93a78d2784cc"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Neutral molded rectangle lacks a directional access affordance",
+    "improvements": [
+      "Ceramic cap with graduated molded rim",
+      "Separate raised arrow key gives directional cue and improves geometry",
+      "Key depresses independently on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, login, 3d, button, modern, click effect "
+  },
+  {
+    "id": "092-carbon-mode-switch",
+    "number": 92,
+    "name": "Carbon mode switch",
+    "category": "Modern SaaS",
+    "author": "ZiyadOuamna",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ZiyadOuamna_hungry-penguin-18.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ZiyadOuamna_hungry-penguin-18.html",
+        "sha256": "e5d4efc7cabff6986693ffdfc130e722a2c197e61c43456ea7820579e608eb49"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Strong aqua hover competes with oversized gray labeling and shift in scale",
+    "improvements": [
+      "Dual-material carbon tile anchors a clear mode control",
+      "Inset ceramic disk provides a legible state cue with constrained movement",
+      "Local pressed-state toggle and independent reversible disk"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, active, like, dark, light, shadow, modern, click "
+  },
+  {
+    "id": "093-green-document-submit",
+    "number": 93,
+    "name": "Green document submit",
+    "category": "Modern SaaS",
+    "author": "mi-series",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_wicked-sloth-7.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mi-series_wicked-sloth-7.html",
+        "sha256": "95a40834ceb92ed30fe683381c493e23b2836aca78a60c112f2906b4e7ab10cc"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Playful tilted plate and handwritten font can be unclear for business actions",
+    "improvements": [
+      "Elevated green plinth with separately defined white document plate",
+      "Compact check cell and orderly sans-serif label",
+      "Hover levels the plate and press recesses the surface"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, material design, 3d, green, minimalist, button, click, btn "
+  },
+  {
+    "id": "094-status-ready",
+    "number": 94,
+    "name": "Status ready",
+    "category": "Modern SaaS",
+    "author": "AyuuLima",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AyuuLima_modern-wasp-21.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/AyuuLima_modern-wasp-21.html",
+        "sha256": "8cc4657087fffd0dba2ef45c6ce99c38f64cd16995a77238aa6c09ce60c0be1c"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Forty-pixel black tile relies on broad surrounding gradient effect",
+    "improvements": [
+      "Solid dark-green equipment casing with defined recessed lamp",
+      "Status bloom stays bounded inside the lamp",
+      "Clear 48+ touch target and tactile pressure with logical emphasis"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, material design, neumorphism, animation, gradient, button "
+  },
+  {
+    "id": "095-terminal-dispatch",
+    "number": 95,
+    "name": "Terminal dispatch",
+    "category": "Modern SaaS",
+    "author": "Rudra1725",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rudra1725_splendid-fish-19.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rudra1725_splendid-fish-19.html",
+        "sha256": "62594005fc2fdc3d62ccce6d844d1cbce0f1516e556d58c3a444e14a79b57305"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Simple greater-than character and white inset shadow look like unstyled terminal UI",
+    "improvements": [
+      "Carved ivory prompt cell separates command from content",
+      "Status tick and quiet edge establish a dispatch hierarchy",
+      "Prompt advances on hover while press gives tangible feedback"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, material design, 3d, button, hover, active "
+  },
+  {
+    "id": "096-silver-dispatch",
+    "number": 96,
+    "name": "Silver dispatch",
+    "category": "Modern SaaS",
+    "author": "Cobp",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cobp_wet-mayfly-67.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Cobp_wet-mayfly-67.html",
+        "sha256": "bb342401b992c8e87ac217365226f8d9fbe016a7cfdb406ea5103a3cfc4c5f26"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Single rounded shell does not strongly separate the paper plane from label",
+    "improvements": [
+      "Precision-milled silver plate with sidewall",
+      "Paper-plane silhouette in an independent blue icon panel",
+      "Plane lifts diagonally on hover and retracts with physical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "material design, 3d, button, rounded, light "
+  },
+  {
+    "id": "097-bookmark-badge",
+    "number": 97,
+    "name": "Bookmark badge",
+    "category": "Modern SaaS",
+    "author": "vinodjangid07",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_heavy-badger-29.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_heavy-badger-29.html",
+        "sha256": "23c7d08778d29b2f76082336b1861be36bfb18ba4b055c405ca61cb4b00cdcc3"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Small pill has a tiny bookmark and no retained saved state",
+    "improvements": [
+      "Fitted indigo flag with notched silhouette and readable label",
+      "Visible retained selection and aria-pressed on actual local toggle",
+      "Flag tracks vertically on hover, preserving touch spacing"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, save, hover effect, click effect, bookmark "
+  },
+  {
+    "id": "098-slate-command",
+    "number": 98,
+    "name": "Slate command",
+    "category": "Modern SaaS",
+    "author": "Kabak",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Kabak_unlucky-treefrog-77.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Kabak_unlucky-treefrog-77.html",
+        "sha256": "87a8ac72d7aa62b3f3c0d9aeb39eb13e96644a1856cb3d97cf62b1040f7663ad"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Dim gray copy is low contrast against the dark command surface",
+    "improvements": [
+      "Slate command chassis with clear bright monospaced type",
+      "Fitted return key renders physical hierarchy instead of extra glow",
+      "Separate key travel and realistic shell compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, dark, modern, sleek "
+  },
+  {
+    "id": "099-azure-inline-action",
+    "number": 99,
+    "name": "Azure inline action",
+    "category": "Modern SaaS",
+    "author": "Wlidha09",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Wlidha09_neat-bird-56.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Wlidha09_neat-bird-56.html",
+        "sha256": "1c2f7ffb875ef08c4f2e28f1a10226760c48baa87105cff7bcf573ce13cc660e"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Outline-only SVG effect offers little emphasis when not hovered",
+    "improvements": [
+      "Asymmetric azure action surface with stable white typography",
+      "Progressive bottom rule echoes the original outline animation",
+      "Directional arrow slides in existing space; press recesses the body"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, hover, modern, animated "
+  },
+  {
+    "id": "100-developer-notebook",
+    "number": 100,
+    "name": "Developer notebook",
+    "category": "Modern SaaS",
+    "author": "adamgiebl",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_massive-insect-65.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/adamgiebl_massive-insect-65.html",
+        "sha256": "7f4bdc4ec2228cd8ed3594143a5b88d7af17641cf38130b8a61602df6713f310"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Blue beveled rectangle has generic styling and weak coding-specific affordance",
+    "improvements": [
+      "Notebook-like light surface with cobalt stitched edge",
+      "Separated code key badge and crisp monospace lettering",
+      "Key moves independently and dotted rule changes with tactile compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "blue, button, modern "
   }
 ]
