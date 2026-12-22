@@ -6,18 +6,36 @@
 
 **[Explore this collection / افتح المجموعة الأولى](https://github.com/yazanzozopeak/button-evolution/tree/batch-01-neon-glow)**
 
-A work-in-progress open-source library of 100 original buttons and 100 independently redesigned versions. Each batch will live in its own branch so it can be imported without carrying other categories. The `main` branch will unite the interactive gallery and navigation. **Batch 01 is available now; the remaining categories are in progress.**
+## 02 · Glassmorphism | زجاج وشفافية
 
-مكتبة قيد التطوير من 100 زر أصلي و100 تصميم مطور مستقل. كل مجموعة لها فرع مستقل حتى تستطيع نسخها إلى مشروعك دون خلطها ببقية التصاميم. الفرع `main` سيضم المعرض والخريطة. **المجموعة الأولى جاهزة الآن؛ البقية قيد التنفيذ.**
+![Batch 02 before and after](previews/batch-02-glassmorphism-overview.webp)
+
+**[Explore collection 02 / افتح المجموعة الثانية](https://github.com/yazanzozopeak/button-evolution/tree/batch-02-glassmorphism)**
+
+## 03 · 3D & Physical | ثلاثي الأبعاد وملموس
+
+![Batch 03 before and after](previews/batch-03-3d-physical-overview.webp)
+
+**[Explore collection 03 / افتح المجموعة الثالثة](https://github.com/yazanzozopeak/button-evolution/tree/batch-03-3d-physical)**
+
+## 04 · Gradient & Mesh | تدرجات وشبكات
+
+![Batch 04 before and after](previews/batch-04-gradient-mesh-overview.webp)
+
+**[Explore collection 04 / افتح المجموعة الرابعة](https://github.com/yazanzozopeak/button-evolution/tree/batch-04-gradient-mesh)**
+
+A work-in-progress open-source library of 100 original buttons and 100 independently redesigned versions. Each batch will live in its own branch so it can be imported without carrying other categories. The `main` branch will unite the interactive gallery and navigation. **40 comparisons (groups 01–04) are available now; the remaining categories are in progress.**
+
+مكتبة قيد التطوير من 100 زر أصلي و100 تصميم مطور مستقل. كل مجموعة لها فرع مستقل حتى تستطيع نسخها إلى مشروعك دون خلطها ببقية التصاميم. الفرع `main` سيضم المعرض والخريطة. **40 مقارنة جاهزة بالمجموعات 01–04؛ البقية قيد التنفيذ.**
 
 ## Design map | خريطة المجموعات
 
 | Group | Category | التصنيف | Branch | Designs | Status |
 |---|---|---|---|---|---|
 | 01 | Neon & Glow | نيون وإضاءة | [batch-01-neon-glow](https://github.com/yazanzozopeak/button-evolution/tree/batch-01-neon-glow) | 1–10 | Ready / جاهز |
-| 02 | Glassmorphism | زجاج وشفافية | `batch-02-glassmorphism` | 11–20 | Pending / قيد التجهيز |
-| 03 | 3D & Physical | ثلاثي الأبعاد وملموس | `batch-03-3d-physical` | 21–30 | Pending / قيد التجهيز |
-| 04 | Gradient & Mesh | تدرجات وشبكات | `batch-04-gradient-mesh` | 31–40 | Pending / قيد التجهيز |
+| 02 | Glassmorphism | زجاج وشفافية | [batch-02-glassmorphism](https://github.com/yazanzozopeak/button-evolution/tree/batch-02-glassmorphism) | 11–20 | Ready / جاهز |
+| 03 | 3D & Physical | ثلاثي الأبعاد وملموس | [batch-03-3d-physical](https://github.com/yazanzozopeak/button-evolution/tree/batch-03-3d-physical) | 21–30 | Ready / جاهز |
+| 04 | Gradient & Mesh | تدرجات وشبكات | [batch-04-gradient-mesh](https://github.com/yazanzozopeak/button-evolution/tree/batch-04-gradient-mesh) | 31–40 | Ready / جاهز |
 | 05 | Minimal & Luxury | بسيط وفاخر | `batch-05-minimal-luxury` | 41–50 | Pending / قيد التجهيز |
 | 06 | Animated Hover | حركة عند المرور | `batch-06-animated-hover` | 51–60 | Pending / قيد التجهيز |
 | 07 | E-commerce & CTA | تجارة إلكترونية ودعوة لاتخاذ إجراء | `batch-07-ecommerce-cta` | 61–70 | Pending / قيد التجهيز |
