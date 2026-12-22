@@ -1,0 +1,78 @@
+name: Import reviewed Neon and Glow batch
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: button-evolution-import
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'yazanzozopeak/button-evolution' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Verify reviewed category and publish two refs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED: 4c9ce5218ea26dfdb13ce43cd9b87704040850613b6be8919a1adba716936966
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REPOSITORY" = yazanzozopeak/button-evolution
+          work="$(mktemp -d)"
+          trap 'rm -rf "$work"' EXIT
+          cd "$work"
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          git -c "http.extraHeader=Authorization: Basic $auth" clone --quiet --branch main --single-branch "https://github.com/$GITHUB_REPOSITORY.git" repo
+          cd repo
+          test -f bootstrap-batch-01.zip
+          printf '%s  %s\n' "$EXPECTED" bootstrap-batch-01.zip | sha256sum -c -
+          if git -c "http.extraHeader=Authorization: Basic $auth" ls-remote --heads origin refs/heads/batch-01-neon-glow | grep -q .; then
+            echo 'Category already exists; refusing overwrite.' >&2
+            exit 1
+          fi
+          python - <<'PY'
+          import pathlib, zipfile, json, hashlib
+          root=pathlib.Path('../snapshot')
+          z=zipfile.ZipFile('bootstrap-batch-01.zip')
+          assert z.testzip() is None
+          names=set()
+          for f in z.infolist():
+              p=pathlib.PurePosixPath(f.filename)
+              assert not p.is_absolute() and '..' not in p.parts and f.filename not in names
+              names.add(f.filename)
+              assert (f.filename == 'branch-README.md' or (p.parts[0]=='main' and p.parts[1] in {'buttons','assets','reports','previews','downloads','index.html'}))
+              assert (f.external_attr >> 16)&0o170000 != 0o120000
+              assert f.file_size < 4_000_000
+              if not f.is_dir():
+                  out=root.joinpath(*p.parts)
+                  out.parent.mkdir(parents=True,exist_ok=True)
+                  out.write_bytes(z.read(f))
+          data=json.loads((root/'main/assets/catalog.json').read_text())
+          assert len(data)==10 and {m['category'] for m in data}=={'Neon & Glow'}
+          assert sorted(m['number'] for m in data)==list(range(1,11))
+          for m in data:
+              d=root/'main/buttons'/m['id']
+              assert len(m['improvements'])>=3
+              for s in m['source_files']:
+                  assert hashlib.sha256((d/s['path']).read_bytes()).hexdigest()==s['sha256']
+          assert len(list((root/'main/buttons').iterdir()))==10
+          PY
+          git config user.name ZoZoPeak
+          git config user.email zozopeak@users.noreply.github.com
+          # Category branch starts independently and contains only this category, attribution and evidence.
+          git checkout --orphan batch-01-neon-glow
+          git rm -rf --ignore-unmatch .
+          cp -a ../snapshot/main/buttons ../snapshot/main/previews ../snapshot/main/reports .
+          cp ../snapshot/branch-README.md README.md
+          git add .
+          git commit -m "Batch 01: ten Neon and Glow original/evolution comparisons"
+          git checkout main
+          cp -a ../snapshot/main/. .
+          git rm bootstrap-batch-01.zip
+          # Preserve existing bilingual map; update only if the exact pending marker can be identified separately.
+          git add .
+          git commit -m "Add reviewed Neon and Glow category to the live gallery"
+          git -c "http.extraHeader=Authorization: Basic $auth" push --atomic origin refs/heads/batch-01-neon-glow:refs/heads/batch-01-neon-glow refs/heads/main:refs/heads/main
+          unset auth GH_TOKEN
