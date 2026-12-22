@@ -1,0 +1,90 @@
+name: Import reviewed Button Evolution batches
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: 'JSON object: batch number to SHA256 of staged archive'
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: button-evolution-import
+  cancel-in-progress: false
+jobs:
+  import:
+    if: github.repository == 'yazanzozopeak/button-evolution' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MANIFEST: ${{ inputs.manifest }}
+    steps:
+      - name: Verify and commit only the selected reviewed categories
+        shell: bash
+        run: |
+          set -eu
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          git -c "http.extraHeader=Authorization: Basic $auth" clone --branch main --single-branch https://github.com/yazanzozopeak/button-evolution.git repo
+          cd repo
+          git config user.name ZoZoPeak
+          git config user.email zozopeak@users.noreply.github.com
+          git config http.https://github.com/.extraHeader "Authorization: Basic $auth"
+          unset GH_TOKEN auth
+          python3 - <<'PY'
+          import hashlib,json,os,re,shutil,stat,subprocess,tempfile,zipfile
+          from pathlib import Path,PurePosixPath
+          repo=Path.cwd()
+          assert repo.name=='repo'
+          names={2:'glassmorphism',3:'3d-physical',4:'gradient-mesh',5:'minimal-luxury',6:'animated-hover',7:'ecommerce-cta',8:'cyberpunk-gaming',9:'experimental-creative',10:'modern-saas'}
+          def g(*args): return subprocess.check_output(['git',*args],text=True).strip()
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          manifest=json.loads(os.environ['MANIFEST'])
+          assert isinstance(manifest,dict) and 1<=len(manifest)<=9
+          refs=[]
+          with tempfile.TemporaryDirectory() as td:
+            for key,digest in sorted(manifest.items(),key=lambda item:int(item[0])):
+              n=int(key);assert key==str(n) and n in names and re.fullmatch('[a-f0-9]{64}',digest)
+              branch=f'batch-{n:02}-{names[n]}'
+              assert not g('ls-remote','--heads','origin',f'refs/heads/{branch}'),'Existing category will not be replaced'
+              name=f'bootstrap-batch-{n:02}.zip';src=repo/name
+              assert src.stat().st_size<15_000_000 and sha(src)==digest
+              folder=Path(td)/str(n);folder.mkdir()
+              with zipfile.ZipFile(src) as z:
+                assert sum(v.file_size for v in z.infolist())<30_000_000
+                for v in z.infolist():
+                  p=PurePosixPath(v.filename);assert not p.is_absolute() and '..' not in p.parts and chr(92) not in v.filename and not stat.S_ISLNK(v.external_attr>>16)
+                  assert str(p)=='branch-README.md' or (len(p.parts)>=3 and p.parts[0]=='main' and p.parts[1] in {'buttons','previews','reports','downloads','assets'})
+                  assert not any(part.startswith('.') for part in p.parts)
+                z.extractall(folder)
+              data=folder/'main';meta=[]
+              for item in sorted((data/'buttons').iterdir()):
+                m=json.loads((item/'metadata.json').read_text());i=int(item.name[:3]);assert i in range((n-1)*10+1,n*10+1) and m['id']==item.name and m['license']=='MIT' and len(m['improvements'])>=3
+                for ver in ('original','evolution'):
+                  for f in ('index.html','style.css','script.js','LICENSE.upstream'):assert (item/ver/f).is_file()
+                for f in m['source_files']:assert sha(item/f['path'])==f['sha256']
+                assert (item/'comparison.webp').is_file() and (data/'downloads'/f'{item.name}.zip').is_file()
+                meta.append(m)
+              assert len(meta)==10 and {int(m['id'][:3]) for m in meta}==set(range((n-1)*10+1,n*10+1))
+              cat=repo/'assets/catalog.json';old=json.loads(cat.read_text());assert len(old)==(n-1)*10
+              assert not {m['id'] for m in old}&{m['id'] for m in meta}
+              report=json.loads((data/'reports'/f'batch-{n:02}.json').read_text());assert report['count']==10
+              g('switch','--orphan',branch)
+              for d in ('buttons','reports','previews','downloads'):shutil.copytree(data/d,repo/d,dirs_exist_ok=True)
+              shutil.copyfile(folder/'branch-README.md',repo/'README.md')
+              g('add','--all');g('commit','-m',f'Batch {n:02}: 10 verified original / evolution comparisons')
+              refs.append(f'refs/heads/{branch}')
+              g('switch','main');assert src.is_file()
+              for d in ('buttons','reports','previews','downloads'):shutil.copytree(data/d,repo/d,dirs_exist_ok=True)
+              cat.write_text(json.dumps(old+meta,indent=2))
+              # Aggregate download is reconstructed from verified tree, excluding nested archives.
+              with zipfile.ZipFile(repo/'downloads/button-evolution.zip','w',zipfile.ZIP_DEFLATED) as z:
+                for d in ('buttons','reports','previews','assets'):
+                  for f in sorted((repo/d).rglob('*')):
+                    if f.is_file():z.write(f,f.relative_to(repo))
+                for f in ('index.html','README.md'):z.write(repo/f,f)
+              g('rm',name);g('add','--all');g('commit','-m',f'Publish batch {n:02}: 10 verified comparisons in main gallery')
+              print(f'Prepared {branch}: 10 originals, 10 evolutions')
+            g('push','--atomic','origin','refs/heads/main',*refs)
+            print('Published all requested verified category branches and main.')
+          PY
