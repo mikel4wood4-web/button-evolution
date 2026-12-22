@@ -1,0 +1,392 @@
+[
+  {
+    "id": "001-prismatic-capsule",
+    "number": 1,
+    "name": "Prismatic capsule",
+    "category": "Neon & Glow",
+    "author": "BurgiSimon",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_strange-hound-0.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_strange-hound-0.html",
+        "sha256": "d9bb671a30609835a275bce6874d53ce2d6d1ff0c7c5708f168b739513af0849"
+      }
+    ],
+    "original_weaknesses": "White halo blurs the border, little material definition, weak press.",
+    "improvements": [
+      "Chrome optical bands and inner rim",
+      "A controlled moving glint",
+      "Pressed casing compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "flashy, 3d, white, gradient, button, hover, smooth, neon "
+  },
+  {
+    "id": "002-crimson-interlock",
+    "number": 2,
+    "name": "Crimson interlock",
+    "category": "Neon & Glow",
+    "author": "hamoode-taha-04",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hamoode-taha-04_red-cobra-61.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/hamoode-taha-04_red-cobra-61.html",
+        "sha256": "ea7189647437b70f03a680ce62e0eaf06a4cbbc706c561a179133986bb374b2f"
+      }
+    ],
+    "original_weaknesses": "Neutral until hover, intense red glow obscures action, tiny target.",
+    "improvements": [
+      "Resting danger chassis and cut-corner silhouette",
+      "A trapped X badge and status rail",
+      "Badge rotation and press travel"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "flashy, red, button, glow, delete, click, box-shadow, buttons "
+  },
+  {
+    "id": "003-ion-latch",
+    "number": 3,
+    "name": "Ion latch",
+    "category": "Neon & Glow",
+    "author": "BurgiSimon",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_wonderful-seahorse-35.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/BurgiSimon_wonderful-seahorse-35.html",
+        "sha256": "a4b5227572f78ee1be1e63515c52befe511ad04c9c3303809217cc0d117ffecb"
+      }
+    ],
+    "original_weaknesses": "Neutral rectangle, no clear latch or green resting material.",
+    "improvements": [
+      "Asymmetric latch shape",
+      "Ribbed LED grip",
+      "Four-pixel physical travel"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "simple, green, gradient, button, glow, html, css, click animation "
+  },
+  {
+    "id": "004-signal-brackets",
+    "number": 4,
+    "name": "Signal brackets",
+    "category": "Neon & Glow",
+    "author": "Dashrath-Sharma",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_wet-zebra-95.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Dashrath-Sharma_wet-zebra-95.html",
+        "sha256": "2c9794a9f7451ee1ced40c88e1edb666f3605b2ba1e102de4e8494b2549f68f6"
+      }
+    ],
+    "original_weaknesses": "Floating corners and low red contrast hide clickable area.",
+    "improvements": [
+      "Defined dark enclosure",
+      "Coherent perimeter corner rails",
+      "Lighter terminal typography and pressed fill"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "button, hover, glow, code, border, box "
+  },
+  {
+    "id": "005-halo-power",
+    "number": 5,
+    "name": "Halo power",
+    "category": "Neon & Glow",
+    "author": "umairmanzoor1143",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/umairmanzoor1143_cuddly-jellyfish-95.html",
+        "sha256": "ab2d7f22b72f0561ce04472890b59001cb164c4e2b092ef04ca6f9f174a0f557"
+      }
+    ],
+    "original_weaknesses": "White rectangular rest state does not indicate persistent power.",
+    "improvements": [
+      "Independent halo ring and power stem",
+      "Indigo illuminated module and reactive bloom",
+      "Real ARIA pressed toggle and tactile compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "loading, button, on, off, glow, circle, rotate, click "
+  },
+  {
+    "id": "006-aurora-sign-up",
+    "number": 6,
+    "name": "Aurora sign-up",
+    "category": "Neon & Glow",
+    "author": "zanina-yassine",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/zanina-yassine_perfect-penguin-77.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/zanina-yassine_perfect-penguin-77.html",
+        "sha256": "fd900e1d463cb7c01728dbecd111c7ac647b5201217772201c659b87907ed005"
+      }
+    ],
+    "original_weaknesses": "Faint gray word and hidden bottom light make CTA unclear.",
+    "improvements": [
+      "Defined bottom optical arc",
+      "Directional lens badge and rounded shell",
+      "Motion and press states independent of the label"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "blue, minimalist, gradient, button, hover, rounded, dark, glow "
+  },
+  {
+    "id": "007-night-orbit",
+    "number": 7,
+    "name": "Night orbit",
+    "category": "Neon & Glow",
+    "author": "Bartek1238462",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Bartek1238462_dry-parrot-99.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Bartek1238462_dry-parrot-99.html",
+        "sha256": "9ae19cef73afecb70f155511bc2fd29bb8b53fc289960a740b7485d586245fe3"
+      }
+    ],
+    "original_weaknesses": "Black resting capsule hides neon character.",
+    "improvements": [
+      "Always-visible conic perimeter",
+      "Secondary dashed orbital outline",
+      "Pressed core keeps boundary visible"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "button, hover, neon, hover effect "
+  },
+  {
+    "id": "008-phosphor-copy",
+    "number": 8,
+    "name": "Phosphor copy",
+    "category": "Neon & Glow",
+    "author": "vinodjangid07",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_stale-hound-2.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_stale-hound-2.html",
+        "sha256": "e59569ea266e095489d50d7ac8472cf624c28e6c9b9523a49bc35e43c9e9faf4"
+      }
+    ],
+    "original_weaknesses": "Tiny glyph and flat gray surface weaken control.",
+    "improvements": [
+      "Terminal chassis with separately layered icon",
+      "Two sheets lift independently",
+      "Actual copy feedback and accurate failure state"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "button, neon, copy, hover effect "
+  },
+  {
+    "id": "009-mirror-tube",
+    "number": 9,
+    "name": "Mirror tube",
+    "category": "Neon & Glow",
+    "author": "John-CFO",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/John-CFO_green-rabbit-93.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/John-CFO_green-rabbit-93.html",
+        "sha256": "94e63f4ec4edeacef629537b74c8e829504a24e37cc0c2e1ce8b467b48822445"
+      }
+    ],
+    "original_weaknesses": "Heavy outline and duplicated mirrored label compete for attention.",
+    "improvements": [
+      "Angled metal rim and split optical band",
+      "Controlled reflected light, no duplicated words",
+      "Physical response lowers the reflection"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "button, glow, reflection "
+  },
+  {
+    "id": "010-rose-filament",
+    "number": 10,
+    "name": "Rose filament",
+    "category": "Neon & Glow",
+    "author": "mayurd8862",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_bad-newt-60.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mayurd8862_bad-newt-60.html",
+        "sha256": "a91808c29097a54a56c9e391616cc143b2108867dcbdcd02a68eb9ed8155ff11"
+      }
+    ],
+    "original_weaknesses": "Heavy surrounding pink glow competes with the sign itself.",
+    "improvements": [
+      "Focused top filament and tapered lower housing",
+      "Visible lower indicator extends on hover",
+      "Pressed material recesses without flash"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize",
+      "delight"
+    ],
+    "background": "#191b28",
+    "preview_conversion": "Raw combined source preserved byte-for-byte; separately split markup and CSS for gallery.",
+    "original_tags": "neon, #button "
+  }
+]
