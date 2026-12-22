@@ -1958,5 +1958,395 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "sigma"
+  },
+  {
+    "id": "051-switchline",
+    "number": 51,
+    "name": "Switchline",
+    "category": "Animated Hover",
+    "author": "gharsh11032000",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_pink-elephant-19.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/gharsh11032000_pink-elephant-19.html",
+        "sha256": "6c011ad8d9c528311f2b2f51bc6376dae653eba8ce1983a6a54eb5744a043fd6"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Transparent idle state hides action and staggered timings delay feedback",
+    "improvements": [
+      "Visible framed blue rail from idle state",
+      "Fast left-to-right directional fill with stable typography",
+      "Trailing line pivots and compressed press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "animation, button, animated, hover effect, simple button, hover button, button hover effect  "
+  },
+  {
+    "id": "052-ink-curtain",
+    "number": 52,
+    "name": "Ink curtain",
+    "category": "Animated Hover",
+    "author": "ArturCodeCraft",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ArturCodeCraft_new-dog-56.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/ArturCodeCraft_new-dog-56.html",
+        "sha256": "088e0b914d15e653da1116cdcbda4ddbf69771e357e68fca5b765e2e5f2d9dee"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Black capsule switches gradient and text simultaneously; no directional intent",
+    "improvements": [
+      "Angular diagonal reveal with solid contrast zones",
+      "Distinct arrow cap moves forward without shifting text",
+      "Firm physical press and short animation"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, hover, btn, hover effect, hoverme, hover button, diia, Primary button "
+  },
+  {
+    "id": "053-wave-basin",
+    "number": 53,
+    "name": "Wave basin",
+    "category": "Animated Hover",
+    "author": "Deri-Kurniawan",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_moody-cat-79.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_moody-cat-79.html",
+        "sha256": "10a4cc2adb3e60a45da1c95a92f40dfd3f42a162da9788f6c0b3f4c1e3a928f7"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Perpetual spin and 1200ms sweeping fill generate unnecessary movement",
+    "improvements": [
+      "Raised translucent basin with solid dark blue copy",
+      "Rising tide bounded to lower silhouette, no perpetual rotation",
+      "Wave glyph lifts while body presses into base"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "blue, button, hover, smooth, hover effect, hoverme, hover button, button hover effect  "
+  },
+  {
+    "id": "054-sky-carriage",
+    "number": 54,
+    "name": "Sky carriage",
+    "category": "Animated Hover",
+    "author": "Deri-Kurniawan",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_helpless-insect-19.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Deri-Kurniawan_helpless-insect-19.html",
+        "sha256": "791fe77090625714b98a9e1bdc05a1d7062a7b033f86aef3fd0b588e58914baf"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Hover scales the whole capsule and moving fill hides the track at rest",
+    "improvements": [
+      "Visible inset carriage track with rounded shell",
+      "Local blue carriage expands instead of layout scaling",
+      "High contrast label and bounded compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, hover, click, slide, hover effect, hover button, button hover effect  "
+  },
+  {
+    "id": "055-violet-concierge",
+    "number": 55,
+    "name": "Violet concierge",
+    "category": "Animated Hover",
+    "author": "0x-Sarthak",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/0x-Sarthak_hungry-penguin-30.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/0x-Sarthak_hungry-penguin-30.html",
+        "sha256": "9701ef0e2c77ec4e6053e5be27f2906d27a2ac1a4444fa3478369c56d01385e7"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "White circle and white arrow overlap; two-second transitions delay physical feedback",
+    "improvements": [
+      "High contrast fitted arrow lens, readable at rest",
+      "Deep violet asymmetric ring tracks into long pill",
+      "Fast arrow rotation and press without unstable layout"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "button, hover, rounded, animated, hover button "
+  },
+  {
+    "id": "056-festival-hinge",
+    "number": 56,
+    "name": "Festival hinge",
+    "category": "Animated Hover",
+    "author": "estefaniarizzo",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/estefaniarizzo_dull-donkey-18.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/estefaniarizzo_dull-donkey-18.html",
+        "sha256": "d4e0f2a9d1b6c0b201dc6f9f4e1c3f4eec0ff6c9f50be0ae9d92dada5fdf41ed"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "White text over shifting bright gradient and aggressive 45-degree active rotation compromise readability",
+    "improvements": [
+      "Pastel multicolor calibrated against dark ink",
+      "Paired translucent hinged wings rotate toward center",
+      "Steady plinth and vertical physical press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, click, animated, css effect, multicolor, hover button, 3d button "
+  },
+  {
+    "id": "057-greeting-rail",
+    "number": 57,
+    "name": "Greeting rail",
+    "category": "Animated Hover",
+    "author": "Gaurav-WebDev",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Gaurav-WebDev_tall-mayfly-60.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Gaurav-WebDev_tall-mayfly-60.html",
+        "sha256": "7cec95b37f101cd77de1d7b22d52e010d076f948073fde42eb411b5a317bc2ab"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Tiny hidden fill expands 100x, external shadow spreads 200px and border disappears",
+    "improvements": [
+      "Visible double rail inside monochrome capsule",
+      "Symmetrical dark fill grows from center with no massive shadow",
+      "Rotating flower medallion and firmly bounded compression"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "black, button, dark, animated, hover effect "
+  },
+  {
+    "id": "058-tangerine-fan",
+    "number": 58,
+    "name": "Tangerine fan",
+    "category": "Animated Hover",
+    "author": "Progee45",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Progee45_lucky-turkey-67.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Progee45_lucky-turkey-67.html",
+        "sha256": "d09d52bf8991730edec6093aea19bd161806f924766ba9f5428283aff1aec467"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Flat orange pill uses vague diagonal shimmer, weak white-label contrast",
+    "improvements": [
+      "Clipped hinge-end silhouette in saturated orange",
+      "Visible circular directional fan with expanding shape",
+      "Deepened dark orange and compact press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "orange, button, animated, hover effect, fancy "
+  },
+  {
+    "id": "059-code-shutter",
+    "number": 59,
+    "name": "Code shutter",
+    "category": "Animated Hover",
+    "author": "vinodjangid07",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_average-pig-54.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_average-pig-54.html",
+        "sha256": "3e4424619a48c8fdf63c4871e26626a189641c9377145581eaf330cc1b2265f5"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Text disappears at rest and width change causes surrounding layout movement",
+    "improvements": [
+      "Terminal casing and full legible text persist at rest",
+      "Opening purple code braces retain recognizable identity",
+      "Fixed envelope and inset pressure feedback"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "animation, black, button, code, hover effect "
+  },
+  {
+    "id": "060-magenta-spring",
+    "number": 60,
+    "name": "Magenta spring",
+    "category": "Animated Hover",
+    "author": "Rodrypaladin",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_short-wasp-25.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Rodrypaladin_short-wasp-25.html",
+        "sha256": "a0e5b66c843189a13a8924bd0b09e67663b79b83249ff9852ce5dc254cb0775e"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Five pixel monocolor border and slab base flatten the spring effect",
+    "improvements": [
+      "Asymmetric sculpted housing",
+      "Distinct coiled spring icon compresses instead of generic color shift",
+      "Sidewall folds on pressure with stable readable type"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, animation, purple, pink, button, click, css, click animation "
   }
 ]
