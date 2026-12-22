@@ -210,6 +210,12 @@ Then open `templates/10-modern-saas/site-config.json` to customize `brandName`, 
 - [Buttons QA summary / تقرير اختبارات الأزرار](reports/QA-SUMMARY.md) — 100 individual comparisons verified, 20 category × viewport tests, aggregate ZIP checked.
 - [Website Templates QA report / تقرير اختبارات القوالب الكاملة](reports/TEMPLATES-QA.md) — 80/80 Playwright headless Chromium checks passed across all 10 templates × 4 pages × desktop & mobile viewports.
 
+## Related ZoZoPeak projects | مشاريع ZoZoPeak المرتبطة
+
+- [Chronicle — SaaS dashboard and landing page](https://github.com/yazanzozopeak/design-chronicle)
+- [Signal — responsive portfolio template](https://github.com/yazanzozopeak/design-signal-public)
+- [Public project directory | دليل جميع المشاريع العامة](https://github.com/yazanzozopeak/zozopeak-tools-showcase/blob/main/PROJECTS.md)
+
 ## License and credits | حقوق النشر والترخيص
 
 [CREDITS.md — full attribution and license notices / ملف الحقوق والترخيص الكامل](CREDITS.md).
