@@ -1,0 +1,37 @@
+{
+  "template": "07-ecommerce-cta",
+  "category": "E-commerce & CTA",
+  "categoryAr": "تجارة إلكترونية ودعوة لاتخاذ إجراء",
+  "brandName": "Verve Market",
+  "brandNameAr": "فيرف ماركت",
+  "dir": "ltr",
+  "heroEyebrow": "DIRECT-TO-CONSUMER COMMERCE",
+  "heroTitle": "Storefronts engineered to turn curiosity into checkout.",
+  "heroSubtitle": "Crisp product merchandising, trust-first call-to-action controls, and live merchant analytics built for modern retail brands.",
+  "colors": {
+    "--accent": "#d9532f",
+    "--accent-2": "#14453d"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

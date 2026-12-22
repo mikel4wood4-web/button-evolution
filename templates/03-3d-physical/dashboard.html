@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="03-3d-physical">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tactile Lab interactive dashboard">
+  <title>Dashboard — Tactile Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">T</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Tactile Lab</span>
+          <span class="brand-sub" data-config="category-label">3D &amp; Physical</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Production Bench</h1>
+          <p class="muted" style="margin:0;">Hardware batch assembly, QA tolerances, and firmware units</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-025-ceramic-blue-cap" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Units Assembled</div>
+            <div class="kpi-value">1,284</div>
+            <div class="kpi-delta">+14.2%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Pass Tolerance</div>
+            <div class="kpi-value">99.4%</div>
+            <div class="kpi-delta">+0.6%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Active Benches</div>
+            <div class="kpi-value">16 / 16</div>
+            <div class="kpi-delta">100%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Avg Cycle Time</div>
+            <div class="kpi-value">4m 12s</div>
+            <div class="kpi-delta">-18s</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 61%;" data-value="61" title="Mon: 61%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 66%;" data-value="66" title="Tue: 66%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 72%;" data-value="72" title="Wed: 72%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 68%;" data-value="68" title="Thu: 68%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 79%;" data-value="79" title="Fri: 79%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 85%;" data-value="85" title="Sat: 85%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 90%;" data-value="90" title="Sun: 90%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>HW-108</strong></td>
+              <td>TL-03 Field Synthesizer</td>
+              <td>Kareem F.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>420 units</td>
+              <td class="muted">6m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>HW-109</strong></td>
+              <td>Ceramic Encoder Dial</td>
+              <td>Hana L.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>1,150 units</td>
+              <td class="muted">22m ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>HW-110</strong></td>
+              <td>Ivory Mechanical Deck</td>
+              <td>Zaid T.</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>180 units</td>
+              <td class="muted">48m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>HW-111</strong></td>
+              <td>Anodized Audio Mixer</td>
+              <td>Mona E.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>310 units</td>
+              <td class="muted">1h ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>HW-112</strong></td>
+              <td>Safety Mushroom Switch</td>
+              <td>Kareem F.</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>95 units</td>
+              <td class="muted">3h ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Production Bench", "subtitle": "Hardware batch assembly, QA tolerances, and firmware units", "kpis": {"7d": [{"label": "Units Assembled", "value": "1,284", "delta": "+14.2%", "up": true}, {"label": "Pass Tolerance", "value": "99.4%", "delta": "+0.6%", "up": true}, {"label": "Active Benches", "value": "16 / 16", "delta": "100%", "up": true}, {"label": "Avg Cycle Time", "value": "4m 12s", "delta": "-18s", "up": true}], "30d": [{"label": "Units Assembled", "value": "5,410", "delta": "+19.8%", "up": true}, {"label": "Pass Tolerance", "value": "99.2%", "delta": "+0.4%", "up": true}, {"label": "Active Benches", "value": "16 / 16", "delta": "100%", "up": true}, {"label": "Avg Cycle Time", "value": "4m 20s", "delta": "-24s", "up": true}], "90d": [{"label": "Units Assembled", "value": "15,920", "delta": "+31.0%", "up": true}, {"label": "Pass Tolerance", "value": "99.1%", "delta": "+0.9%", "up": true}, {"label": "Active Benches", "value": "15 / 16", "delta": "94%", "up": true}, {"label": "Avg Cycle Time", "value": "4m 31s", "delta": "-38s", "up": true}]}, "chart_series": {"7d": [61, 66, 72, 68, 79, 85, 90], "30d": [50, 58, 64, 71, 77, 83, 88], "90d": [41, 49, 58, 66, 74, 82, 91]}, "rows": [{"id": "HW-108", "name": "TL-03 Field Synthesizer", "owner": "Kareem F.", "status": "Active", "metric": "420 units", "updated": "6m ago"}, {"id": "HW-109", "name": "Ceramic Encoder Dial", "owner": "Hana L.", "status": "Active", "metric": "1,150 units", "updated": "22m ago"}, {"id": "HW-110", "name": "Ivory Mechanical Deck", "owner": "Zaid T.", "status": "Review", "metric": "180 units", "updated": "48m ago"}, {"id": "HW-111", "name": "Anodized Audio Mixer", "owner": "Mona E.", "status": "Active", "metric": "310 units", "updated": "1h ago"}, {"id": "HW-112", "name": "Safety Mushroom Switch", "owner": "Kareem F.", "status": "Paused", "metric": "95 units", "updated": "3h ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Tactile Lab</strong> · 3D &amp; Physical Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

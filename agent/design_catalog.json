@@ -1,0 +1,312 @@
+[
+  {
+    "slug": "01-neon-glow",
+    "number": "01",
+    "category": "Neon & Glow",
+    "category_ar": "نيون وإضاءة",
+    "brand_sample": "Lumina Pulse",
+    "industry": "Developer Platform / Audio-Visual Telemetry",
+    "mode": "dark",
+    "tagline": "Real-time signal telemetry & luminous developer workflows.",
+    "tagline_ar": "منصة تتبع الإشارات الفورية وأدوات المطورين المضيئة.",
+    "accent": "#38d9ff",
+    "accent_2": "#ff6b6b",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "001-prismatic-capsule",
+      "002-crimson-interlock",
+      "003-ion-latch",
+      "004-signal-brackets",
+      "005-halo-power",
+      "006-aurora-sign-up",
+      "007-night-orbit",
+      "008-phosphor-copy",
+      "009-mirror-tube",
+      "010-rose-filament"
+    ]
+  },
+  {
+    "slug": "02-glassmorphism",
+    "number": "02",
+    "category": "Glassmorphism",
+    "category_ar": "زجاج وشفافية",
+    "brand_sample": "Aether Glass",
+    "industry": "Spatial Fintech / Cloud Treasury",
+    "mode": "dark",
+    "tagline": "Spatial wealth & cloud treasury built on translucent clarity.",
+    "tagline_ar": "منصة إدارة الثروات السحابية بتصميم زجاجي شفاف وهادئ.",
+    "accent": "#5eead4",
+    "accent_2": "#60a5fa",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "011-sapphire-lens",
+      "012-charge-chamber",
+      "013-liquid-bloom",
+      "014-ruby-frost-tooltip",
+      "015-ice-tile",
+      "016-tidal-capsule",
+      "017-smoked-prism",
+      "018-cobalt-orb",
+      "019-aqua-aperture",
+      "020-crystal-cell"
+    ]
+  },
+  {
+    "slug": "03-3d-physical",
+    "number": "03",
+    "category": "3D & Physical",
+    "category_ar": "ثلاثي الأبعاد وملموس",
+    "brand_sample": "Tactile Lab",
+    "industry": "Industrial Design / Audio Hardware Studio",
+    "mode": "light",
+    "tagline": "Precision hardware software with authentic physical press & depth.",
+    "tagline_ar": "واجهة مستوحاة من الأجهزة الملموسة بعمق ثلاثي الأبعاد حقيقي.",
+    "accent": "#e5531f",
+    "accent_2": "#1d5fd6",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "021-berry-rocker",
+      "022-porcelain-saddle",
+      "023-tilted-graphite",
+      "024-iridescent-slab",
+      "025-ceramic-blue-cap",
+      "026-winter-tram",
+      "027-safety-mushroom",
+      "028-ivory-return-key",
+      "029-inset-porcelain-well",
+      "030-candy-green-lever"
+    ]
+  },
+  {
+    "slug": "04-gradient-mesh",
+    "number": "04",
+    "category": "Gradient & Mesh",
+    "category_ar": "تدرجات وشبكات",
+    "brand_sample": "Chroma Flow",
+    "industry": "Creative AI / Brand Design Studio",
+    "mode": "light",
+    "tagline": "Fluid chromatic brand systems & creative campaign studio.",
+    "tagline_ar": "استوديو إبداعي للتدرجات اللونية السلسة والهويات البصرية.",
+    "accent": "#ff5e4d",
+    "accent_2": "#0ea5a4",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "031-spectrum-bevel",
+      "032-lilac-slipstream",
+      "033-spectral-slot",
+      "034-botanical-current",
+      "035-chromatic-tile",
+      "036-violet-constellation",
+      "037-sunset-ribbon",
+      "038-coal-pearl",
+      "039-mint-dispatch",
+      "040-ember-buckle"
+    ]
+  },
+  {
+    "slug": "05-minimal-luxury",
+    "number": "05",
+    "category": "Minimal & Luxury",
+    "category_ar": "بسيط وفاخر",
+    "brand_sample": "Maison Véra",
+    "industry": "Luxury Atelier / Architectural Hospitality",
+    "mode": "light",
+    "tagline": "Architectural minimalism & bespoke editorial hospitality.",
+    "tagline_ar": "فخامة هادئة وتصميم معماري بسيط للعلامات الراقية.",
+    "accent": "#8c6b3f",
+    "accent_2": "#181614",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "041-obsidian-invitation",
+      "042-ink-seal",
+      "043-noir-compass",
+      "044-editorial-rule",
+      "045-amethyst-stationery",
+      "046-jade-signet",
+      "047-indigo-lapel",
+      "048-gilded-ingot",
+      "049-blue-shortcut-chip",
+      "050-forest-stamp"
+    ]
+  },
+  {
+    "slug": "06-animated-hover",
+    "number": "06",
+    "category": "Animated Hover",
+    "category_ar": "حركة عند المرور",
+    "brand_sample": "Kinetic Works",
+    "industry": "Interactive Motion Studio / Digital Agency",
+    "mode": "light",
+    "tagline": "Motion-first interactive design systems & digital product engineering.",
+    "tagline_ar": "استوديو تفاعلي يركز على الحركة الدقيقة والاستجابة الفورية عند التمرير.",
+    "accent": "#059669",
+    "accent_2": "#111317",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "051-switchline",
+      "052-ink-curtain",
+      "053-wave-basin",
+      "054-sky-carriage",
+      "055-violet-concierge",
+      "056-festival-hinge",
+      "057-greeting-rail",
+      "058-tangerine-fan",
+      "059-code-shutter",
+      "060-magenta-spring"
+    ]
+  },
+  {
+    "slug": "07-ecommerce-cta",
+    "number": "07",
+    "category": "E-commerce & CTA",
+    "category_ar": "تجارة إلكترونية ودعوة لاتخاذ إجراء",
+    "brand_sample": "Verve Market",
+    "industry": "Modern E-commerce / DTC Retail",
+    "mode": "light",
+    "tagline": "High-converting modern storefront & commerce operations.",
+    "tagline_ar": "متجر إلكتروني حديث مصمم لرفع المبيعات وتحسين تجربة الشراء.",
+    "accent": "#d9532f",
+    "accent_2": "#14453d",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "061-submit-stamp",
+      "062-violet-boarding-pass",
+      "063-premium-talisman",
+      "064-pro-activation",
+      "065-download-track",
+      "066-petal-purchase",
+      "067-violet-viewing-lens",
+      "068-document-dock",
+      "069-slate-transfer",
+      "070-transfer-frame"
+    ]
+  },
+  {
+    "slug": "08-cyberpunk-gaming",
+    "number": "08",
+    "category": "Cyberpunk & Gaming",
+    "category_ar": "سايبربانك وألعاب",
+    "brand_sample": "Nexus Grid",
+    "industry": "Esports Platform / Gaming HUD",
+    "mode": "dark",
+    "tagline": "Tactical esports HUD, tournament telemetry & gaming command.",
+    "tagline_ar": "واجهة ألعاب وسايبربانك عالية التباين للبطولات والأنظمة التكتيكية.",
+    "accent": "#f3e600",
+    "accent_2": "#00e5ff",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "071-purple-circuit-gate",
+      "072-arcade-ignition",
+      "073-retro-cartridge",
+      "074-hazard-race-pedal",
+      "075-voxel-console",
+      "076-spectral-terminal",
+      "077-warp-conduit",
+      "078-crosshair-launch",
+      "079-glitch-split",
+      "080-pixel-blue-relay"
+    ]
+  },
+  {
+    "slug": "09-experimental-creative",
+    "number": "09",
+    "category": "Experimental & Creative",
+    "category_ar": "تجريبي وإبداعي",
+    "brand_sample": "Forma Studio",
+    "industry": "Avant-Garde Art Studio / Creative Collective",
+    "mode": "light",
+    "tagline": "Neo-brutalist editorial art, exhibitions & avant-garde web craft.",
+    "tagline_ar": "تصميم تجريبي جريء بطابع فني وإبداعي للمعارض والوكالات.",
+    "accent": "#1f4fff",
+    "accent_2": "#ff4d2e",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "081-heart-keepsake",
+      "082-chromatic-signature",
+      "083-paper-cascade",
+      "084-embossed-slate",
+      "085-peek-orbit",
+      "086-origami-hinge",
+      "087-pocket-file",
+      "088-sunbeam-wink",
+      "089-holographic-fold",
+      "090-golden-bell"
+    ]
+  },
+  {
+    "slug": "10-modern-saas",
+    "number": "10",
+    "category": "Modern SaaS",
+    "category_ar": "تطبيقات SaaS الحديثة",
+    "brand_sample": "Orbit Cloud",
+    "industry": "B2B SaaS / Product Analytics & Workspace",
+    "mode": "light",
+    "tagline": "Fast, crisp B2B SaaS workspace for modern engineering & product teams.",
+    "tagline_ar": "منصة SaaS عصرية ونظيفة لإدارة فرق المنتجات والتحليلات.",
+    "accent": "#2563eb",
+    "accent_2": "#0f172a",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "091-porcelain-access",
+      "092-carbon-mode-switch",
+      "093-green-document-submit",
+      "094-status-ready",
+      "095-terminal-dispatch",
+      "096-silver-dispatch",
+      "097-bookmark-badge",
+      "098-slate-command",
+      "099-azure-inline-action",
+      "100-developer-notebook"
+    ]
+  }
+]

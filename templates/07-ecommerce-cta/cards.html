@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="07-ecommerce-cta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for E-commerce &amp; CTA">
+  <title>Cards &amp; UI Kit — Verve Market</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">V</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Verve Market</span>
+          <span class="brand-sub" data-config="category-label">E-commerce &amp; CTA</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">E-commerce &amp; CTA COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Nordic Pour-Over Kit" data-desc="Borosilicate carafe with precision gooseneck kettle and walnut drip stand." data-price="$128" data-meta="4.9★ (312)">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#d9532f" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#14453d" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">BESTSELLER</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Nordic Pour-Over Kit" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Nordic Pour-Over Kit</h3>
+          <p class="muted" style="font-size:0.92rem;">Borosilicate carafe with precision gooseneck kettle and walnut drip stand.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$128</div>
+              <div class="muted" style="font-size:0.78rem;">4.9★ (312)</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Linen Weekender Tote" data-desc="Heavyweight washed Belgian linen with reinforced leather handles and laptop sleeve." data-price="$94" data-meta="Free shipping">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#d9532f" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#d9532f" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">LIMITED</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Linen Weekender Tote" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Linen Weekender Tote</h3>
+          <p class="muted" style="font-size:0.92rem;">Heavyweight washed Belgian linen with reinforced leather handles and laptop sleeve.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$94</div>
+              <div class="muted" style="font-size:0.78rem;">Free shipping</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Checkout Recovery" data-desc="Automated 1-click boarding pass reminders recovered 24.6% of abandoned carts." data-price="+24.6%" data-meta="Last 30 days">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#14453d" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#d9532f" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">CART</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Checkout Recovery" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Checkout Recovery</h3>
+          <p class="muted" style="font-size:0.92rem;">Automated 1-click boarding pass reminders recovered 24.6% of abandoned carts.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">+24.6%</div>
+              <div class="muted" style="font-size:0.78rem;">Last 30 days</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Sara Al-Khatib" data-desc="Head of Merchandising — Curating everyday design objects with ethical makers." data-price="Verified" data-meta="Amman">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#d9532f" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#14453d" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">MERCHANT</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Sara Al-Khatib" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Sara Al-Khatib</h3>
+          <p class="muted" style="font-size:0.92rem;">Head of Merchandising — Curating everyday design objects with ethical makers.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Verified</div>
+              <div class="muted" style="font-size:0.78rem;">Amman</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="Complete Desk Ritual" data-desc="Save 20% when bundling the Ceramic Espresso Set, Brass Organizer, and Flask." data-price="$189" data-meta="Save $47">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#d9532f" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#14453d" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#d9532f" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">BUNDLE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Complete Desk Ritual" data-fav-id="c5">☆</button>
+          </div>
+          <h3>Complete Desk Ritual</h3>
+          <p class="muted" style="font-size:0.92rem;">Save 20% when bundling the Ceramic Espresso Set, Brass Organizer, and Flask.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$189</div>
+              <div class="muted" style="font-size:0.78rem;">Save $47</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Omar Bakr" data-desc="Fulfillment Lead — Same-day dispatch across 18 regional warehouses." data-price="Active" data-meta="Riyadh">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#14453d" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#d9532f"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">OPS</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Omar Bakr" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Omar Bakr</h3>
+          <p class="muted" style="font-size:0.92rem;">Fulfillment Lead — Same-day dispatch across 18 regional warehouses.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Active</div>
+              <div class="muted" style="font-size:0.78rem;">Riyadh</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included E-commerce &amp; CTA Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-061-submit-stamp" type="button"><span class="be-label">Submit</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#061 Submit stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-062-violet-boarding-pass" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#062 Violet boarding pass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-063-premium-talisman" type="button"><span class="be-label">Go premium</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#063 Premium talisman</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-064-pro-activation" type="button"><span class="be-label">Get Pro now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#064 Pro activation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-065-download-track" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#065 Download track</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-066-petal-purchase" type="button"><span class="be-label">Buy now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#066 Petal purchase</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-067-violet-viewing-lens" type="button"><span class="be-label">Quick view</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#067 Violet viewing lens</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-068-document-dock" type="button"><span class="be-label">Docs</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#068 Document dock</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-069-slate-transfer" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#069 Slate transfer</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-070-transfer-frame" type="button"><span class="be-label">Download now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#070 Transfer frame</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Verve Market</strong> · E-commerce &amp; CTA Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

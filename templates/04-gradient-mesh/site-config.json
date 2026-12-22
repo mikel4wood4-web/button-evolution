@@ -1,0 +1,37 @@
+{
+  "template": "04-gradient-mesh",
+  "category": "Gradient & Mesh",
+  "categoryAr": "تدرجات وشبكات",
+  "brandName": "Chroma Flow",
+  "brandNameAr": "كروما فلو",
+  "dir": "ltr",
+  "heroEyebrow": "CHROMATIC DESIGN STUDIO",
+  "heroTitle": "Turn fluid color geometry into unforgettable digital products.",
+  "heroSubtitle": "Compose harmonious gradient meshes, interactive brand guidelines, and campaign landing pages in one radiant workspace.",
+  "colors": {
+    "--accent": "#ff5e4d",
+    "--accent-2": "#0ea5a4"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "031-spectrum-bevel",
+    "032-lilac-slipstream",
+    "033-spectral-slot",
+    "034-botanical-current",
+    "035-chromatic-tile",
+    "036-violet-constellation",
+    "037-sunset-ribbon",
+    "038-coal-pearl",
+    "039-mint-dispatch",
+    "040-ember-buckle"
+  ]
+}

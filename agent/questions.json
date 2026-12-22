@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "title": "Button Evolution Design Discovery Interview",
+  "title_ar": "أسئلة اكتشاف التصميم المناسب لمشروعك",
+  "questions": [
+    {
+      "id": "project_type",
+      "question_ar": "ما نوع الموقع أو المشروع الذي تريد بناءه؟",
+      "question_en": "What type of website or product are you building?",
+      "type": "single_choice",
+      "options": [
+        { "value": "saas", "label_ar": "منصة SaaS / لوحة تحكم أعمال / تحليلات", "label_en": "B2B SaaS / Analytics / Workspace", "weights": { "10-modern-saas": 5, "02-glassmorphism": 2 } },
+        { "value": "ecommerce", "label_ar": "متجر إلكتروني / مبيعات ومنتجات", "label_en": "E-commerce Store / DTC Retail", "weights": { "07-ecommerce-cta": 5, "04-gradient-mesh": 1 } },
+        { "value": "luxury", "label_ar": "علامة فاخرة / عقارات / فندق / أتيليه", "label_en": "Luxury Brand / Architecture / Hospitality", "weights": { "05-minimal-luxury": 5 } },
+        { "value": "gaming", "label_ar": "ألعاب / بطولات Esports / منصة تقنية جريئة", "label_en": "Gaming / Esports / Cyber HUD", "weights": { "08-cyberpunk-gaming": 5, "01-neon-glow": 2 } },
+        { "value": "dev_tech", "label_ar": "أداة مطورين / ذكاء اصطناعي / بث وإشارات", "label_en": "Developer Tool / AI / Telemetry Platform", "weights": { "01-neon-glow": 5, "10-modern-saas": 2 } },
+        { "value": "fintech", "label_ar": "تكنولوجيا مالية / محفظة / خدمات سحابية", "label_en": "Fintech / Treasury / Spatial Cloud", "weights": { "02-glassmorphism": 5, "10-modern-saas": 2 } },
+        { "value": "hardware", "label_ar": "أجهزة ومنتجات ملموسة / تصميم صناعي", "label_en": "Hardware / Industrial Design / Audio Gear", "weights": { "03-3d-physical": 5 } },
+        { "value": "agency", "label_ar": "وكالة إبداعية / معرض أعمال / براندينغ", "label_en": "Creative Agency / Portfolio / Branding", "weights": { "04-gradient-mesh": 4, "06-animated-hover": 4, "09-experimental-creative": 3 } },
+        { "value": "art_exhibition", "label_ar": "معرض فني / مجلة مستقلة / مشروع تجريبي", "label_en": "Art Exhibition / Editorial / Experimental", "weights": { "09-experimental-creative": 5, "06-animated-hover": 2 } }
+      ]
+    },
+    {
+      "id": "visual_mood",
+      "question_ar": "ما الطابع البصري (المود) الأقرب لشخصية علامتك؟",
+      "question_en": "Which visual mood best fits your brand personality?",
+      "type": "single_choice",
+      "options": [
+        { "value": "luminous_dark", "label_ar": "داكن ومضيء بإضاءة نيون دقيقة", "label_en": "Dark & luminous neon precision", "weights": { "01-neon-glow": 4, "08-cyberpunk-gaming": 2 } },
+        { "value": "frosted_glass", "label_ar": "زجاجي شفاف وهادئ (Glassmorphism)", "label_en": "Frosted translucent glass", "weights": { "02-glassmorphism": 5 } },
+        { "value": "tactile_3d", "label_ar": "ثلاثي الأبعاد وملموس كالأجهزة الحقيقية", "label_en": "Tactile 3D physical hardware feel", "weights": { "03-3d-physical": 5 } },
+        { "value": "colorful_mesh", "label_ar": "تدرجات لونية ناعمة ومشرقة", "label_en": "Fluid colorful gradients & mesh", "weights": { "04-gradient-mesh": 5 } },
+        { "value": "quiet_luxury", "label_ar": "بسيط، هادئ، وفاخر جداً (Minimal Luxury)", "label_en": "Minimal, editorial & quiet luxury", "weights": { "05-minimal-luxury": 5 } },
+        { "value": "kinetic_motion", "label_ar": "حيوي وحركات تفاعلية لافتة عند المرور", "label_en": "Kinetic & animated hover interactions", "weights": { "06-animated-hover": 5 } },
+        { "value": "high_conversion", "label_ar": "واضح، موثوق، ويدفع للشراء والتفاعل", "label_en": "Trustworthy & conversion-focused", "weights": { "07-ecommerce-cta": 4, "10-modern-saas": 3 } },
+        { "value": "bold_brutalist", "label_ar": "جريء، فني، وغير تقليدي", "label_en": "Bold, avant-garde & experimental", "weights": { "09-experimental-creative": 5, "08-cyberpunk-gaming": 2 } }
+      ]
+    },
+    {
+      "id": "theme_mode",
+      "question_ar": "هل تفضل تصميماً فاتحاً (Light) أم داكناً (Dark)؟",
+      "question_en": "Do you prefer a Light or Dark theme?",
+      "type": "single_choice",
+      "options": [
+        { "value": "light", "label_ar": "فاتح (Light)", "label_en": "Light mode", "weights": { "03-3d-physical": 2, "04-gradient-mesh": 2, "05-minimal-luxury": 2, "06-animated-hover": 2, "07-ecommerce-cta": 2, "09-experimental-creative": 2, "10-modern-saas": 2 } },
+        { "value": "dark", "label_ar": "داكن (Dark)", "label_en": "Dark mode", "weights": { "01-neon-glow": 3, "02-glassmorphism": 3, "08-cyberpunk-gaming": 3 } },
+        { "value": "either", "label_ar": "لا يهم، اختر الأنسب للمشروع", "label_en": "Either — pick what fits best", "weights": {} }
+      ]
+    },
+    {
+      "id": "brand_name",
+      "question_ar": "ما اسم العلامة التجارية أو الموقع؟",
+      "question_en": "What is your brand or website name?",
+      "type": "text",
+      "default": "My Brand"
+    },
+    {
+      "id": "hero_title",
+      "question_ar": "ما العنوان الرئيسي (Headline) الذي تريد ظهوره في الصفحة الرئيسية؟",
+      "question_en": "What main headline should appear in the Hero section?",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "id": "hero_subtitle",
+      "question_ar": "اكتب وصفاً مختصراً لمشروعك (سطر أو سطرين):",
+      "question_en": "Write a short subtitle describing your product or service:",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "id": "direction",
+      "question_ar": "ما لغة واتجاه الموقع؟",
+      "question_en": "What is the website language & text direction?",
+      "type": "single_choice",
+      "options": [
+        { "value": "rtl", "label_ar": "عربي (من اليمين لليسار - RTL)", "label_en": "Arabic (Right-to-Left - RTL)" },
+        { "value": "ltr", "label_ar": "إنجليزي (من اليسار لليمين - LTR)", "label_en": "English (Left-to-Right - LTR)" }
+      ]
+    },
+    {
+      "id": "accent_color",
+      "question_ar": "هل لديك لون أساسي مفضل للعلامة (مثال: #2563eb)؟ اتركه فارغاً لاستخدام ألوان القالب الأصلية.",
+      "question_en": "Do you have a custom brand accent color (e.g. #2563eb)? Leave blank to keep template defaults.",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "id": "images",
+      "question_ar": "هل لديك صور مخصصة تريد إضافتها (صورة الهيرو، صورة تسجيل الدخول، صور الكروت) أم تريد من الإيجنت توليدها؟",
+      "question_en": "Do you have custom images to attach (hero, login, cards), or should the agent generate them?",
+      "type": "single_choice",
+      "options": [
+        { "value": "generate", "label_ar": "ولّد لي صوراً احترافية مناسبة لتصميمي", "label_en": "Generate matching custom images for me" },
+        { "value": "provide", "label_ar": "سأعطيك مسارات الصور الخاصة بي", "label_en": "I will provide my own image paths" },
+        { "value": "keep_svg", "label_ar": "استخدم الرسومات المتجهة (SVG) المدمجة حالياً", "label_en": "Keep the built-in bespoke SVG visuals" }
+      ]
+    }
+  ]
+}
