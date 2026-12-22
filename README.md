@@ -1,2 +1,42 @@
-# button-evolution
-Button Evolution by ZoZoPeak — an open-source gallery of 100 original button designs and their creative evolutions. Work in progress.
+# Button Evolution — by ZoZoPeak
+
+A work-in-progress open-source library of 100 original buttons and 100 independently redesigned versions. Each batch will live in its own branch so it can be imported without carrying other categories. The `main` branch will unite the interactive gallery and navigation. **Branches below are planned, not yet published.**
+
+مكتبة قيد التطوير من 100 زر أصلي و100 تصميم مطور مستقل. كل مجموعة لها فرع مستقل حتى تستطيع نسخها إلى مشروعك دون خلطها ببقية التصاميم. الفرع `main` سيضم المعرض والخريطة. **الفروع أدناه قيد التجهيز ولم تُنشر بعد.**
+
+## Design map | خريطة المجموعات
+
+| Group | Category | التصنيف | Branch | Designs | Status |
+|---|---|---|---|---|---|
+| 01 | Neon & Glow | نيون وإضاءة | `batch-01-neon-glow` | 1–10 | Pending / قيد التجهيز |
+| 02 | Glassmorphism | زجاج وشفافية | `batch-02-glassmorphism` | 11–20 | Pending / قيد التجهيز |
+| 03 | 3D & Physical | ثلاثي الأبعاد وملموس | `batch-03-3d-physical` | 21–30 | Pending / قيد التجهيز |
+| 04 | Gradient & Mesh | تدرجات وشبكات | `batch-04-gradient-mesh` | 31–40 | Pending / قيد التجهيز |
+| 05 | Minimal & Luxury | بسيط وفاخر | `batch-05-minimal-luxury` | 41–50 | Pending / قيد التجهيز |
+| 06 | Animated Hover | حركة عند المرور | `batch-06-animated-hover` | 51–60 | Pending / قيد التجهيز |
+| 07 | E-commerce & CTA | تجارة إلكترونية ودعوة لاتخاذ إجراء | `batch-07-ecommerce-cta` | 61–70 | Pending / قيد التجهيز |
+| 08 | Cyberpunk & Gaming | سايبربانك وألعاب | `batch-08-cyberpunk-gaming` | 71–80 | Pending / قيد التجهيز |
+| 09 | Experimental & Creative | تجريبي وإبداعي | `batch-09-experimental-creative` | 81–90 | Pending / قيد التجهيز |
+| 10 | Modern SaaS | تطبيقات SaaS الحديثة | `batch-10-modern-saas` | 91–100 | Pending / قيد التجهيز |
+
+## Where to find each design | كيف تصل لكل تصميم
+
+```
+buttons/<number-design-name>/
+  original/      # Original source / المصدر الأصلي
+  evolution/     # Redesigned, independent code / التطوير المستقل
+  metadata.json  # Author, license, source & improvements / المصدر والترخيص والتحسينات
+  comparison.webp # Actual side-by-side screenshot / صورة مقارنة فعلية
+```
+
+**Integration:** choose a category branch, open only the desired design, and copy the appropriate independent HTML/CSS/JS from `original/` or `evolution/`. Keep original attribution and required license notices. ZIPs and actual previews will be linked as each batch is verified.
+
+**الاستخدام:** اختر فرع المجموعة، افتح مجلد الزر المطلوب وانسخ HTML/CSS/JS المناسب من `original/` أو `evolution/`. احتفظ بحقوق المؤلف والترخيص. ستضاف روابط ZIP والمعاينات الفعلية لكل دفعة بعد التحقق منها.
+
+## Original sources | المصادر الأصلية
+
+- [uiverse-io/galaxy](https://github.com/uiverse-io/galaxy)
+- [loup-brun/buttons](https://github.com/loup-brun/buttons)
+- [nostalgic-css/NES.css](https://github.com/nostalgic-css/NES.css)
+
+Originals remain credited to their authors; detailed license texts and file links will be included with each batch. / ستُنسب التصاميم لأصحابها، وتُرفق نصوص التراخيص وروابط الملفات عند النشر.
