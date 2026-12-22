@@ -2348,5 +2348,395 @@
     ],
     "background": "#e7e8ed",
     "original_tags": "simple, animation, purple, pink, button, click, css, click animation "
+  },
+  {
+    "id": "061-submit-stamp",
+    "number": 61,
+    "name": "Submit stamp",
+    "category": "E-commerce & CTA",
+    "author": "Sujanthapast0",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Sujanthapast0_shy-impala-90.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Sujanthapast0_shy-impala-90.html",
+        "sha256": "0b290a8960404be0b0507a76986bfc9fab06981bd1cbeb3c9e100fa2999f806b"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The 90\u00d740 white control has a low-weight action label and a success message attached to focus rather than a completed form submission.",
+    "improvements": [
+      "Raised cobalt stamp and clearly separated reading plane",
+      "Fitted tick rolls forward on hover without substituting an unverified success message",
+      "Three-pixel compression gives a tactile submit affordance"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": ""
+  },
+  {
+    "id": "062-violet-boarding-pass",
+    "number": 62,
+    "name": "Violet boarding pass",
+    "category": "E-commerce & CTA",
+    "author": "btongheng",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/btongheng_blue-bobcat-63.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/btongheng_blue-bobcat-63.html",
+        "sha256": "e4018f8ec18844c5a9c0eeb4161274b5a6878d78344873097e74d0c0f95cc711"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "A large skew distorts the label and active letter spacing causes layout jitter.",
+    "improvements": [
+      "Oblique ticket outline with upright typography",
+      "Perforated tear-off arrow separates action from decoration",
+      "Ticket tab pulls on hover and plinth compresses on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, purple, button, download, sign-up, social media, html, css "
+  },
+  {
+    "id": "063-premium-talisman",
+    "number": 63,
+    "name": "Premium talisman",
+    "category": "E-commerce & CTA",
+    "author": "vinodjangid07",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_brave-treefrog-18.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/vinodjangid07_brave-treefrog-18.html",
+        "sha256": "0beca8d396aa29977095b3e9e5c3d8de82006389187e7045dd0ee888705f65ff"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Gold gradient dominates the original, while its loose crown and uppercase lettering reduce refinement and the height is only 40px.",
+    "improvements": [
+      "Crown cut into a physical inset jewel",
+      "Warm engraved serif and champagne metal bezel",
+      "Faceted jewel turns while the gold body sinks on press"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "gradient, button, hover effect, gold, golden effect , subscribe, premium "
+  },
+  {
+    "id": "064-pro-activation",
+    "number": 64,
+    "name": "Pro activation",
+    "category": "E-commerce & CTA",
+    "author": "MuhammadHasann",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_dull-mole-2.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/MuhammadHasann_dull-mole-2.html",
+        "sha256": "f4176efdd91f2caac3b17893290785f03f69c657034f59330cfe3ad2ab58cb69"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The original 12px copy and slow opposing panels make the upgrade action feel small and delay reading.",
+    "improvements": [
+      "Roomy plum activation module with inset metal seam",
+      "Stable PRO identifier fitted into a compact badge",
+      "Badge shifts instantly while plinth sinks independently"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "simple, subscription, purple, button, button hover effect  "
+  },
+  {
+    "id": "065-download-track",
+    "number": 65,
+    "name": "Download track",
+    "category": "E-commerce & CTA",
+    "author": "Tsiangana",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Tsiangana_rude-wolverine-12.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Tsiangana_rude-wolverine-12.html",
+        "sha256": "b6bc5d73965b44203654d92f07ea70945e7cff8663a333455334406e0686cc81"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Hover simulates 100% completion without transferring a file, and the thick white outline is indistinct on light surfaces.",
+    "improvements": [
+      "No fabricated transfer progress; stable download label",
+      "Red-pink track and embedded chevron compartment focus attention",
+      "Single traveling indicator and recessed pressure state"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "simple, gradient, button, download, hover effect "
+  },
+  {
+    "id": "066-petal-purchase",
+    "number": 66,
+    "name": "Petal purchase",
+    "category": "E-commerce & CTA",
+    "author": "joe-watson-sbf",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/joe-watson-sbf_ordinary-turtle-50.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/joe-watson-sbf_ordinary-turtle-50.html",
+        "sha256": "5edfece521ff4b8cb3c45ca57f3925f79019cc8320e05ee9aa0efb291aa3a6a5"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "White text over a pale gradient is low contrast; replacing the purchase label with invented stock levels on hover is misleading.",
+    "improvements": [
+      "Petal-like asymmetrical shopping silhouette",
+      "Dark readable type and cranberry arrow tab",
+      "Stable purchase text with non-deceptive petal movement and push feedback"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "gradient, button, hover, shop "
+  },
+  {
+    "id": "067-violet-viewing-lens",
+    "number": 67,
+    "name": "Violet viewing lens",
+    "category": "E-commerce & CTA",
+    "author": "barisdogansutcu",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_wet-otter-24.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_wet-otter-24.html",
+        "sha256": "89995e026e443035667f68fc158e0aa2a4e32b2dcc6faf04a1e482f50bf5e0be"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Hover swaps a view action for a shop action; visual motion should not unexpectedly change its meaning.",
+    "improvements": [
+      "Sculpted violet-gold eye lens stays semantically consistent",
+      "Separate iris and dark rim add optical depth",
+      "Lens aperture enlarges subtly while the body presses"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, hover, shop "
+  },
+  {
+    "id": "068-document-dock",
+    "number": 68,
+    "name": "Document dock",
+    "category": "E-commerce & CTA",
+    "author": "barisdogansutcu",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_little-penguin-13.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/barisdogansutcu_little-penguin-13.html",
+        "sha256": "933365a523b7b1095580ed13c296e922c2c5b1d256560b09c14be5d5448998b0"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Download symbol escapes beneath the document tab on hover and changes the visual footprint.",
+    "improvements": [
+      "Compact light-mint docking rail with defined stop",
+      "Folded document icon persists at rest",
+      "Document lifts within a fixed footprint; docking frame presses down"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#191b28",
+    "original_tags": "icon, button, download "
+  },
+  {
+    "id": "069-slate-transfer",
+    "number": 69,
+    "name": "Slate transfer",
+    "category": "E-commerce & CTA",
+    "author": "Madflows",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Madflows_stale-baboon-45.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/Madflows_stale-baboon-45.html",
+        "sha256": "daa761d0b5e664f7bb15fd5d1eb35b5722a2fdd93b934fa5363ab757c74c8397"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "The original dark pill gains a generic violet wash but has no durable transfer cue.",
+    "improvements": [
+      "Anodized slate shell with physical recessed medallion",
+      "Down arrow provides readable persistent action cue",
+      "Medallion drops gently into its well and pressure reverses the inset light"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, download "
+  },
+  {
+    "id": "070-transfer-frame",
+    "number": 70,
+    "name": "Transfer frame",
+    "category": "E-commerce & CTA",
+    "author": "mrhyddenn",
+    "source_repository": "uiverse-io/galaxy",
+    "source_commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
+    "source_url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_tricky-baboon-12.html",
+    "license": "MIT",
+    "source_files": [
+      {
+        "path": "original/source.html",
+        "url": "https://github.com/uiverse-io/galaxy/blob/adbd2adde0a299a3956ea288fb444ec01891ca41/Buttons/mrhyddenn_tricky-baboon-12.html",
+        "sha256": "d72e82a1fd5a8aa15b70c9c5680b4a8e1efd4314dc8806d34a8379a83ff3ead7"
+      }
+    ],
+    "preview_conversion": "Raw original byte-for-byte; separately split HTML/CSS for preview.",
+    "original_weaknesses": "Thin decorative outer lines require extra vertical layout space; the stacked hover curtain makes the action look cramped.",
+    "improvements": [
+      "Steel bracket face with a readable high-contrast stable label",
+      "Clear arrow compartment and compact surrounding frame",
+      "Brackets retract and pressing moves the entire transfer assembly"
+    ],
+    "skills": [
+      "Anthropic frontend-design",
+      "critique",
+      "bolder",
+      "animate",
+      "delight",
+      "colorize",
+      "polish",
+      "audit",
+      "adapt",
+      "optimize"
+    ],
+    "background": "#e7e8ed",
+    "original_tags": "button, download "
   }
 ]
