@@ -1,14 +1,20 @@
 # Button Evolution — by ZoZoPeak
 
-A work-in-progress open-source library of 100 original buttons and 100 independently redesigned versions. Each batch will live in its own branch so it can be imported without carrying other categories. The `main` branch will unite the interactive gallery and navigation. **Branches below are planned, not yet published.**
+## 01 · Neon & Glow | نيون وإضاءة
 
-مكتبة قيد التطوير من 100 زر أصلي و100 تصميم مطور مستقل. كل مجموعة لها فرع مستقل حتى تستطيع نسخها إلى مشروعك دون خلطها ببقية التصاميم. الفرع `main` سيضم المعرض والخريطة. **الفروع أدناه قيد التجهيز ولم تُنشر بعد.**
+![Ten real before and after comparisons](previews/batch-01-neon-overview.webp)
+
+**[Explore this collection / افتح المجموعة الأولى](https://github.com/yazanzozopeak/button-evolution/tree/batch-01-neon-glow)**
+
+A work-in-progress open-source library of 100 original buttons and 100 independently redesigned versions. Each batch will live in its own branch so it can be imported without carrying other categories. The `main` branch will unite the interactive gallery and navigation. **Batch 01 is available now; the remaining categories are in progress.**
+
+مكتبة قيد التطوير من 100 زر أصلي و100 تصميم مطور مستقل. كل مجموعة لها فرع مستقل حتى تستطيع نسخها إلى مشروعك دون خلطها ببقية التصاميم. الفرع `main` سيضم المعرض والخريطة. **المجموعة الأولى جاهزة الآن؛ البقية قيد التنفيذ.**
 
 ## Design map | خريطة المجموعات
 
 | Group | Category | التصنيف | Branch | Designs | Status |
 |---|---|---|---|---|---|
-| 01 | Neon & Glow | نيون وإضاءة | `batch-01-neon-glow` | 1–10 | Pending / قيد التجهيز |
+| 01 | Neon & Glow | نيون وإضاءة | [batch-01-neon-glow](https://github.com/yazanzozopeak/button-evolution/tree/batch-01-neon-glow) | 1–10 | Ready / جاهز |
 | 02 | Glassmorphism | زجاج وشفافية | `batch-02-glassmorphism` | 11–20 | Pending / قيد التجهيز |
 | 03 | 3D & Physical | ثلاثي الأبعاد وملموس | `batch-03-3d-physical` | 21–30 | Pending / قيد التجهيز |
 | 04 | Gradient & Mesh | تدرجات وشبكات | `batch-04-gradient-mesh` | 31–40 | Pending / قيد التجهيز |
