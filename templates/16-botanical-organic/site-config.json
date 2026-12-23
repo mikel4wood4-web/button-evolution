@@ -1,0 +1,37 @@
+{
+  "template": "16-botanical-organic",
+  "category": "Botanical Organic",
+  "categoryAr": "نباتي عضوي",
+  "brandName": "Verdant Apothecary",
+  "brandNameAr": "فيردانت بوتانيكال",
+  "dir": "ltr",
+  "heroEyebrow": "SMALL-BATCH BOTANICALS",
+  "heroTitle": "Cold-pressed botanical rituals crafted from living soil.",
+  "heroSubtitle": "Discover traceable herbal serums, refillable apothecary glass, and batch transparency dashboards for conscious skincare brands.",
+  "colors": {
+    "--accent": "#2f5d2c",
+    "--accent-2": "#a67c52"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "031-spectrum-bevel",
+    "032-lilac-slipstream",
+    "033-spectral-slot",
+    "034-botanical-current",
+    "035-chromatic-tile",
+    "036-violet-constellation",
+    "037-sunset-ribbon",
+    "038-coal-pearl",
+    "039-mint-dispatch",
+    "040-ember-buckle"
+  ]
+}

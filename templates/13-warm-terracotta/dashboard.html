@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="13-warm-terracotta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Saffron Table interactive dashboard">
+  <title>Dashboard — Saffron Table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">S</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Saffron Table</span>
+          <span class="brand-sub" data-config="category-label">Warm Terracotta</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Hospitality Ledger</h1>
+          <p class="muted" style="margin:0;">Nightly dining covers, pantry revenue, and chef tasting bookings</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-061-submit-stamp" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Weekly Revenue</div>
+            <div class="kpi-value">$46,800</div>
+            <div class="kpi-delta">+14.8%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Booked Covers</div>
+            <div class="kpi-value">842</div>
+            <div class="kpi-delta">+9.2%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Avg Check Size</div>
+            <div class="kpi-value">$78.50</div>
+            <div class="kpi-delta">+$4.10</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Repeat Guests</div>
+            <div class="kpi-value">64%</div>
+            <div class="kpi-delta">+3.5%</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 54%;" data-value="54" title="Mon: 54%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 61%;" data-value="61" title="Tue: 61%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 68%;" data-value="68" title="Wed: 68%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 74%;" data-value="74" title="Thu: 74%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 86%;" data-value="86" title="Fri: 86%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 95%;" data-value="95" title="Sat: 95%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 91%;" data-value="91" title="Sun: 91%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>TBL-01</strong></td>
+              <td>Chef&#x27;s 7-Course Tasting</td>
+              <td>Chef Rami</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>28 seats</td>
+              <td class="muted">3m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>TBL-02</strong></td>
+              <td>Courtyard Olive Supper</td>
+              <td>Leen A.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>44 seats</td>
+              <td class="muted">14m ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>TBL-03</strong></td>
+              <td>Private Harvest Salon</td>
+              <td>Fares M.</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>$3,400</td>
+              <td class="muted">37m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>TBL-04</strong></td>
+              <td>Artisan Olive Oil Box</td>
+              <td>Nour K.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>62 boxes</td>
+              <td class="muted">1h ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>TBL-05</strong></td>
+              <td>Sunday Bakery Preorder</td>
+              <td>Chef Rami</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>Sold Out</td>
+              <td class="muted">3h ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Hospitality Ledger", "subtitle": "Nightly dining covers, pantry revenue, and chef tasting bookings", "kpis": {"7d": [{"label": "Weekly Revenue", "value": "$46,800", "delta": "+14.8%", "up": true}, {"label": "Booked Covers", "value": "842", "delta": "+9.2%", "up": true}, {"label": "Avg Check Size", "value": "$78.50", "delta": "+$4.10", "up": true}, {"label": "Repeat Guests", "value": "64%", "delta": "+3.5%", "up": true}], "30d": [{"label": "Weekly Revenue", "value": "$189,400", "delta": "+19.1%", "up": true}, {"label": "Booked Covers", "value": "3,410", "delta": "+12.8%", "up": true}, {"label": "Avg Check Size", "value": "$79.20", "delta": "+$5.00", "up": true}, {"label": "Repeat Guests", "value": "66%", "delta": "+4.2%", "up": true}], "90d": [{"label": "Weekly Revenue", "value": "$562,000", "delta": "+28.4%", "up": true}, {"label": "Booked Covers", "value": "10,120", "delta": "+21.6%", "up": true}, {"label": "Avg Check Size", "value": "$81.00", "delta": "+$6.80", "up": true}, {"label": "Repeat Guests", "value": "68%", "delta": "+6.1%", "up": true}]}, "chart_series": {"7d": [54, 61, 68, 74, 86, 95, 91], "30d": [48, 56, 63, 71, 82, 91, 88], "90d": [42, 50, 59, 68, 79, 89, 94]}, "rows": [{"id": "TBL-01", "name": "Chef's 7-Course Tasting", "owner": "Chef Rami", "status": "Active", "metric": "28 seats", "updated": "3m ago"}, {"id": "TBL-02", "name": "Courtyard Olive Supper", "owner": "Leen A.", "status": "Active", "metric": "44 seats", "updated": "14m ago"}, {"id": "TBL-03", "name": "Private Harvest Salon", "owner": "Fares M.", "status": "Review", "metric": "$3,400", "updated": "37m ago"}, {"id": "TBL-04", "name": "Artisan Olive Oil Box", "owner": "Nour K.", "status": "Active", "metric": "62 boxes", "updated": "1h ago"}, {"id": "TBL-05", "name": "Sunday Bakery Preorder", "owner": "Chef Rami", "status": "Paused", "metric": "Sold Out", "updated": "3h ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Saffron Table</strong> · Warm Terracotta Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

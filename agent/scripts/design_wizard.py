@@ -22,18 +22,9 @@ REPO_ROOT = AGENT_DIR.parent
 QUESTIONS_PATH = AGENT_DIR / "questions.json"
 TEMPLATES_DIR = REPO_ROOT / "templates"
 
-ALL_TEMPLATES = [
-    "01-neon-glow",
-    "02-glassmorphism",
-    "03-3d-physical",
-    "04-gradient-mesh",
-    "05-minimal-luxury",
-    "06-animated-hover",
-    "07-ecommerce-cta",
-    "08-cyberpunk-gaming",
-    "09-experimental-creative",
-    "10-modern-saas",
-]
+ALL_TEMPLATES = sorted(
+    p.name for p in TEMPLATES_DIR.iterdir() if p.is_dir() and p.name[:2].isdigit()
+)
 
 
 def load_questions():

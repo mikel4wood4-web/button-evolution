@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="11-swiss-editorial">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Helvetia Grid interactive dashboard">
+  <title>Dashboard — Helvetia Grid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=IBM+Plex+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">H</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Helvetia Grid</span>
+          <span class="brand-sub" data-config="category-label">Swiss Editorial</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Editorial Desk</h1>
+          <p class="muted" style="margin:0;">Issue velocity, subscriber retention, and print-to-web metrics</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-043-noir-compass" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Paid Subscribers</div>
+            <div class="kpi-value">48,920</div>
+            <div class="kpi-delta">+6.4%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Articles Published</div>
+            <div class="kpi-value">64</div>
+            <div class="kpi-delta">+12</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Avg Read Time</div>
+            <div class="kpi-value">5m 48s</div>
+            <div class="kpi-delta">+42s</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Print Preorders</div>
+            <div class="kpi-value">3,140</div>
+            <div class="kpi-delta">+18%</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 60%;" data-value="60" title="Mon: 60%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 64%;" data-value="64" title="Tue: 64%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 71%;" data-value="71" title="Wed: 71%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 69%;" data-value="69" title="Thu: 69%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 77%;" data-value="77" title="Fri: 77%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 85%;" data-value="85" title="Sat: 85%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 92%;" data-value="92" title="Sun: 92%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>ED-110</strong></td>
+              <td>Issue 42: Brutalist Concrete</td>
+              <td>Lukas M.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>14,200 reads</td>
+              <td class="muted">5m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>ED-111</strong></td>
+              <td>Basel Typography Index</td>
+              <td>Nora B.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>9,840 reads</td>
+              <td class="muted">21m ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>ED-112</strong></td>
+              <td>Modular Transit Maps</td>
+              <td>Sami H.</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>Draft v3</td>
+              <td class="muted">48m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>ED-113</strong></td>
+              <td>Annual Print Monograph</td>
+              <td>Lukas M.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>3,140 orders</td>
+              <td class="muted">2h ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>ED-114</strong></td>
+              <td>Archive Index 1972-2026</td>
+              <td>Elena K.</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>82% indexed</td>
+              <td class="muted">4h ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Editorial Desk", "subtitle": "Issue velocity, subscriber retention, and print-to-web metrics", "kpis": {"7d": [{"label": "Paid Subscribers", "value": "48,920", "delta": "+6.4%", "up": true}, {"label": "Articles Published", "value": "64", "delta": "+12", "up": true}, {"label": "Avg Read Time", "value": "5m 48s", "delta": "+42s", "up": true}, {"label": "Print Preorders", "value": "3,140", "delta": "+18%", "up": true}], "30d": [{"label": "Paid Subscribers", "value": "51,400", "delta": "+11.2%", "up": true}, {"label": "Articles Published", "value": "248", "delta": "+31", "up": true}, {"label": "Avg Read Time", "value": "5m 54s", "delta": "+51s", "up": true}, {"label": "Print Preorders", "value": "12,800", "delta": "+24%", "up": true}], "90d": [{"label": "Paid Subscribers", "value": "58,200", "delta": "+26.5%", "up": true}, {"label": "Articles Published", "value": "710", "delta": "+94", "up": true}, {"label": "Avg Read Time", "value": "6m 08s", "delta": "+1m 10s", "up": true}, {"label": "Print Preorders", "value": "36,500", "delta": "+41%", "up": true}]}, "chart_series": {"7d": [60, 64, 71, 69, 77, 85, 92], "30d": [54, 60, 66, 73, 80, 87, 94], "90d": [46, 55, 63, 71, 79, 88, 96]}, "rows": [{"id": "ED-110", "name": "Issue 42: Brutalist Concrete", "owner": "Lukas M.", "status": "Active", "metric": "14,200 reads", "updated": "5m ago"}, {"id": "ED-111", "name": "Basel Typography Index", "owner": "Nora B.", "status": "Active", "metric": "9,840 reads", "updated": "21m ago"}, {"id": "ED-112", "name": "Modular Transit Maps", "owner": "Sami H.", "status": "Review", "metric": "Draft v3", "updated": "48m ago"}, {"id": "ED-113", "name": "Annual Print Monograph", "owner": "Lukas M.", "status": "Active", "metric": "3,140 orders", "updated": "2h ago"}, {"id": "ED-114", "name": "Archive Index 1972-2026", "owner": "Elena K.", "status": "Paused", "metric": "82% indexed", "updated": "4h ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Helvetia Grid</strong> · Swiss Editorial Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,37 @@
+{
+  "template": "13-warm-terracotta",
+  "category": "Warm Terracotta",
+  "categoryAr": "تيراكوتا دافئ",
+  "brandName": "Saffron Table",
+  "brandNameAr": "سافرون تيبل",
+  "dir": "ltr",
+  "heroEyebrow": "LEVANTE & MEDITERRANEAN KITCHEN",
+  "heroTitle": "Warm hospitality from seasonal harvest to table.",
+  "heroSubtitle": "Manage evening reservations, chef tasting menus, and pantry orders with sunlit terracotta warmth and editorial charm.",
+  "colors": {
+    "--accent": "#c4522d",
+    "--accent-2": "#3d5a40"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "template": "28-slate-legal",
+  "category": "Slate Legal",
+  "categoryAr": "قانوني ومؤسسي رصين",
+  "brandName": "Aegis Counsel",
+  "brandNameAr": "إيجيس كاونسل",
+  "dir": "ltr",
+  "heroEyebrow": "ISO-27001 LEGAL WORKSPACE",
+  "heroTitle": "Close enterprise contracts with calm, auditable precision.",
+  "heroSubtitle": "Clause playbooks, redline tracking, board resolution archives, and counsel dashboards built for modern legal teams.",
+  "colors": {
+    "--accent": "#1e3a5f",
+    "--accent-2": "#475569"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

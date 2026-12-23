@@ -1,0 +1,37 @@
+{
+  "template": "14-deep-ocean-biotech",
+  "category": "Deep Ocean Biotech",
+  "categoryAr": "تقنية حيوية وأعماق البحر",
+  "brandName": "Pelagic Bio",
+  "brandNameAr": "بيلاجيك بايو",
+  "dir": "ltr",
+  "heroEyebrow": "MARINE GENOMICS PLATFORM",
+  "heroTitle": "Decode ocean biodiversity with bioluminescent precision.",
+  "heroSubtitle": "Analyze deep-sea DNA sequences, autonomous buoy telemetry, and coral restoration models in one high-clarity research lab.",
+  "colors": {
+    "--accent": "#2dd4bf",
+    "--accent-2": "#fb7185"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "011-sapphire-lens",
+    "012-charge-chamber",
+    "013-liquid-bloom",
+    "014-ruby-frost-tooltip",
+    "015-ice-tile",
+    "016-tidal-capsule",
+    "017-smoked-prism",
+    "018-cobalt-orb",
+    "019-aqua-aperture",
+    "020-crystal-cell"
+  ]
+}

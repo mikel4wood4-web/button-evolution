@@ -1,0 +1,37 @@
+{
+  "template": "17-monochrome-ink",
+  "category": "Monochrome Ink",
+  "categoryAr": "أحادي اللون حبري",
+  "brandName": "Noir Press",
+  "brandNameAr": "نوار بريس",
+  "dir": "ltr",
+  "heroEyebrow": "MONOCHROME ARCHIVE // 35MM",
+  "heroTitle": "Light, shadow, and composition without a single distraction.",
+  "heroSubtitle": "A pure monochrome showcase for fine-art photographers, print collectors, and architectural studios.",
+  "colors": {
+    "--accent": "#0a0a0a",
+    "--accent-2": "#404040"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "051-switchline",
+    "052-ink-curtain",
+    "053-wave-basin",
+    "054-sky-carriage",
+    "055-violet-concierge",
+    "056-festival-hinge",
+    "057-greeting-rail",
+    "058-tangerine-fan",
+    "059-code-shutter",
+    "060-magenta-spring"
+  ]
+}

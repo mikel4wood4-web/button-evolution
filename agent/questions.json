@@ -1,7 +1,7 @@
 {
-  "version": "1.0",
-  "title": "Button Evolution Design Discovery Interview",
-  "title_ar": "أسئلة اكتشاف التصميم المناسب لمشروعك",
+  "version": "2.0",
+  "title": "Button Evolution Design Discovery Interview (30 Templates)",
+  "title_ar": "أسئلة اكتشاف التصميم المناسب لمشروعك (30 قالباً)",
   "questions": [
     {
       "id": "project_type",
@@ -9,15 +9,15 @@
       "question_en": "What type of website or product are you building?",
       "type": "single_choice",
       "options": [
-        { "value": "saas", "label_ar": "منصة SaaS / لوحة تحكم أعمال / تحليلات", "label_en": "B2B SaaS / Analytics / Workspace", "weights": { "10-modern-saas": 5, "02-glassmorphism": 2 } },
-        { "value": "ecommerce", "label_ar": "متجر إلكتروني / مبيعات ومنتجات", "label_en": "E-commerce Store / DTC Retail", "weights": { "07-ecommerce-cta": 5, "04-gradient-mesh": 1 } },
-        { "value": "luxury", "label_ar": "علامة فاخرة / عقارات / فندق / أتيليه", "label_en": "Luxury Brand / Architecture / Hospitality", "weights": { "05-minimal-luxury": 5 } },
-        { "value": "gaming", "label_ar": "ألعاب / بطولات Esports / منصة تقنية جريئة", "label_en": "Gaming / Esports / Cyber HUD", "weights": { "08-cyberpunk-gaming": 5, "01-neon-glow": 2 } },
-        { "value": "dev_tech", "label_ar": "أداة مطورين / ذكاء اصطناعي / بث وإشارات", "label_en": "Developer Tool / AI / Telemetry Platform", "weights": { "01-neon-glow": 5, "10-modern-saas": 2 } },
-        { "value": "fintech", "label_ar": "تكنولوجيا مالية / محفظة / خدمات سحابية", "label_en": "Fintech / Treasury / Spatial Cloud", "weights": { "02-glassmorphism": 5, "10-modern-saas": 2 } },
-        { "value": "hardware", "label_ar": "أجهزة ومنتجات ملموسة / تصميم صناعي", "label_en": "Hardware / Industrial Design / Audio Gear", "weights": { "03-3d-physical": 5 } },
-        { "value": "agency", "label_ar": "وكالة إبداعية / معرض أعمال / براندينغ", "label_en": "Creative Agency / Portfolio / Branding", "weights": { "04-gradient-mesh": 4, "06-animated-hover": 4, "09-experimental-creative": 3 } },
-        { "value": "art_exhibition", "label_ar": "معرض فني / مجلة مستقلة / مشروع تجريبي", "label_en": "Art Exhibition / Editorial / Experimental", "weights": { "09-experimental-creative": 5, "06-animated-hover": 2 } }
+        { "value": "saas", "label_ar": "منصة SaaS / لوحة تحكم أعمال / تحليلات", "label_en": "B2B SaaS / Analytics / Workspace", "weights": { "10-modern-saas": 5, "02-glassmorphism": 2, "28-slate-legal": 2 } },
+        { "value": "ecommerce", "label_ar": "متجر إلكتروني / مبيعات ومنتجات / مستحضرات طبيعية", "label_en": "E-commerce Store / Retail / Organic Beauty", "weights": { "07-ecommerce-cta": 5, "16-botanical-organic": 4, "04-gradient-mesh": 1 } },
+        { "value": "luxury", "label_ar": "علامة فاخرة / فندق / منتجع / نادي خاص", "label_en": "Luxury Brand / Hotel / Desert Resort / Private Club", "weights": { "05-minimal-luxury": 5, "20-art-deco-gold": 5, "22-desert-sandstone": 4 } },
+        { "value": "gaming_media", "label_ar": "ألعاب / سينما / موسيقى وبث إذاعي", "label_en": "Gaming / Esports / Cinema / Synth Music", "weights": { "08-cyberpunk-gaming": 5, "15-retro-synthwave": 4, "25-velvet-cinema": 4, "01-neon-glow": 2 } },
+        { "value": "dev_science", "label_ar": "أداة مطورين / ذكاء اصطناعي / كوانتم / هندسة / أبحاث", "label_en": "Developer Tool / Quantum / Engineering CAD / Biotech", "weights": { "01-neon-glow": 4, "30-quantum-lab": 5, "21-blueprint-engineering": 5, "14-deep-ocean-biotech": 5, "19-industrial-carbon": 4 } },
+        { "value": "fintech", "label_ar": "تكنولوجيا مالية / بنك رقمي / محفظة", "label_en": "Fintech / Digital Banking / Cloud Treasury", "weights": { "23-mint-fintech": 5, "02-glassmorphism": 5, "10-modern-saas": 2 } },
+        { "value": "health_eco", "label_ar": "صحة وعافية / طاقة شمسية ونظيفة / مطاعم وضيافة", "label_en": "Healthcare / Clean Solar Energy / Culinary & Dining", "weights": { "12-nordic-calm": 5, "24-solar-energy": 5, "13-warm-terracotta": 5 } },
+        { "value": "edu_community", "label_ar": "تعليم وأكاديمية / جامعة / مجتمع وصنّاع محتوى / كتابة", "label_en": "EdTech / University / Creator Community / Writing App", "weights": { "18-pastel-playful": 5, "26-academic-ivory": 5, "27-coral-social": 5, "29-paper-craft": 4 } },
+        { "value": "creative_press", "label_ar": "وكالة إبداعية / صحافة ومجلات / معرض فني / تصوير", "label_en": "Creative Agency / Swiss Press / Photography / Art Studio", "weights": { "11-swiss-editorial": 5, "17-monochrome-ink": 5, "09-experimental-creative": 5, "06-animated-hover": 4, "04-gradient-mesh": 4, "03-3d-physical": 4 } }
       ]
     },
     {
@@ -26,14 +26,14 @@
       "question_en": "Which visual mood best fits your brand personality?",
       "type": "single_choice",
       "options": [
-        { "value": "luminous_dark", "label_ar": "داكن ومضيء بإضاءة نيون دقيقة", "label_en": "Dark & luminous neon precision", "weights": { "01-neon-glow": 4, "08-cyberpunk-gaming": 2 } },
-        { "value": "frosted_glass", "label_ar": "زجاجي شفاف وهادئ (Glassmorphism)", "label_en": "Frosted translucent glass", "weights": { "02-glassmorphism": 5 } },
-        { "value": "tactile_3d", "label_ar": "ثلاثي الأبعاد وملموس كالأجهزة الحقيقية", "label_en": "Tactile 3D physical hardware feel", "weights": { "03-3d-physical": 5 } },
-        { "value": "colorful_mesh", "label_ar": "تدرجات لونية ناعمة ومشرقة", "label_en": "Fluid colorful gradients & mesh", "weights": { "04-gradient-mesh": 5 } },
-        { "value": "quiet_luxury", "label_ar": "بسيط، هادئ، وفاخر جداً (Minimal Luxury)", "label_en": "Minimal, editorial & quiet luxury", "weights": { "05-minimal-luxury": 5 } },
-        { "value": "kinetic_motion", "label_ar": "حيوي وحركات تفاعلية لافتة عند المرور", "label_en": "Kinetic & animated hover interactions", "weights": { "06-animated-hover": 5 } },
-        { "value": "high_conversion", "label_ar": "واضح، موثوق، ويدفع للشراء والتفاعل", "label_en": "Trustworthy & conversion-focused", "weights": { "07-ecommerce-cta": 4, "10-modern-saas": 3 } },
-        { "value": "bold_brutalist", "label_ar": "جريء، فني، وغير تقليدي", "label_en": "Bold, avant-garde & experimental", "weights": { "09-experimental-creative": 5, "08-cyberpunk-gaming": 2 } }
+        { "value": "luminous_dark", "label_ar": "داكن ومضيء (نيون / كوانتم / سينثويف / سينما)", "label_en": "Dark & luminous (Neon / Quantum / Synthwave / Cinema)", "weights": { "01-neon-glow": 4, "30-quantum-lab": 4, "15-retro-synthwave": 4, "25-velvet-cinema": 4, "08-cyberpunk-gaming": 3 } },
+        { "value": "frosted_tech", "label_ar": "زجاجي أو هندسي تقني (Glass / Blueprint / Biotech / Carbon)", "label_en": "Frosted glass or technical dark (Glass / CAD / Biotech / Carbon)", "weights": { "02-glassmorphism": 5, "21-blueprint-engineering": 5, "14-deep-ocean-biotech": 4, "19-industrial-carbon": 4 } },
+        { "value": "tactile_paper", "label_ar": "ملموس ثلاثي الأبعاد أو ورقي دافئ (3D / Paper Craft)", "label_en": "Tactile 3D physical or warm analog paper", "weights": { "03-3d-physical": 5, "29-paper-craft": 5 } },
+        { "value": "warm_organic", "label_ar": "طبيعي ودافئ (تيراكوتا / رمال الصحراء / نباتي / هادئ)", "label_en": "Warm organic & calm (Terracotta / Desert / Botanical / Nordic)", "weights": { "13-warm-terracotta": 5, "22-desert-sandstone": 5, "16-botanical-organic": 5, "12-nordic-calm": 4 } },
+        { "value": "quiet_luxury", "label_ar": "فاخر، كلاسيكي، أو أكاديمي (Minimal Luxury / Art Deco / Ivory)", "label_en": "Luxury, Art Deco, or classic academic", "weights": { "05-minimal-luxury": 5, "20-art-deco-gold": 5, "26-academic-ivory": 4, "28-slate-legal": 3 } },
+        { "value": "vibrant_playful", "label_ar": "مشرق، ملون، وودود (تدرجات / باستيل / مرجاني / شمسي)", "label_en": "Vibrant, colorful & friendly (Mesh / Pastel / Coral / Solar)", "weights": { "04-gradient-mesh": 4, "18-pastel-playful": 5, "27-coral-social": 5, "24-solar-energy": 4, "23-mint-fintech": 4 } },
+        { "value": "editorial_bold", "label_ar": "جريء، تحريري، أو أحادي اللون (سويسري / حبري / تجريبي / حركي)", "label_en": "Bold editorial or kinetic (Swiss / Monochrome / Experimental / Hover)", "weights": { "11-swiss-editorial": 5, "17-monochrome-ink": 5, "09-experimental-creative": 5, "06-animated-hover": 5 } },
+        { "value": "clean_business", "label_ar": "نظيف وموثوق للأعمال والمتاجر (SaaS / E-commerce / Legal / Mint)", "label_en": "Clean & trustworthy business (SaaS / Store / Legal / Fintech)", "weights": { "10-modern-saas": 5, "07-ecommerce-cta": 4, "28-slate-legal": 4, "23-mint-fintech": 4 } }
       ]
     },
     {
@@ -42,8 +42,8 @@
       "question_en": "Do you prefer a Light or Dark theme?",
       "type": "single_choice",
       "options": [
-        { "value": "light", "label_ar": "فاتح (Light)", "label_en": "Light mode", "weights": { "03-3d-physical": 2, "04-gradient-mesh": 2, "05-minimal-luxury": 2, "06-animated-hover": 2, "07-ecommerce-cta": 2, "09-experimental-creative": 2, "10-modern-saas": 2 } },
-        { "value": "dark", "label_ar": "داكن (Dark)", "label_en": "Dark mode", "weights": { "01-neon-glow": 3, "02-glassmorphism": 3, "08-cyberpunk-gaming": 3 } },
+        { "value": "light", "label_ar": "فاتح (Light)", "label_en": "Light mode", "weights": { "03-3d-physical": 2, "04-gradient-mesh": 2, "05-minimal-luxury": 2, "06-animated-hover": 2, "07-ecommerce-cta": 2, "09-experimental-creative": 2, "10-modern-saas": 2, "11-swiss-editorial": 2, "12-nordic-calm": 2, "13-warm-terracotta": 2, "16-botanical-organic": 2, "17-monochrome-ink": 2, "18-pastel-playful": 2, "22-desert-sandstone": 2, "23-mint-fintech": 2, "24-solar-energy": 2, "26-academic-ivory": 2, "27-coral-social": 2, "28-slate-legal": 2, "29-paper-craft": 2 } },
+        { "value": "dark", "label_ar": "داكن (Dark)", "label_en": "Dark mode", "weights": { "01-neon-glow": 3, "02-glassmorphism": 3, "08-cyberpunk-gaming": 3, "14-deep-ocean-biotech": 3, "15-retro-synthwave": 3, "19-industrial-carbon": 3, "20-art-deco-gold": 3, "21-blueprint-engineering": 3, "25-velvet-cinema": 3, "30-quantum-lab": 3 } },
         { "value": "either", "label_ar": "لا يهم، اختر الأنسب للمشروع", "label_en": "Either — pick what fits best", "weights": {} }
       ]
     },

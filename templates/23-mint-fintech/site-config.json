@@ -1,0 +1,37 @@
+{
+  "template": "23-mint-fintech",
+  "category": "Mint Fintech",
+  "categoryAr": "فينتك نعناعي عصري",
+  "brandName": "Sprout Pay",
+  "brandNameAr": "سبراوت باي",
+  "dir": "ltr",
+  "heroEyebrow": "ZERO-FEE DIGITAL BANKING",
+  "heroTitle": "Spend smart, save automatically, watch your balance grow.",
+  "heroSubtitle": "Instant virtual debit cards, real-time spending insights, and 4.9% APY savings vaults in one crisp mint interface.",
+  "colors": {
+    "--accent": "#059669",
+    "--accent-2": "#0f172a"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

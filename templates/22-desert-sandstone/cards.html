@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="22-desert-sandstone">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for Desert Sandstone">
+  <title>Cards &amp; UI Kit — Dune Nomad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">D</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Dune Nomad</span>
+          <span class="brand-sub" data-config="category-label">Desert Sandstone</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">Desert Sandstone COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Sandstone Horizon Suite" data-desc="Carved rock terrace, heated plunge pool, and unobstructed canyon views." data-price="$890/nt" data-meta="All-inclusive">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#b5532f" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#2a1f17" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">VILLA</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Sandstone Horizon Suite" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Sandstone Horizon Suite</h3>
+          <p class="muted" style="font-size:0.92rem;">Carved rock terrace, heated plunge pool, and unobstructed canyon views.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$890/nt</div>
+              <div class="muted" style="font-size:0.78rem;">All-inclusive</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Dark-Sky Telescope Tour" data-desc="Guided deep-sky observation with astrophysicists in a Bortle-1 reserve." data-price="$140" data-meta="3 Hours">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#b5532f" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#b5532f" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">NIGHT</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Dark-Sky Telescope Tour" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Dark-Sky Telescope Tour</h3>
+          <p class="muted" style="font-size:0.92rem;">Guided deep-sky observation with astrophysicists in a Bortle-1 reserve.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$140</div>
+              <div class="muted" style="font-size:0.78rem;">3 Hours</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Net-Zero Footprint" data-desc="100% solar microgrid and atmospheric water harvesting across all camps." data-price="0 CO₂" data-meta="Certified">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#2a1f17" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#b5532f" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ECO</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Net-Zero Footprint" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Net-Zero Footprint</h3>
+          <p class="muted" style="font-size:0.92rem;">100% solar microgrid and atmospheric water harvesting across all camps.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">0 CO₂</div>
+              <div class="muted" style="font-size:0.78rem;">Certified</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Kareem Badawi" data-desc="Lead Astronomer &amp; Canyon Guide — 15 years exploring Wadi Rum trails." data-price="In Camp" data-meta="Wadi Rum">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#b5532f" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#2a1f17" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">GUIDE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Kareem Badawi" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Kareem Badawi</h3>
+          <p class="muted" style="font-size:0.92rem;">Lead Astronomer &amp; Canyon Guide — 15 years exploring Wadi Rum trails.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">In Camp</div>
+              <div class="muted" style="font-size:0.78rem;">Wadi Rum</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="4-Night Nomad Circuit" data-desc="Private transfers across two sanctuaries, balloon flight, and spa rituals." data-price="$3,400" data-meta="For 2 Guests">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#b5532f" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#2a1f17" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#b5532f" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ESCAPE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save 4-Night Nomad Circuit" data-fav-id="c5">☆</button>
+          </div>
+          <h3>4-Night Nomad Circuit</h3>
+          <p class="muted" style="font-size:0.92rem;">Private transfers across two sanctuaries, balloon flight, and spa rituals.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$3,400</div>
+              <div class="muted" style="font-size:0.78rem;">For 2 Guests</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Salma Al-Fayez" data-desc="Sanctuary Director — Crafting unhurried desert hospitality." data-price="Active" data-meta="AlUla">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#2a1f17" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#b5532f"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">HOST</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Salma Al-Fayez" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Salma Al-Fayez</h3>
+          <p class="muted" style="font-size:0.92rem;">Sanctuary Director — Crafting unhurried desert hospitality.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Active</div>
+              <div class="muted" style="font-size:0.78rem;">AlUla</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included Desert Sandstone Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-041-obsidian-invitation" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#041 Obsidian invitation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-042-ink-seal" type="button"><span class="be-label">Hover over me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#042 Ink seal</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-043-noir-compass" type="button"><span class="be-label">Explorar</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#043 Noir compass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-044-editorial-rule" type="button"><span class="be-label">Hover this button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#044 Editorial rule</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-045-amethyst-stationery" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#045 Amethyst stationery</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-046-jade-signet" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#046 Jade signet</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-047-indigo-lapel" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#047 Indigo lapel</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-048-gilded-ingot" type="button"><span class="be-label">Golden button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#048 Gilded ingot</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-049-blue-shortcut-chip" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#049 Blue shortcut chip</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-050-forest-stamp" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#050 Forest stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Dune Nomad</strong> · Desert Sandstone Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

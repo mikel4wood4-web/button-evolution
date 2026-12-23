@@ -9,6 +9,8 @@ from pathlib import Path
 
 from template_defs_part1 import TEMPLATES_PART1
 from template_defs_part2 import TEMPLATES_PART2
+from template_defs_part3 import TEMPLATES_PART3
+from template_defs_part4 import TEMPLATES_PART4
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG_PATH = ROOT / "assets" / "catalog.json"
@@ -793,7 +795,7 @@ def render_header(tpl, active_page):
       </nav>
       <div class="header-actions">
         <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
-        <a class="btn-outline" href="../index.html">All 10 Templates</a>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
         <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
       </div>
     </div>
@@ -1654,7 +1656,7 @@ def build_template(tpl, catalog):
     (out_dir / "scripts").mkdir(parents=True, exist_ok=True)
     (out_dir / "assets" / "images").mkdir(parents=True, exist_ok=True)
 
-    cat_buttons = get_category_buttons(catalog, tpl["category"])
+    cat_buttons = get_category_buttons(catalog, tpl.get("button_category", tpl["category"]))
 
     # Combine all 10 evolution buttons' CSS and JS for this category
     combined_btn_css = "\n\n".join(f"/* {b['id']} */\n{b['css']}" for b in cat_buttons)
@@ -1723,6 +1725,9 @@ Edit `site-config.json` to change the brand name, hero copy, RTL/LTR direction, 
 
 
 def build_hub(all_templates):
+    total = len(all_templates)
+    light_cnt = sum(1 for t in all_templates if t["mode"] == "light")
+    dark_cnt = total - light_cnt
     cards = []
     for tpl in all_templates:
         accent = tpl["tokens"]["--accent"]
@@ -1750,15 +1755,17 @@ def build_hub(all_templates):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="10 complete multi-page website templates for every design category in Button Evolution">
-  <title>Button Evolution — 10 Complete Website Templates</title>
+  <meta name="description" content="{total} complete multi-page website templates for Button Evolution">
+  <title>Button Evolution — {total} Complete Website Templates</title>
   <style>
     * {{ box-sizing: border-box; }}
     body {{ margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.5; }}
-    .wrap {{ width: min(1220px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }}
+    .wrap {{ width: min(1240px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }}
     header {{ display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px; }}
     h1 {{ margin: 0 0 8px; font-size: clamp(1.8rem, 3.6vw, 2.6rem); letter-spacing: -0.02em; }}
     .sub {{ margin: 0; color: #475569; max-width: 65ch; }}
+    .controls {{ display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }}
+    .search {{ padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; font: inherit; min-width: 210px; }}
     .filters {{ display: flex; gap: 8px; }}
     .fbtn {{ padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-weight: 600; }}
     .fbtn[aria-pressed="true"] {{ background: #0f172a; color: #fff; border-color: #0f172a; }}
@@ -1779,13 +1786,16 @@ def build_hub(all_templates):
   <main class="wrap">
     <header>
       <div>
-        <h1>Website Templates Gallery</h1>
-        <p class="sub">10 complete, standalone 4-page website templates (Home, Dashboard, Login, Cards) crafted for every design category in <strong>Button Evolution</strong> — with all 100 Evolution buttons integrated.</p>
+        <h1>Website Templates Gallery ({total})</h1>
+        <p class="sub">{total} complete, standalone 4-page website templates ({total * 4} interactive pages: Home, Dashboard, Login, Cards) crafted for <strong>Button Evolution</strong> — with all 100 Evolution buttons integrated.</p>
       </div>
-      <div class="filters" role="group" aria-label="Filter by mode">
-        <button class="fbtn" type="button" data-m="all" aria-pressed="true">All (10)</button>
-        <button class="fbtn" type="button" data-m="light" aria-pressed="false">Light (7)</button>
-        <button class="fbtn" type="button" data-m="dark" aria-pressed="false">Dark (3)</button>
+      <div class="controls">
+        <input class="search" id="hub-search" type="search" placeholder="Search styles or industries..." aria-label="Search templates">
+        <div class="filters" role="group" aria-label="Filter by mode">
+          <button class="fbtn" type="button" data-m="all" aria-pressed="true">All ({total})</button>
+          <button class="fbtn" type="button" data-m="light" aria-pressed="false">Light ({light_cnt})</button>
+          <button class="fbtn" type="button" data-m="dark" aria-pressed="false">Dark ({dark_cnt})</button>
+        </div>
       </div>
     </header>
     <section class="grid" id="hub-grid">
@@ -1795,11 +1805,22 @@ def build_hub(all_templates):
   <script>
     const btns = document.querySelectorAll('.fbtn');
     const cards = document.querySelectorAll('.hub-card');
+    const search = document.getElementById('hub-search');
+    let mode = 'all';
+    function applyFilter() {{
+      const q = (search.value || '').trim().toLowerCase();
+      cards.forEach(c => {{
+        const okMode = (mode === 'all' || c.dataset.mode === mode);
+        const okText = (!q || c.textContent.toLowerCase().includes(q));
+        c.style.display = (okMode && okText) ? '' : 'none';
+      }});
+    }}
     btns.forEach(b => b.addEventListener('click', () => {{
-      const m = b.dataset.m;
+      mode = b.dataset.m;
       btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
-      cards.forEach(c => c.style.display = (m === 'all' || c.dataset.mode === m) ? '' : 'none');
+      applyFilter();
     }}));
+    search.addEventListener('input', applyFilter);
   </script>
 </body>
 </html>
@@ -1809,13 +1830,13 @@ def build_hub(all_templates):
 
 def main():
     catalog = load_catalog()
-    all_templates = TEMPLATES_PART1 + TEMPLATES_PART2
+    all_templates = TEMPLATES_PART1 + TEMPLATES_PART2 + TEMPLATES_PART3 + TEMPLATES_PART4
     TEMPLATES_DIR.mkdir(parents=True, exist_ok=True)
     for tpl in all_templates:
         build_template(tpl, catalog)
         print(f"Built template: templates/{tpl['slug']}/ (4 pages + CSS/JS/config)")
     build_hub(all_templates)
-    print("Built master hub: templates/index.html")
+    print(f"Built master hub: templates/index.html ({len(all_templates)} templates)")
 
 
 if __name__ == "__main__":

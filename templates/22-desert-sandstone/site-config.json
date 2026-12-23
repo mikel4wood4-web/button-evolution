@@ -1,0 +1,37 @@
+{
+  "template": "22-desert-sandstone",
+  "category": "Desert Sandstone",
+  "categoryAr": "رمال الصحراء الدافئة",
+  "brandName": "Dune Nomad",
+  "brandNameAr": "ديون نوماد",
+  "dir": "ltr",
+  "heroEyebrow": "WADI RUM & ALULA SANCTUARIES",
+  "heroTitle": "Architectural desert sanctuaries beneath untouched skies.",
+  "heroSubtitle": "Book solar-powered sandstone villas, private astronomy guides, and curated canyon expeditions with effortless calm.",
+  "colors": {
+    "--accent": "#b5532f",
+    "--accent-2": "#2a1f17"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}

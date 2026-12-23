@@ -1,0 +1,37 @@
+{
+  "template": "30-quantum-lab",
+  "category": "Quantum Lab",
+  "categoryAr": "مختبر كوانتم وذكاء متقدم",
+  "brandName": "Qubit Foundry",
+  "brandNameAr": "كيوبيت فاوندري",
+  "dir": "ltr",
+  "heroEyebrow": "QPU CLUSTER // 128 LOGICAL QUBITS",
+  "heroTitle": "Simulate quantum circuits and frontier models at cryo speed.",
+  "heroSubtitle": "Submit hybrid quantum-classical jobs, monitor qubit coherence fidelity, and collaborate across global physics labs.",
+  "colors": {
+    "--accent": "#60a5fa",
+    "--accent-2": "#34d399"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "071-purple-circuit-gate",
+    "072-arcade-ignition",
+    "073-retro-cartridge",
+    "074-hazard-race-pedal",
+    "075-voxel-console",
+    "076-spectral-terminal",
+    "077-warp-conduit",
+    "078-crosshair-launch",
+    "079-glitch-split",
+    "080-pixel-blue-relay"
+  ]
+}

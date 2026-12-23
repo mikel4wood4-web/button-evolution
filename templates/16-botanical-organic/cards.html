@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="16-botanical-organic">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for Botanical Organic">
+  <title>Cards &amp; UI Kit — Verdant Apothecary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">V</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Verdant Apothecary</span>
+          <span class="brand-sub" data-config="category-label">Botanical Organic</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">Botanical Organic COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Damask Rose Facial Oil" data-desc="Cold-pressed rosehip and wild Damascus petals for luminous hydration." data-price="$58" data-meta="30ml Glass">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#2f5d2c" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#a67c52" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ELIXIR</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Damask Rose Facial Oil" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Damask Rose Facial Oil</h3>
+          <p class="muted" style="font-size:0.92rem;">Cold-pressed rosehip and wild Damascus petals for luminous hydration.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$58</div>
+              <div class="muted" style="font-size:0.78rem;">30ml Glass</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Herbal Cleansing Balm" data-desc="Chamomile and oat lipid cleanser that melts away daily impurities gently." data-price="$42" data-meta="Refillable">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#2f5d2c" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#2f5d2c" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">REFILL</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Herbal Cleansing Balm" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Herbal Cleansing Balm</h3>
+          <p class="muted" style="font-size:0.92rem;">Chamomile and oat lipid cleanser that melts away daily impurities gently.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$42</div>
+              <div class="muted" style="font-size:0.78rem;">Refillable</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Plastic Eliminated" data-desc="Over 42,000 amber glass bottles returned, sanitized, and refilled this year." data-price="42K" data-meta="Closed Loop">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#a67c52" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#2f5d2c" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ECO</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Plastic Eliminated" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Plastic Eliminated</h3>
+          <p class="muted" style="font-size:0.92rem;">Over 42,000 amber glass bottles returned, sanitized, and refilled this year.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">42K</div>
+              <div class="muted" style="font-size:0.78rem;">Closed Loop</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Huda Nassar" data-desc="Botanical Chemist — Cold distillation and preservative-free oil blends." data-price="In Lab" data-meta="Damascus / Grasse">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#2f5d2c" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#a67c52" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">FORMULATOR</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Huda Nassar" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Huda Nassar</h3>
+          <p class="muted" style="font-size:0.92rem;">Botanical Chemist — Cold distillation and preservative-free oil blends.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">In Lab</div>
+              <div class="muted" style="font-size:0.78rem;">Damascus / Grasse</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="Seasonal Apothecary Box" data-desc="Quarterly curation of 3 full-size seasonal formulations plus refill credit." data-price="$118/qtr" data-meta="Save 22%">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#2f5d2c" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#a67c52" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#2f5d2c" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">RITUAL</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Seasonal Apothecary Box" data-fav-id="c5">☆</button>
+          </div>
+          <h3>Seasonal Apothecary Box</h3>
+          <p class="muted" style="font-size:0.92rem;">Quarterly curation of 3 full-size seasonal formulations plus refill credit.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$118/qtr</div>
+              <div class="muted" style="font-size:0.78rem;">Save 22%</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Yara Salim" data-desc="Agricultural Partner Lead — Direct fair-trade harvests with family farms." data-price="Active" data-meta="Atlas Valley">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#a67c52" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#2f5d2c"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">SOURCING</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Yara Salim" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Yara Salim</h3>
+          <p class="muted" style="font-size:0.92rem;">Agricultural Partner Lead — Direct fair-trade harvests with family farms.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Active</div>
+              <div class="muted" style="font-size:0.78rem;">Atlas Valley</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included Botanical Organic Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-031-spectrum-bevel" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#031 Spectrum bevel</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-032-lilac-slipstream" type="button"><span class="be-label">Hover me!</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#032 Lilac slipstream</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-033-spectral-slot" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#033 Spectral slot</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-034-botanical-current" type="button"><span class="be-label">Gradient button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#034 Botanical current</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-035-chromatic-tile" type="button"><span class="be-label">Click me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#035 Chromatic tile</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-036-violet-constellation" type="button"><span class="be-label">Generate</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#036 Violet constellation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-037-sunset-ribbon" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#037 Sunset ribbon</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-038-coal-pearl" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#038 Coal pearl</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-039-mint-dispatch" type="button"><span class="be-label">Messages</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#039 Mint dispatch</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-040-ember-buckle" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#040 Ember buckle</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Verdant Apothecary</strong> · Botanical Organic Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

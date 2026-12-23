@@ -1,0 +1,37 @@
+{
+  "template": "27-coral-social",
+  "category": "Coral Social",
+  "categoryAr": "اجتماعي مرجاني نابض",
+  "brandName": "Pulse Social",
+  "brandNameAr": "بالس سوشيال",
+  "dir": "ltr",
+  "heroEyebrow": "CREATOR COMMUNITIES",
+  "heroTitle": "Build a thriving member community you actually own.",
+  "heroSubtitle": "Launch paid clubs, live audio rooms, and member newsletters with warm coral energy and zero algorithm tax.",
+  "colors": {
+    "--accent": "#ff5a5f",
+    "--accent-2": "#00a699"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "031-spectrum-bevel",
+    "032-lilac-slipstream",
+    "033-spectral-slot",
+    "034-botanical-current",
+    "035-chromatic-tile",
+    "036-violet-constellation",
+    "037-sunset-ribbon",
+    "038-coal-pearl",
+    "039-mint-dispatch",
+    "040-ember-buckle"
+  ]
+}

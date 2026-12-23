@@ -1,0 +1,37 @@
+{
+  "template": "15-retro-synthwave",
+  "category": "Retro Synthwave",
+  "categoryAr": "ريترو سينثويف",
+  "brandName": "Sunset FM",
+  "brandNameAr": "سانست إف إم",
+  "dir": "ltr",
+  "heroEyebrow": "FM 88.4 // ANALOG STREAM",
+  "heroTitle": "Broadcast warm analog soundscapes across the midnight grid.",
+  "heroSubtitle": "Curated synthwave channels, lossless vinyl masters, artist royalty dashboards, and live listener decks.",
+  "colors": {
+    "--accent": "#ff9e2c",
+    "--accent-2": "#ff3d77"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "001-prismatic-capsule",
+    "002-crimson-interlock",
+    "003-ion-latch",
+    "004-signal-brackets",
+    "005-halo-power",
+    "006-aurora-sign-up",
+    "007-night-orbit",
+    "008-phosphor-copy",
+    "009-mirror-tube",
+    "010-rose-filament"
+  ]
+}

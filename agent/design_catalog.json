@@ -308,5 +308,625 @@
       "099-azure-inline-action",
       "100-developer-notebook"
     ]
+  },
+  {
+    "slug": "11-swiss-editorial",
+    "number": "11",
+    "category": "Swiss Editorial",
+    "category_ar": "تحريري سويسري",
+    "brand_sample": "Helvetia Grid",
+    "industry": "Digital Publishing / Architecture Press",
+    "mode": "light",
+    "tagline": "International typographic clarity for publishing & architecture.",
+    "tagline_ar": "تصميم تحريري سويسري صارم للصحافة والمنصات المعمارية.",
+    "accent": "#e1251b",
+    "accent_2": "#0d0d0d",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "041-obsidian-invitation",
+      "042-ink-seal",
+      "043-noir-compass",
+      "044-editorial-rule",
+      "045-amethyst-stationery",
+      "046-jade-signet",
+      "047-indigo-lapel",
+      "048-gilded-ingot",
+      "049-blue-shortcut-chip",
+      "050-forest-stamp"
+    ]
+  },
+  {
+    "slug": "12-nordic-calm",
+    "number": "12",
+    "category": "Nordic Calm",
+    "category_ar": "هدوء اسكندنافي",
+    "brand_sample": "Fjord Health",
+    "industry": "Digital Health / Telemedicine & Wellness",
+    "mode": "light",
+    "tagline": "Calming Scandinavian digital healthcare & patient wellness.",
+    "tagline_ar": "منصة رعاية صحية وعافية بتصميم اسكندنافي هادئ ومريح للعين.",
+    "accent": "#1e6b52",
+    "accent_2": "#4d8b75",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "091-porcelain-access",
+      "092-carbon-mode-switch",
+      "093-green-document-submit",
+      "094-status-ready",
+      "095-terminal-dispatch",
+      "096-silver-dispatch",
+      "097-bookmark-badge",
+      "098-slate-command",
+      "099-azure-inline-action",
+      "100-developer-notebook"
+    ]
+  },
+  {
+    "slug": "13-warm-terracotta",
+    "number": "13",
+    "category": "Warm Terracotta",
+    "category_ar": "تيراكوتا دافئ",
+    "brand_sample": "Saffron Table",
+    "industry": "Culinary Hospitality / Artisanal Dining",
+    "mode": "light",
+    "tagline": "Artisanal culinary booking, tasting menus & hospitality ops.",
+    "tagline_ar": "تصميم دافئ بألوان الطين والزيتون للمطاعم والضيافة الراقية.",
+    "accent": "#c4522d",
+    "accent_2": "#3d5a40",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "061-submit-stamp",
+      "062-violet-boarding-pass",
+      "063-premium-talisman",
+      "064-pro-activation",
+      "065-download-track",
+      "066-petal-purchase",
+      "067-violet-viewing-lens",
+      "068-document-dock",
+      "069-slate-transfer",
+      "070-transfer-frame"
+    ]
+  },
+  {
+    "slug": "14-deep-ocean-biotech",
+    "number": "14",
+    "category": "Deep Ocean Biotech",
+    "category_ar": "تقنية حيوية وأعماق البحر",
+    "brand_sample": "Pelagic Bio",
+    "industry": "Biotech / Marine Genomics Research",
+    "mode": "dark",
+    "tagline": "Marine genomics, ocean telemetry & bioluminescent data science.",
+    "tagline_ar": "منصة أبحاث حيوية وبحرية بألوان أعماق المحيط المضيئة.",
+    "accent": "#2dd4bf",
+    "accent_2": "#fb7185",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "011-sapphire-lens",
+      "012-charge-chamber",
+      "013-liquid-bloom",
+      "014-ruby-frost-tooltip",
+      "015-ice-tile",
+      "016-tidal-capsule",
+      "017-smoked-prism",
+      "018-cobalt-orb",
+      "019-aqua-aperture",
+      "020-crystal-cell"
+    ]
+  },
+  {
+    "slug": "15-retro-synthwave",
+    "number": "15",
+    "category": "Retro Synthwave",
+    "category_ar": "ريترو سينثويف",
+    "brand_sample": "Sunset FM",
+    "industry": "Music Streaming / Analog Synth Radio",
+    "mode": "dark",
+    "tagline": "80s outrun audio streaming, analog synths & live radio decks.",
+    "tagline_ar": "منصة موسيقى وبث إذاعي بطابع الثمانينات الساطع والألوان الدافئة.",
+    "accent": "#ff9e2c",
+    "accent_2": "#ff3d77",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "001-prismatic-capsule",
+      "002-crimson-interlock",
+      "003-ion-latch",
+      "004-signal-brackets",
+      "005-halo-power",
+      "006-aurora-sign-up",
+      "007-night-orbit",
+      "008-phosphor-copy",
+      "009-mirror-tube",
+      "010-rose-filament"
+    ]
+  },
+  {
+    "slug": "16-botanical-organic",
+    "number": "16",
+    "category": "Botanical Organic",
+    "category_ar": "نباتي عضوي",
+    "brand_sample": "Verdant Apothecary",
+    "industry": "Organic Skincare / Botanical Beauty",
+    "mode": "light",
+    "tagline": "Organic botanical skincare, herbal formulations & clean retail.",
+    "tagline_ar": "متجر مستحضرات نباتية وعضوية بتصميم طبيعي ناعم وهادئ.",
+    "accent": "#2f5d2c",
+    "accent_2": "#a67c52",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "031-spectrum-bevel",
+      "032-lilac-slipstream",
+      "033-spectral-slot",
+      "034-botanical-current",
+      "035-chromatic-tile",
+      "036-violet-constellation",
+      "037-sunset-ribbon",
+      "038-coal-pearl",
+      "039-mint-dispatch",
+      "040-ember-buckle"
+    ]
+  },
+  {
+    "slug": "17-monochrome-ink",
+    "number": "17",
+    "category": "Monochrome Ink",
+    "category_ar": "أحادي اللون حبري",
+    "brand_sample": "Noir Press",
+    "industry": "Photography / Visual Monograph Studio",
+    "mode": "light",
+    "tagline": "Stark black-and-white photography portfolio & print studio.",
+    "tagline_ar": "تصميم أحادي اللون عالي التباين للتصوير الفوتوغرافي والفن المعماري.",
+    "accent": "#0a0a0a",
+    "accent_2": "#404040",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "051-switchline",
+      "052-ink-curtain",
+      "053-wave-basin",
+      "054-sky-carriage",
+      "055-violet-concierge",
+      "056-festival-hinge",
+      "057-greeting-rail",
+      "058-tangerine-fan",
+      "059-code-shutter",
+      "060-magenta-spring"
+    ]
+  },
+  {
+    "slug": "18-pastel-playful",
+    "number": "18",
+    "category": "Pastel Playful",
+    "category_ar": "باستيل مرح وتعليمي",
+    "brand_sample": "Mochi Learn",
+    "industry": "EdTech / Interactive Learning Academy",
+    "mode": "light",
+    "tagline": "Joyful interactive learning academy & creator workshops.",
+    "tagline_ar": "منصة تعليمية مرحة بألوان باستيل مريحة وتجربة تفاعلية محفزة.",
+    "accent": "#f43f5e",
+    "accent_2": "#0ea5e9",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "081-heart-keepsake",
+      "082-chromatic-signature",
+      "083-paper-cascade",
+      "084-embossed-slate",
+      "085-peek-orbit",
+      "086-origami-hinge",
+      "087-pocket-file",
+      "088-sunbeam-wink",
+      "089-holographic-fold",
+      "090-golden-bell"
+    ]
+  },
+  {
+    "slug": "19-industrial-carbon",
+    "number": "19",
+    "category": "Industrial Carbon",
+    "category_ar": "كربون صناعي وهندسي",
+    "brand_sample": "Forge Telemetry",
+    "industry": "Aerospace / EV Fleet Telemetry",
+    "mode": "dark",
+    "tagline": "Aerospace & automotive fleet diagnostics on machined carbon.",
+    "tagline_ar": "لوحات تحكم صناعية وهندسية بتصميم كربوني داكن ومؤشرات دقيقة.",
+    "accent": "#f59e0b",
+    "accent_2": "#94a3b8",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "021-berry-rocker",
+      "022-porcelain-saddle",
+      "023-tilted-graphite",
+      "024-iridescent-slab",
+      "025-ceramic-blue-cap",
+      "026-winter-tram",
+      "027-safety-mushroom",
+      "028-ivory-return-key",
+      "029-inset-porcelain-well",
+      "030-candy-green-lever"
+    ]
+  },
+  {
+    "slug": "20-art-deco-gold",
+    "number": "20",
+    "category": "Art Deco Gold",
+    "category_ar": "آرت ديكو ذهبي فاخر",
+    "brand_sample": "Gilded Hall",
+    "industry": "Private Members Club / Heritage Hotel",
+    "mode": "dark",
+    "tagline": "Art Deco private members club, luxury hotels & concierge.",
+    "tagline_ar": "فخامة آرت ديكو بالزمرد الداكن والذهب المصقول للفنادق والأندية الخاصة.",
+    "accent": "#d4af37",
+    "accent_2": "#f3dfa2",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "041-obsidian-invitation",
+      "042-ink-seal",
+      "043-noir-compass",
+      "044-editorial-rule",
+      "045-amethyst-stationery",
+      "046-jade-signet",
+      "047-indigo-lapel",
+      "048-gilded-ingot",
+      "049-blue-shortcut-chip",
+      "050-forest-stamp"
+    ]
+  },
+  {
+    "slug": "21-blueprint-engineering",
+    "number": "21",
+    "category": "Blueprint Engineering",
+    "category_ar": "مخططات هندسية زرقاء",
+    "brand_sample": "Cadence CAD",
+    "industry": "CAD / Civil & Structural Engineering",
+    "mode": "dark",
+    "tagline": "Technical blueprint CAD workspace for civil & mechanical teams.",
+    "tagline_ar": "منصة هندسية بطابع المخططات الزرقاء الدقيقة للفرق الهندسية.",
+    "accent": "#38bdf8",
+    "accent_2": "#fbbf24",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "091-porcelain-access",
+      "092-carbon-mode-switch",
+      "093-green-document-submit",
+      "094-status-ready",
+      "095-terminal-dispatch",
+      "096-silver-dispatch",
+      "097-bookmark-badge",
+      "098-slate-command",
+      "099-azure-inline-action",
+      "100-developer-notebook"
+    ]
+  },
+  {
+    "slug": "22-desert-sandstone",
+    "number": "22",
+    "category": "Desert Sandstone",
+    "category_ar": "رمال الصحراء الدافئة",
+    "brand_sample": "Dune Nomad",
+    "industry": "Luxury Eco-Travel / Desert Resorts",
+    "mode": "light",
+    "tagline": "Curated desert eco-resorts, stargazing camps & bespoke travel.",
+    "tagline_ar": "منصة سياحة فاخرة ومنتجعات صحراوية بألوان الرمال الدافئة.",
+    "accent": "#b5532f",
+    "accent_2": "#2a1f17",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "041-obsidian-invitation",
+      "042-ink-seal",
+      "043-noir-compass",
+      "044-editorial-rule",
+      "045-amethyst-stationery",
+      "046-jade-signet",
+      "047-indigo-lapel",
+      "048-gilded-ingot",
+      "049-blue-shortcut-chip",
+      "050-forest-stamp"
+    ]
+  },
+  {
+    "slug": "23-mint-fintech",
+    "number": "23",
+    "category": "Mint Fintech",
+    "category_ar": "فينتك نعناعي عصري",
+    "brand_sample": "Sprout Pay",
+    "industry": "Consumer Neo-Bank / Personal Finance",
+    "mode": "light",
+    "tagline": "Modern personal banking, instant cards & automated savings.",
+    "tagline_ar": "تطبيق بنكي ومالي نظيف بألوان النعناع الأخضر للثقة والوضوح.",
+    "accent": "#059669",
+    "accent_2": "#0f172a",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "091-porcelain-access",
+      "092-carbon-mode-switch",
+      "093-green-document-submit",
+      "094-status-ready",
+      "095-terminal-dispatch",
+      "096-silver-dispatch",
+      "097-bookmark-badge",
+      "098-slate-command",
+      "099-azure-inline-action",
+      "100-developer-notebook"
+    ]
+  },
+  {
+    "slug": "24-solar-energy",
+    "number": "24",
+    "category": "Solar Energy",
+    "category_ar": "طاقة شمسية ونظيفة",
+    "brand_sample": "Helios Grid",
+    "industry": "CleanTech / Solar & EV Energy",
+    "mode": "light",
+    "tagline": "Smart rooftop solar, home batteries & EV charging telemetry.",
+    "tagline_ar": "منصة طاقة شمسية وشحن سيارات كهربائية بألوان مشرقة ونظيفة.",
+    "accent": "#ca8a04",
+    "accent_2": "#15803d",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "061-submit-stamp",
+      "062-violet-boarding-pass",
+      "063-premium-talisman",
+      "064-pro-activation",
+      "065-download-track",
+      "066-petal-purchase",
+      "067-violet-viewing-lens",
+      "068-document-dock",
+      "069-slate-transfer",
+      "070-transfer-frame"
+    ]
+  },
+  {
+    "slug": "25-velvet-cinema",
+    "number": "25",
+    "category": "Velvet Cinema",
+    "category_ar": "سينما مخملية داكنة",
+    "brand_sample": "Lumière Cinema",
+    "industry": "Independent Film Streaming / Cinema Festival",
+    "mode": "dark",
+    "tagline": "Curated independent film streaming & festival screening rooms.",
+    "tagline_ar": "منصة أفلام ومهرجانات سينمائية بأجواء الصالات المخملية الداكنة.",
+    "accent": "#e11d48",
+    "accent_2": "#f59e0b",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "051-switchline",
+      "052-ink-curtain",
+      "053-wave-basin",
+      "054-sky-carriage",
+      "055-violet-concierge",
+      "056-festival-hinge",
+      "057-greeting-rail",
+      "058-tangerine-fan",
+      "059-code-shutter",
+      "060-magenta-spring"
+    ]
+  },
+  {
+    "slug": "26-academic-ivory",
+    "number": "26",
+    "category": "Academic Ivory",
+    "category_ar": "أكاديمي وجامعي عريق",
+    "brand_sample": "Oxbridge Press",
+    "industry": "Higher Education / Academic Publishing",
+    "mode": "light",
+    "tagline": "Scholarly research portal, university courses & digital library.",
+    "tagline_ar": "بوابة جامعية وأكاديمية بألوان المكتبات الكلاسيكية للبحث العلمي.",
+    "accent": "#1b365d",
+    "accent_2": "#7c2d3b",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "041-obsidian-invitation",
+      "042-ink-seal",
+      "043-noir-compass",
+      "044-editorial-rule",
+      "045-amethyst-stationery",
+      "046-jade-signet",
+      "047-indigo-lapel",
+      "048-gilded-ingot",
+      "049-blue-shortcut-chip",
+      "050-forest-stamp"
+    ]
+  },
+  {
+    "slug": "27-coral-social",
+    "number": "27",
+    "category": "Coral Social",
+    "category_ar": "اجتماعي مرجاني نابض",
+    "brand_sample": "Pulse Social",
+    "industry": "Creator Economy / Social Community",
+    "mode": "light",
+    "tagline": "Creator community platform, live clubs & member newsletters.",
+    "tagline_ar": "منصة مجتمعات وصنّاع محتوى بألوان مرجانية ودودة وتفاعل سريع.",
+    "accent": "#ff5a5f",
+    "accent_2": "#00a699",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "031-spectrum-bevel",
+      "032-lilac-slipstream",
+      "033-spectral-slot",
+      "034-botanical-current",
+      "035-chromatic-tile",
+      "036-violet-constellation",
+      "037-sunset-ribbon",
+      "038-coal-pearl",
+      "039-mint-dispatch",
+      "040-ember-buckle"
+    ]
+  },
+  {
+    "slug": "28-slate-legal",
+    "number": "28",
+    "category": "Slate Legal",
+    "category_ar": "قانوني ومؤسسي رصين",
+    "brand_sample": "Aegis Counsel",
+    "industry": "LegalTech / Corporate Governance",
+    "mode": "light",
+    "tagline": "Corporate governance, contract redlining & legal compliance.",
+    "tagline_ar": "منصة قانونية ومؤسسية رصينة لإدارة العقود والامتثال والحوكمة.",
+    "accent": "#1e3a5f",
+    "accent_2": "#475569",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "091-porcelain-access",
+      "092-carbon-mode-switch",
+      "093-green-document-submit",
+      "094-status-ready",
+      "095-terminal-dispatch",
+      "096-silver-dispatch",
+      "097-bookmark-badge",
+      "098-slate-command",
+      "099-azure-inline-action",
+      "100-developer-notebook"
+    ]
+  },
+  {
+    "slug": "29-paper-craft",
+    "number": "29",
+    "category": "Paper Craft",
+    "category_ar": "ورق ودفاتر إبداعية",
+    "brand_sample": "Origami Notes",
+    "industry": "Writing App / Calm Knowledge Workspace",
+    "mode": "light",
+    "tagline": "Analog-inspired writing studio, notebooks & calm knowledge base.",
+    "tagline_ar": "تطبيق كتابة وتدوين ملاحظات بملمس الورق الطبيعي وخطوط الدفاتر.",
+    "accent": "#2b59c3",
+    "accent_2": "#c84b31",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "021-berry-rocker",
+      "022-porcelain-saddle",
+      "023-tilted-graphite",
+      "024-iridescent-slab",
+      "025-ceramic-blue-cap",
+      "026-winter-tram",
+      "027-safety-mushroom",
+      "028-ivory-return-key",
+      "029-inset-porcelain-well",
+      "030-candy-green-lever"
+    ]
+  },
+  {
+    "slug": "30-quantum-lab",
+    "number": "30",
+    "category": "Quantum Lab",
+    "category_ar": "مختبر كوانتم وذكاء متقدم",
+    "brand_sample": "Qubit Foundry",
+    "industry": "Quantum Computing / Frontier AI Research",
+    "mode": "dark",
+    "tagline": "Quantum circuit simulation, frontier AI clusters & physics telemetry.",
+    "tagline_ar": "منصة حوسبة كمومية وأبحاث ذكاء اصطناعي متقدمة بدقة عالية.",
+    "accent": "#60a5fa",
+    "accent_2": "#34d399",
+    "pages": [
+      "index.html",
+      "dashboard.html",
+      "login.html",
+      "cards.html"
+    ],
+    "evolution_buttons": [
+      "071-purple-circuit-gate",
+      "072-arcade-ignition",
+      "073-retro-cartridge",
+      "074-hazard-race-pedal",
+      "075-voxel-console",
+      "076-spectral-terminal",
+      "077-warp-conduit",
+      "078-crosshair-launch",
+      "079-glitch-split",
+      "080-pixel-blue-relay"
+    ]
   }
 ]

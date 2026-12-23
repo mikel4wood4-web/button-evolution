@@ -15,18 +15,7 @@ TEMPLATES_DIR = ROOT / "templates"
 REPORTS_DIR = ROOT / "reports"
 PREVIEWS_DIR = REPORTS_DIR / "template-previews"
 
-SLUGS = [
-    "01-neon-glow",
-    "02-glassmorphism",
-    "03-3d-physical",
-    "04-gradient-mesh",
-    "05-minimal-luxury",
-    "06-animated-hover",
-    "07-ecommerce-cta",
-    "08-cyberpunk-gaming",
-    "09-experimental-creative",
-    "10-modern-saas",
-]
+SLUGS = sorted(p.name for p in TEMPLATES_DIR.iterdir() if p.is_dir() and p.name[:2].isdigit())
 
 PAGES = ["index.html", "dashboard.html", "login.html", "cards.html"]
 VIEWPORTS = [
@@ -162,7 +151,7 @@ def main():
             "cards_count": hub_cards,
             "page_errors": page_errors,
             "horizontal_overflow": hub_overflow,
-            "pass": resp.status == 200 and hub_cards == 10 and not page_errors and not hub_overflow,
+            "pass": resp.status == 200 and hub_cards == len(SLUGS) and not page_errors and not hub_overflow,
         }
         if not results["hub"]["pass"]:
             failures.append(f"hub: {results['hub']}")

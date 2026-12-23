@@ -1,0 +1,37 @@
+{
+  "template": "12-nordic-calm",
+  "category": "Nordic Calm",
+  "categoryAr": "هدوء اسكندنافي",
+  "brandName": "Fjord Health",
+  "brandNameAr": "فيورد هيلث",
+  "dir": "ltr",
+  "heroEyebrow": "NORDIC TELEHEALTH CARE",
+  "heroTitle": "Calm, human-centered healthcare designed for peace of mind.",
+  "heroSubtitle": "Connect patients, clinicians, and daily wellness plans inside a soothing sage-and-oat interface built for effortless clarity.",
+  "colors": {
+    "--accent": "#1e6b52",
+    "--accent-2": "#4d8b75"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

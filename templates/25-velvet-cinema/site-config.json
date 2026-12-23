@@ -1,0 +1,37 @@
+{
+  "template": "25-velvet-cinema",
+  "category": "Velvet Cinema",
+  "categoryAr": "سينما مخملية داكنة",
+  "brandName": "Lumière Cinema",
+  "brandNameAr": "لوميير سينما",
+  "dir": "ltr",
+  "heroEyebrow": "OFFICIAL SELECTION // 4K HDR",
+  "heroTitle": "Hand-curated world cinema, screened like opening night.",
+  "heroSubtitle": "Discover restored classics, live director Q&As, festival box-office analytics, and theater-grade streaming.",
+  "colors": {
+    "--accent": "#e11d48",
+    "--accent-2": "#f59e0b"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "051-switchline",
+    "052-ink-curtain",
+    "053-wave-basin",
+    "054-sky-carriage",
+    "055-violet-concierge",
+    "056-festival-hinge",
+    "057-greeting-rail",
+    "058-tangerine-fan",
+    "059-code-shutter",
+    "060-magenta-spring"
+  ]
+}

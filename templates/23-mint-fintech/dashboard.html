@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="23-mint-fintech">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sprout Pay interactive dashboard">
+  <title>Dashboard — Sprout Pay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">S</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Sprout Pay</span>
+          <span class="brand-sub" data-config="category-label">Mint Fintech</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Money Overview</h1>
+          <p class="muted" style="margin:0;">Live balances, savings growth, and card spending analytics</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-093-green-document-submit" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Total Balance</div>
+            <div class="kpi-value">$48,920</div>
+            <div class="kpi-delta">+$1,840</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Savings Vaults</div>
+            <div class="kpi-value">$31,400</div>
+            <div class="kpi-delta">+4.9% APY</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Cashback Earned</div>
+            <div class="kpi-value">$142.80</div>
+            <div class="kpi-delta">+18%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Active Cards</div>
+            <div class="kpi-value">4</div>
+            <div class="kpi-delta">Protected</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 54%;" data-value="54" title="Mon: 54%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 60%;" data-value="60" title="Tue: 60%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 65%;" data-value="65" title="Wed: 65%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 70%;" data-value="70" title="Thu: 70%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 78%;" data-value="78" title="Fri: 78%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 86%;" data-value="86" title="Sat: 86%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 92%;" data-value="92" title="Sun: 92%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>TX-01</strong></td>
+              <td>Direct Payroll Deposit</td>
+              <td>Checking</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>+$6,400</td>
+              <td class="muted">10m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>TX-02</strong></td>
+              <td>Auto-Save Roundups</td>
+              <td>Travel Pot</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>+$184.50</td>
+              <td class="muted">1h ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>TX-03</strong></td>
+              <td>Cloud Hosting Renewal</td>
+              <td>Virtual #02</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>-$49.00</td>
+              <td class="muted">2h ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>TX-04</strong></td>
+              <td>Monthly APY Interest</td>
+              <td>Vault #01</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>+$128.40</td>
+              <td class="muted">1d ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>TX-05</strong></td>
+              <td>Subscription Freeze</td>
+              <td>Virtual #04</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>$0.00</td>
+              <td class="muted">2d ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Money Overview", "subtitle": "Live balances, savings growth, and card spending analytics", "kpis": {"7d": [{"label": "Total Balance", "value": "$48,920", "delta": "+$1,840", "up": true}, {"label": "Savings Vaults", "value": "$31,400", "delta": "+4.9% APY", "up": true}, {"label": "Cashback Earned", "value": "$142.80", "delta": "+18%", "up": true}, {"label": "Active Cards", "value": "4", "delta": "Protected", "up": true}], "30d": [{"label": "Total Balance", "value": "$54,100", "delta": "+$5,120", "up": true}, {"label": "Savings Vaults", "value": "$34,900", "delta": "+4.9% APY", "up": true}, {"label": "Cashback Earned", "value": "$512.40", "delta": "+24%", "up": true}, {"label": "Active Cards", "value": "5", "delta": "Protected", "up": true}], "90d": [{"label": "Total Balance", "value": "$68,400", "delta": "+$16,200", "up": true}, {"label": "Savings Vaults", "value": "$44,200", "delta": "+4.9% APY", "up": true}, {"label": "Cashback Earned", "value": "$1,480", "delta": "+38%", "up": true}, {"label": "Active Cards", "value": "6", "delta": "Protected", "up": true}]}, "chart_series": {"7d": [54, 60, 65, 70, 78, 86, 92], "30d": [48, 56, 63, 71, 79, 87, 94], "90d": [40, 50, 60, 70, 80, 89, 96]}, "rows": [{"id": "TX-01", "name": "Direct Payroll Deposit", "owner": "Checking", "status": "Active", "metric": "+$6,400", "updated": "10m ago"}, {"id": "TX-02", "name": "Auto-Save Roundups", "owner": "Travel Pot", "status": "Active", "metric": "+$184.50", "updated": "1h ago"}, {"id": "TX-03", "name": "Cloud Hosting Renewal", "owner": "Virtual #02", "status": "Review", "metric": "-$49.00", "updated": "2h ago"}, {"id": "TX-04", "name": "Monthly APY Interest", "owner": "Vault #01", "status": "Active", "metric": "+$128.40", "updated": "1d ago"}, {"id": "TX-05", "name": "Subscription Freeze", "owner": "Virtual #04", "status": "Paused", "metric": "$0.00", "updated": "2d ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Sprout Pay</strong> · Mint Fintech Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

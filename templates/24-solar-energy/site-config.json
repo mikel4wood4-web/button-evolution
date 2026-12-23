@@ -1,0 +1,37 @@
+{
+  "template": "24-solar-energy",
+  "category": "Solar Energy",
+  "categoryAr": "طاقة شمسية ونظيفة",
+  "brandName": "Helios Grid",
+  "brandNameAr": "هيليوس غريد",
+  "dir": "ltr",
+  "heroEyebrow": "SMART CLEAN ENERGY OS",
+  "heroTitle": "Harvest sunlight, store clean power, charge smarter.",
+  "heroSubtitle": "Monitor rooftop kW generation, home battery reserves, and EV off-peak charging schedules from one sunlit energy hub.",
+  "colors": {
+    "--accent": "#ca8a04",
+    "--accent-2": "#15803d"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

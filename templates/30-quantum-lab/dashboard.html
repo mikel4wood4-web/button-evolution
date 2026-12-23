@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="30-quantum-lab">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Qubit Foundry interactive dashboard">
+  <title>Dashboard — Qubit Foundry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">Q</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Qubit Foundry</span>
+          <span class="brand-sub" data-config="category-label">Quantum Lab</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">Dashboard</a>
+        <a class="nav-link" href="cards.html">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="Dashboard sections">
+      <a class="side-link active" href="dashboard.html">Overview <span>●</span></a>
+      <a class="side-link" href="cards.html">Components &amp; Cards <span>10</span></a>
+      <a class="side-link" href="index.html">Public Landing <span>↗</span></a>
+      <a class="side-link" href="login.html">Auth &amp; Access <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>Quantum Cluster Telemetry</h1>
+          <p class="muted" style="margin:0;">QPU fidelity, cryostat stability, and hybrid simulation job queue</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="Time range">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7D</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30D</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90D</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-076-spectral-terminal" type="button"><span class="be-label">+ New Entry</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="Key metrics" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">Circuits Executed</div>
+            <div class="kpi-value">94,210</div>
+            <div class="kpi-delta">+22.4%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">Gate Fidelity</div>
+            <div class="kpi-value">99.92%</div>
+            <div class="kpi-delta">+0.04%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">Cryostat Temp</div>
+            <div class="kpi-value">14.8 mK</div>
+            <div class="kpi-delta">Locked</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">Queue Wait</div>
+            <div class="kpi-value">1.2 sec</div>
+            <div class="kpi-delta">-0.4s</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>Performance Trend</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">Hover any bar to inspect daily telemetry index.</p>
+          </div>
+          <span class="tag" id="active-range-badge">LAST 7 DAYS</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="Weekly performance bar chart">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 61%;" data-value="61" title="Mon: 61%"></div>
+              <span class="chart-day">Mon</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 67%;" data-value="67" title="Tue: 67%"></div>
+              <span class="chart-day">Tue</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 74%;" data-value="74" title="Wed: 74%"></div>
+              <span class="chart-day">Wed</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 78%;" data-value="78" title="Thu: 78%"></div>
+              <span class="chart-day">Thu</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 85%;" data-value="85" title="Fri: 85%"></div>
+              <span class="chart-day">Fri</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 91%;" data-value="91" title="Sat: 91%"></div>
+              <span class="chart-day">Sat</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 96%;" data-value="96" title="Sun: 96%"></div>
+              <span class="chart-day">Sun</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">Recent Activity</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">Search records</label>
+            <input class="input" id="dash-search" type="search" placeholder="Search records or owners..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">Filter by status</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">All Statuses</option>
+              <option value="Active">Active</option>
+              <option value="Review">Review</option>
+              <option value="Paused">Paused</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Item</th>
+                <th>Owner</th>
+                <th>Status</th>
+                <th>Metric</th>
+                <th>Updated</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="Active">
+              <td><strong>QPU-01</strong></td>
+              <td>VQE Molecular Catalyst</td>
+              <td>Dr. Tariq S.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>99.94%</td>
+              <td class="muted">2m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>QPU-02</strong></td>
+              <td>Surface Code Error Corr.</td>
+              <td>Mei Lin</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>128 qubits</td>
+              <td class="muted">11m ago</td>
+            </tr>
+<tr data-status="Review">
+              <td><strong>QPU-03</strong></td>
+              <td>Portfolio QAOA Solver</td>
+              <td>Lukas H.</td>
+              <td><span class="status-pill status-Review">Review</span></td>
+              <td>1.4s run</td>
+              <td class="muted">34m ago</td>
+            </tr>
+<tr data-status="Active">
+              <td><strong>QPU-04</strong></td>
+              <td>Cryo Calibration Sweep</td>
+              <td>Dr. Tariq S.</td>
+              <td><span class="status-pill status-Active">Active</span></td>
+              <td>14.8 mK</td>
+              <td class="muted">1h ago</td>
+            </tr>
+<tr data-status="Paused">
+              <td><strong>QPU-05</strong></td>
+              <td>Lattice QCD Benchmark</td>
+              <td>Mei Lin</td>
+              <td><span class="status-pill status-Paused">Paused</span></td>
+              <td>Queued</td>
+              <td class="muted">2h ago</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">Add New Record</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="Close modal">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">Record Name</label>
+        <input class="input" id="entry-name" required placeholder="e.g. Q4 Priority Release">
+      </div>
+      <div class="field">
+        <label for="entry-owner">Owner</label>
+        <input class="input" id="entry-owner" required placeholder="e.g. Nadia K.">
+      </div>
+      <div class="field">
+        <label for="entry-status">Status</label>
+        <select class="select" id="entry-status">
+          <option value="Active">Active</option>
+          <option value="Review">Review</option>
+          <option value="Paused">Paused</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">Metric Value</label>
+        <input class="input" id="entry-metric" required placeholder="e.g. 99.9% or $12,400">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">Cancel</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">Save Record</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"title": "Quantum Cluster Telemetry", "subtitle": "QPU fidelity, cryostat stability, and hybrid simulation job queue", "kpis": {"7d": [{"label": "Circuits Executed", "value": "94,210", "delta": "+22.4%", "up": true}, {"label": "Gate Fidelity", "value": "99.92%", "delta": "+0.04%", "up": true}, {"label": "Cryostat Temp", "value": "14.8 mK", "delta": "Locked", "up": true}, {"label": "Queue Wait", "value": "1.2 sec", "delta": "-0.4s", "up": true}], "30d": [{"label": "Circuits Executed", "value": "382,400", "delta": "+31.0%", "up": true}, {"label": "Gate Fidelity", "value": "99.91%", "delta": "+0.07%", "up": true}, {"label": "Cryostat Temp", "value": "14.9 mK", "delta": "Locked", "up": true}, {"label": "Queue Wait", "value": "1.4 sec", "delta": "-0.6s", "up": true}], "90d": [{"label": "Circuits Executed", "value": "1.18M", "delta": "+54.2%", "up": true}, {"label": "Gate Fidelity", "value": "99.90%", "delta": "+0.12%", "up": true}, {"label": "Cryostat Temp", "value": "15.0 mK", "delta": "Locked", "up": true}, {"label": "Queue Wait", "value": "1.5 sec", "delta": "-0.9s", "up": true}]}, "chart_series": {"7d": [61, 67, 74, 78, 85, 91, 96], "30d": [53, 61, 68, 75, 83, 90, 95], "90d": [44, 54, 64, 73, 82, 91, 97]}, "rows": [{"id": "QPU-01", "name": "VQE Molecular Catalyst", "owner": "Dr. Tariq S.", "status": "Active", "metric": "99.94%", "updated": "2m ago"}, {"id": "QPU-02", "name": "Surface Code Error Corr.", "owner": "Mei Lin", "status": "Active", "metric": "128 qubits", "updated": "11m ago"}, {"id": "QPU-03", "name": "Portfolio QAOA Solver", "owner": "Lukas H.", "status": "Review", "metric": "1.4s run", "updated": "34m ago"}, {"id": "QPU-04", "name": "Cryo Calibration Sweep", "owner": "Dr. Tariq S.", "status": "Active", "metric": "14.8 mK", "updated": "1h ago"}, {"id": "QPU-05", "name": "Lattice QCD Benchmark", "owner": "Mei Lin", "status": "Paused", "metric": "Queued", "updated": "2h ago"}]}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Qubit Foundry</strong> · Quantum Lab Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

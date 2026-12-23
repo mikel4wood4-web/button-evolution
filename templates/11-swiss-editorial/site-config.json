@@ -1,0 +1,37 @@
+{
+  "template": "11-swiss-editorial",
+  "category": "Swiss Editorial",
+  "categoryAr": "تحريري سويسري",
+  "brandName": "Helvetia Grid",
+  "brandNameAr": "هلفيتيا غريد",
+  "dir": "ltr",
+  "heroEyebrow": "EDITION 11 // ZURICH GRID",
+  "heroTitle": "Grid discipline. Zero ornament. Pure editorial signal.",
+  "heroSubtitle": "Built on the Swiss International Typographic Style with razor-sharp columns, signal-red accents, and high-speed publishing workflows.",
+  "colors": {
+    "--accent": "#e1251b",
+    "--accent-2": "#0d0d0d"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}

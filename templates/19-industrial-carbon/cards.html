@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-template="19-industrial-carbon">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive cards and 10 Evolution buttons for Industrial Carbon">
+  <title>Cards &amp; UI Kit — Forge Telemetry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">F</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">Forge Telemetry</span>
+          <span class="brand-sub" data-config="category-label">Industrial Carbon</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">Cards & UI</a>
+        <a class="nav-link" href="login.html">Login</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="Toggle RTL/LTR direction" title="Switch LTR / RTL">RTL</button>
+        <a class="btn-outline" href="../index.html">All 30 Templates</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">Industrial Carbon COMPONENTS</span>
+        <h1>Interactive Cards &amp; UI Kit</h1>
+        <p class="muted" style="margin:0;">Filter by category, bookmark favorites, inspect details, and test all 10 Evolution buttons.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ Saved: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">Search cards</label>
+        <input class="input" id="cards-search" type="search" placeholder="Filter cards..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="Filter cards by category" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">Featured</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">Metrics</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">Team</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">Pricing</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="Cards gallery">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="Forge CAN-Bus Hub" data-desc="Ruggedized 5G telemetry gateway with 12ms fault streaming and local caching." data-price="$890" data-meta="IP67 Rated">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="110" cy="80" r="46" fill="#f59e0b" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#94a3b8" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">TELEMETRY</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Forge CAN-Bus Hub" data-fav-id="c1">☆</button>
+          </div>
+          <h3>Forge CAN-Bus Hub</h3>
+          <p class="muted" style="font-size:0.92rem;">Ruggedized 5G telemetry gateway with 12ms fault streaming and local caching.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$890</div>
+              <div class="muted" style="font-size:0.78rem;">IP67 Rated</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="Predictive Thermal Twin" data-desc="Real-time cell degradation modeling across heavy-duty electric fleets." data-price="$240/mo" data-meta="Per 50 units">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#f59e0b" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">AI OPS</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Predictive Thermal Twin" data-fav-id="c2">☆</button>
+          </div>
+          <h3>Predictive Thermal Twin</h3>
+          <p class="muted" style="font-size:0.92rem;">Real-time cell degradation modeling across heavy-duty electric fleets.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$240/mo</div>
+              <div class="muted" style="font-size:0.78rem;">Per 50 units</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="Downtime Reduction" data-desc="Operators cut unscheduled depot repairs by 62% within 90 days." data-price="-62%" data-meta="Audited">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><polygon points="160,26 232,126 88,126" fill="#94a3b8" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#f59e0b" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">UPTIME</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Downtime Reduction" data-fav-id="c3">☆</button>
+          </div>
+          <h3>Downtime Reduction</h3>
+          <p class="muted" style="font-size:0.92rem;">Operators cut unscheduled depot repairs by 62% within 90 days.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">-62%</div>
+              <div class="muted" style="font-size:0.78rem;">Audited</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="Tariq Mansoor" data-desc="Principal Fleet Architect — Embedded diagnostics and EV powertrain safety." data-price="On Shift" data-meta="Stuttgart">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="120" cy="78" r="34" fill="#f59e0b" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#94a3b8" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">SYSTEMS</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Tariq Mansoor" data-fav-id="c4">☆</button>
+          </div>
+          <h3>Tariq Mansoor</h3>
+          <p class="muted" style="font-size:0.92rem;">Principal Fleet Architect — Embedded diagnostics and EV powertrain safety.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">On Shift</div>
+              <div class="muted" style="font-size:0.78rem;">Stuttgart</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="Global Depot License" data-desc="Unlimited vehicles, on-premise ingestion, and 24/7 engineering SLA." data-price="$1,490/mo" data-meta="ISO 27001">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#f59e0b" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#94a3b8" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#f59e0b" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ENTERPRISE</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Global Depot License" data-fav-id="c5">☆</button>
+          </div>
+          <h3>Global Depot License</h3>
+          <p class="muted" style="font-size:0.92rem;">Unlimited vehicles, on-premise ingestion, and 24/7 engineering SLA.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">$1,490/mo</div>
+              <div class="muted" style="font-size:0.78rem;">ISO 27001</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="Hana Keller" data-desc="Hardware Reliability Lead — Thermal validation and OTA firmware pipelines." data-price="Online" data-meta="Munich">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#94a3b8" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#f59e0b"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">OPS</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="Save Hana Keller" data-fav-id="c6">☆</button>
+          </div>
+          <h3>Hana Keller</h3>
+          <p class="muted" style="font-size:0.92rem;">Hardware Reliability Lead — Thermal validation and OTA firmware pipelines.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">Online</div>
+              <div class="muted" style="font-size:0.78rem;">Munich</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">Quick View</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>Included Industrial Carbon Evolution Buttons (10)</h2>
+          <p class="muted" style="margin:0;">Every button below is live, zero-dependency, and sourced directly from this repository's Evolution collection.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-021-berry-rocker" type="button"><span class="be-label">3D button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#021 Berry rocker</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-022-porcelain-saddle" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#022 Porcelain saddle</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-023-tilted-graphite" type="button"><span class="be-label">3D button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#023 Tilted graphite</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;">
+            <button class="be-024-iridescent-slab" type="button"><span class="be-label">Realism</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#024 Iridescent slab</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-025-ceramic-blue-cap" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#025 Ceramic blue cap</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-026-winter-tram" type="button"><span class="be-label">Winter</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#026 Winter tram</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-027-safety-mushroom" type="button"><span class="be-label">Emergency</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#027 Safety mushroom</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-028-ivory-return-key" type="button"><span class="be-label">Enter</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#028 Ivory return key</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-029-inset-porcelain-well" type="button"><span class="be-label">Press me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#029 Inset porcelain well</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;">
+            <button class="be-030-candy-green-lever" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#030 Candy green lever</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">Card Details</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="Close modal">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">Close</button>
+      <a class="btn-solid" href="login.html">Continue</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">Forge Telemetry</strong> · Industrial Carbon Website Template</span>
+      <span>Built from Button Evolution by ZoZoPeak · Pure HTML/CSS/JS</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
