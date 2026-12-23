@@ -154,15 +154,17 @@ a {{ color: inherit; text-decoration: none; }}
 button, input, select {{ font: inherit; color: inherit; }}
 
 .skip-link {{
-  position: absolute;
-  left: -9999px;
-  top: 0;
+  position: fixed;
+  inset-inline-start: 12px;
+  top: 12px;
+  transform: translateY(-200%);
   background: var(--accent);
   color: var(--accent-ink);
   padding: 10px 16px;
+  border-radius: var(--radius-sm);
   z-index: 999;
 }}
-.skip-link:focus {{ left: 12px; top: 12px; border-radius: var(--radius-sm); }}
+.skip-link:focus {{ transform: translateY(0); }}
 
 .container {{
   width: min(1200px, calc(100% - 32px));

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="20-aleppo-craft">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب حرفة حلب">
+  <title>الكروت والعناصر — حرفة حلب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">ح</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">حرفة حلب</span>
+          <span class="brand-sub" data-config="category-label">حرفة حلب الطبيعية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت حرفة حلب الطبيعية</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="صابون الغار الحلبي 40%" data-desc="مصنوع يدوياً من زيت الزيتون البكر وزيت الغار النقي ومعتّق 24 شهراً." data-price="14$" data-meta="200 غرام">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#4d632e" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#8f6b3e" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">أصيل</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ صابون الغار الحلبي 40%" data-fav-id="c1">☆</button>
+          </div>
+          <h3>صابون الغار الحلبي 40%</h3>
+          <p class="muted" style="font-size:0.92rem;">مصنوع يدوياً من زيت الزيتون البكر وزيت الغار النقي ومعتّق 24 شهراً.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">14$</div>
+              <div class="muted" style="font-size:0.78rem;">200 غرام</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="مجموعة العناية الطبيعية" data-desc="صابون غار، ليفة طبيعية، وزيت زيتون بكر معطر بالياسمين." data-price="48$" data-meta="تغليف كتان">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#4d632e" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#4d632e" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عناية</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ مجموعة العناية الطبيعية" data-fav-id="c2">☆</button>
+          </div>
+          <h3>مجموعة العناية الطبيعية</h3>
+          <p class="muted" style="font-size:0.92rem;">صابون غار، ليفة طبيعية، وزيت زيتون بكر معطر بالياسمين.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">48$</div>
+              <div class="muted" style="font-size:0.78rem;">تغليف كتان</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="خالٍ تماماً من الكيماويات" data-desc="صفر عطور صناعية وصفر مواد حافظة — معتمد مخبرياً." data-price="100%" data-meta="معتمد">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#8f6b3e" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#4d632e" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">نقاء</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ خالٍ تماماً من الكيماويات" data-fav-id="c3">☆</button>
+          </div>
+          <h3>خالٍ تماماً من الكيماويات</h3>
+          <p class="muted" style="font-size:0.92rem;">صفر عطور صناعية وصفر مواد حافظة — معتمد مخبرياً.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">100%</div>
+              <div class="muted" style="font-size:0.78rem;">معتمد</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="أبو محمود الحلبي" data-desc="خبير صناعة الصابون التقليدي — توارث الحرفة عبر 4 أجيال." data-price="في المصبنة" data-meta="حلب">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#4d632e" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#8f6b3e" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">شيخ كار</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ أبو محمود الحلبي" data-fav-id="c4">☆</button>
+          </div>
+          <h3>أبو محمود الحلبي</h3>
+          <p class="muted" style="font-size:0.92rem;">خبير صناعة الصابون التقليدي — توارث الحرفة عبر 4 أجيال.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">في المصبنة</div>
+              <div class="muted" style="font-size:0.78rem;">حلب</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="باقة المتاجر والسبا" data-desc="200 قطعة صابون غار مختومة حسب الطلب مع شحن دولي سريع." data-price="1,450$" data-meta="سعر المصنع">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#4d632e" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#8f6b3e" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#4d632e" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">جملة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ باقة المتاجر والسبا" data-fav-id="c5">☆</button>
+          </div>
+          <h3>باقة المتاجر والسبا</h3>
+          <p class="muted" style="font-size:0.92rem;">200 قطعة صابون غار مختومة حسب الطلب مع شحن دولي سريع.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">1,450$</div>
+              <div class="muted" style="font-size:0.78rem;">سعر المصنع</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="هدى الشهباء" data-desc="مديرة الجودة والتصدير — إشراف على الشهادات العضوية والشحن." data-price="متصلة" data-meta="حلب / إسطنبول">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#8f6b3e" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#4d632e"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">تصدير</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ هدى الشهباء" data-fav-id="c6">☆</button>
+          </div>
+          <h3>هدى الشهباء</h3>
+          <p class="muted" style="font-size:0.92rem;">مديرة الجودة والتصدير — إشراف على الشهادات العضوية والشحن.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصلة</div>
+              <div class="muted" style="font-size:0.78rem;">حلب / إسطنبول</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-061-submit-stamp" type="button"><span class="be-label">Submit</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#061 Submit stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-062-violet-boarding-pass" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#062 Violet boarding pass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-063-premium-talisman" type="button"><span class="be-label">Go premium</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#063 Premium talisman</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-064-pro-activation" type="button"><span class="be-label">Get Pro now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#064 Pro activation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-065-download-track" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#065 Download track</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-066-petal-purchase" type="button"><span class="be-label">Buy now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#066 Petal purchase</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-067-violet-viewing-lens" type="button"><span class="be-label">Quick view</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#067 Violet viewing lens</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-068-document-dock" type="button"><span class="be-label">Docs</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#068 Document dock</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-069-slate-transfer" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#069 Slate transfer</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-070-transfer-frame" type="button"><span class="be-label">Download now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#070 Transfer frame</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">حرفة حلب</strong> · قالب حرفة حلب الطبيعية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

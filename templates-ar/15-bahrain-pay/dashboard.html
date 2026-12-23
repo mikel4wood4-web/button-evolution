@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="15-bahrain-pay">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="حجم المدفوعات اليومي، نسبة نجاح العمليات، والتسويات البنكية">
+  <title>لوحة التحكم — درهم باي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">د</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">درهم باي</span>
+          <span class="brand-sub" data-config="category-label">مدفوعات وتجارة رقمية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">لوحة التحكم</a>
+        <a class="nav-link" href="cards.html">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="أقسام لوحة التحكم">
+      <a class="side-link active" href="dashboard.html">نظرة عامة <span>●</span></a>
+      <a class="side-link" href="cards.html">الكروت والعناصر <span>10</span></a>
+      <a class="side-link" href="index.html">الصفحة الرئيسية <span>↖</span></a>
+      <a class="side-link" href="login.html">تسجيل الدخول <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>لوحة عمليات التاجر</h1>
+          <p class="muted" style="margin:0;">حجم المدفوعات اليومي، نسبة نجاح العمليات، والتسويات البنكية</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="الفترة الزمنية">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7 أيام</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30 يوماً</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90 يوماً</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-064-pro-activation" type="button"><span class="be-label">+ إضافة سجل</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="المؤشرات الرئيسية" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">حجم الأسبوع</div>
+            <div class="kpi-value">94,200 د.ب</div>
+            <div class="kpi-delta">+12.4%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">عملية ناجحة</div>
+            <div class="kpi-value">6,840</div>
+            <div class="kpi-delta">+8.6%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">معدل القبول</div>
+            <div class="kpi-value">99.6%</div>
+            <div class="kpi-delta">+5.2%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">سرعة التأكيد</div>
+            <div class="kpi-value">1.4 ث</div>
+            <div class="kpi-delta">+14.1%</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>مؤشر الأداء الأسبوعي</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">مرّر المؤشر على أي عمود لعرض تفاصيل اليوم.</p>
+          </div>
+          <span class="tag" id="active-range-badge">آخر 7 أيام</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="مخطط الأداء الأسبوعي">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 54%;" data-value="54" title="السبت: 54%"></div>
+              <span class="chart-day">السبت</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 62%;" data-value="62" title="الأحد: 62%"></div>
+              <span class="chart-day">الأحد</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 69%;" data-value="69" title="الإثنين: 69%"></div>
+              <span class="chart-day">الإثنين</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 74%;" data-value="74" title="الثلاثاء: 74%"></div>
+              <span class="chart-day">الثلاثاء</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 81%;" data-value="81" title="الأربعاء: 81%"></div>
+              <span class="chart-day">الأربعاء</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 88%;" data-value="88" title="الخميس: 88%"></div>
+              <span class="chart-day">الخميس</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 94%;" data-value="94" title="الجمعة: 94%"></div>
+              <span class="chart-day">الجمعة</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">أحدث السجلات</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">بحث في السجلات</label>
+            <input class="input" id="dash-search" type="search" placeholder="ابحث بالاسم أو المسؤول..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">تصفية حسب الحالة</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">كل الحالات</option>
+              <option value="نشط">نشط</option>
+              <option value="مراجعة">مراجعة</option>
+              <option value="متوقف">متوقف</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>الرمز</th>
+                <th>البند</th>
+                <th>المسؤول</th>
+                <th>الحالة</th>
+                <th>المؤشر</th>
+                <th>آخر تحديث</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="نشط">
+              <td><strong>BP-01</strong></td>
+              <td>رابط دفع #9941 — متجر أزياء</td>
+              <td>علي الزياني</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>420 د.ب</td>
+              <td class="muted">منذ دقيقة</td>
+            </tr>
+<tr data-status="نشط">
+              <td><strong>BP-02</strong></td>
+              <td>تسوية بنكية يومية</td>
+              <td>البنك الوطني</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>18,400 د.ب</td>
+              <td class="muted">منذ 12 د</td>
+            </tr>
+<tr data-status="مراجعة">
+              <td><strong>BP-03</strong></td>
+              <td>طلب استرداد جزئي</td>
+              <td>مريم فخرو</td>
+              <td><span class="status-pill status-Review">مراجعة</span></td>
+              <td>65 د.ب</td>
+              <td class="muted">منذ 34 د</td>
+            </tr>
+<tr data-status="نشط">
+              <td><strong>BP-04</strong></td>
+              <td>دفعة اشتراكات Apple Pay</td>
+              <td>بوابة آلية</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>3,920 د.ب</td>
+              <td class="muted">منذ ساعة</td>
+            </tr>
+<tr data-status="متوقف">
+              <td><strong>BP-05</strong></td>
+              <td>تفعيل عملة اليورو</td>
+              <td>إدارة الحساب</td>
+              <td><span class="status-pill status-Paused">متوقف</span></td>
+              <td>بانتظار موافقة</td>
+              <td class="muted">منذ 3 س</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">إضافة سجل جديد</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">اسم البند</label>
+        <input class="input" id="entry-name" required placeholder="مثال: إطلاق المرحلة الجديدة">
+      </div>
+      <div class="field">
+        <label for="entry-owner">المسؤول</label>
+        <input class="input" id="entry-owner" required placeholder="مثال: سارة العلي">
+      </div>
+      <div class="field">
+        <label for="entry-status">الحالة</label>
+        <select class="select" id="entry-status">
+          <option value="نشط">نشط</option>
+          <option value="مراجعة">مراجعة</option>
+          <option value="متوقف">متوقف</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">القيمة أو المؤشر</label>
+        <input class="input" id="entry-metric" required placeholder="مثال: 99% أو 4,500$">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">إلغاء</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">حفظ السجل</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"kpis": {"7d": [{"label": "حجم الأسبوع", "value": "94,200 د.ب", "delta": "+12.4%"}, {"label": "عملية ناجحة", "value": "6,840", "delta": "+8.6%"}, {"label": "معدل القبول", "value": "99.6%", "delta": "+5.2%"}, {"label": "سرعة التأكيد", "value": "1.4 ث", "delta": "+14.1%"}], "30d": [{"label": "حجم الأسبوع", "value": "94,200 د.ب · 30ي", "delta": "+21.8%"}, {"label": "عملية ناجحة", "value": "6,840 · 30ي", "delta": "+16.4%"}, {"label": "معدل القبول", "value": "99.6% · 30ي", "delta": "+11.0%"}, {"label": "سرعة التأكيد", "value": "1.4 ث · 30ي", "delta": "+24.5%"}], "90d": [{"label": "حجم الأسبوع", "value": "94,200 د.ب · 90ي", "delta": "+38.2%"}, {"label": "عملية ناجحة", "value": "6,840 · 90ي", "delta": "+29.7%"}, {"label": "معدل القبول", "value": "99.6% · 90ي", "delta": "+19.5%"}, {"label": "سرعة التأكيد", "value": "1.4 ث · 90ي", "delta": "+42.0%"}]}, "chart_series": {"7d": [54, 62, 69, 74, 81, 88, 94], "30d": [46, 56, 64, 71, 79, 86, 93], "90d": [38, 48, 59, 68, 77, 87, 96]}}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">درهم باي</strong> · قالب مدفوعات وتجارة رقمية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

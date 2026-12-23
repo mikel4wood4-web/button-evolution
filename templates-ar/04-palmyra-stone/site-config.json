@@ -1,0 +1,36 @@
+{
+  "template": "04-palmyra-stone",
+  "category": "حجر تدمر العتيق",
+  "categoryEn": "Palmyra Limestone",
+  "brandName": "أعمدة تدمر",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "توثيق رقمي خالد لعراقة الحجر والحضارة.",
+  "heroSubtitle": "واجهة كلاسيكية هادئة للمؤسسات الثقافية، الأرشيفات الأثرية، والبحوث التاريخية مع لوحة إدارة متكاملة.",
+  "colors": {
+    "--accent": "#8c693e",
+    "--accent-2": "#1c1a17"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}

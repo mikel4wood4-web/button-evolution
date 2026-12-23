@@ -1,0 +1,36 @@
+{
+  "template": "09-petra-rose",
+  "category": "المدينة الوردية",
+  "categoryEn": "Petra Rose Sandstone",
+  "brandName": "المدينة الوردية",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "رحلات استثنائية في قلب الصخر الوردي وتحت النجوم.",
+  "heroSubtitle": "قالب سياحي فندقي مستوحى من جمال البتراء، مصمم لحجز الباقات السياحية وإدارة المخيمات والجولات.",
+  "colors": {
+    "--accent": "#c2594a",
+    "--accent-2": "#d98a5f"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "031-spectrum-bevel",
+    "032-lilac-slipstream",
+    "033-spectral-slot",
+    "034-botanical-current",
+    "035-chromatic-tile",
+    "036-violet-constellation",
+    "037-sunset-ribbon",
+    "038-coal-pearl",
+    "039-mint-dispatch",
+    "040-ember-buckle"
+  ]
+}

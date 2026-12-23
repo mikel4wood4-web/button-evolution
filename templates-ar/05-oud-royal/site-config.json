@@ -1,0 +1,36 @@
+{
+  "template": "05-oud-royal",
+  "category": "عود وعطور ملكية",
+  "categoryEn": "Royal Oud & Perfumery",
+  "brandName": "ديوان العود",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "نفحات العود المعتّق في تجربة تسوّق ملكية.",
+  "heroSubtitle": "قالب متكامل لمتاجر العطور الشرقية والهدايا الفاخرة، بتصميم أسود مخملي وذهب عتيق يبرز قيمة كل إصدار.",
+  "colors": {
+    "--accent": "#d4a853",
+    "--accent-2": "#f2d694"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}

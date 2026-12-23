@@ -1,0 +1,36 @@
+{
+  "template": "29-medical-shifa",
+  "category": "تطبيب وعيادة رقمية",
+  "categoryEn": "Shifa Digital Clinic",
+  "brandName": "عيادة شفاء",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "استشارة طبية موثوقة مع نخبة الأطباء خلال دقائق.",
+  "heroSubtitle": "حجز مواعيد العيادات، استشارات الفيديو المشفرة، والملف الطبي الإلكتروني في واجهة طبية عربية هادئة وواضحة.",
+  "colors": {
+    "--accent": "#0284c7",
+    "--accent-2": "#0d9488"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

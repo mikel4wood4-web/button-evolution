@@ -1,0 +1,36 @@
+{
+  "template": "02-andalus-mosaic",
+  "category": "فسيفساء أندلسية",
+  "categoryEn": "Andalusian Mosaic",
+  "brandName": "زخرف الأندلس",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "هندسة أندلسية متقنة تلتقي بجمال الواجهات الزجاجية.",
+  "heroSubtitle": "مناسب للمعارض الفنية، المتاحف الرقمية، ومشاريع التصميم المعماري التي تبحث عن فخامة اللازورد والذهب.",
+  "colors": {
+    "--accent": "#38bdf8",
+    "--accent-2": "#eab308"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "011-sapphire-lens",
+    "012-charge-chamber",
+    "013-liquid-bloom",
+    "014-ruby-frost-tooltip",
+    "015-ice-tile",
+    "016-tidal-capsule",
+    "017-smoked-prism",
+    "018-cobalt-orb",
+    "019-aqua-aperture",
+    "020-crystal-cell"
+  ]
+}

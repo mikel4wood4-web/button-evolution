@@ -1,0 +1,36 @@
+{
+  "template": "16-kuwait-logistics",
+  "category": "شحن ولوجستيات ذكية",
+  "categoryEn": "Gulf Smart Logistics",
+  "brandName": "مسار الخليج",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "تتبع كل حاوية وشحنة عبر الموانئ الخليجية لحظة بلحظة.",
+  "heroSubtitle": "إدارة التخليص الجمركي، مسارات الشاحنات، ومخازن التبريد من مركز عمليات عربي عالي الوضوح.",
+  "colors": {
+    "--accent": "#facc15",
+    "--accent-2": "#38bdf8"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "021-berry-rocker",
+    "022-porcelain-saddle",
+    "023-tilted-graphite",
+    "024-iridescent-slab",
+    "025-ceramic-blue-cap",
+    "026-winter-tram",
+    "027-safety-mushroom",
+    "028-ivory-return-key",
+    "029-inset-porcelain-well",
+    "030-candy-green-lever"
+  ]
+}

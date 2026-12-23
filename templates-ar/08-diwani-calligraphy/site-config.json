@@ -1,0 +1,36 @@
+{
+  "template": "08-diwani-calligraphy",
+  "category": "مرسم الخط العربي",
+  "categoryEn": "Arabic Calligraphy Atelier",
+  "brandName": "مرسم الخط",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "جمال الحرف العربي حين يُكتب بالحبر والروح.",
+  "heroSubtitle": "منصة فنية لبيع اللوحات الخطية الموقعة، تصميم الشعارات الخطية، ودورات الخط الديواني والثلث والرقعة.",
+  "colors": {
+    "--accent": "#8b1e3f",
+    "--accent-2": "#171412"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "081-heart-keepsake",
+    "082-chromatic-signature",
+    "083-paper-cascade",
+    "084-embossed-slate",
+    "085-peek-orbit",
+    "086-origami-hinge",
+    "087-pocket-file",
+    "088-sunbeam-wink",
+    "089-holographic-fold",
+    "090-golden-bell"
+  ]
+}

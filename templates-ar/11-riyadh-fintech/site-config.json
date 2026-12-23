@@ -1,0 +1,36 @@
+{
+  "template": "11-riyadh-fintech",
+  "category": "فينتك وبنك رقمي",
+  "categoryEn": "Riyadh Digital Fintech",
+  "brandName": "مدى المالية",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "حسابات أعمال فورية وبطاقات ذكية بدون تعقيد.",
+  "heroSubtitle": "أدر تدفقاتك النقدية، أصدر بطاقات فريق العمل بضغطة زر، وتابع الفواتير والضريبة من لوحة مالية عربية متكاملة.",
+  "colors": {
+    "--accent": "#047857",
+    "--accent-2": "#0f2942"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

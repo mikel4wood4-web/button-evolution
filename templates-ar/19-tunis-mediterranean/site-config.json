@@ -1,0 +1,36 @@
+{
+  "template": "19-tunis-mediterranean",
+  "category": "أزرق قرطاج المتوسطي",
+  "categoryEn": "Carthage Mediterranean Blue",
+  "brandName": "أزرق قرطاج",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "إطلالات متوسطية صافية ورحلات بحرية لا تُنسى.",
+  "heroSubtitle": "قالب سياحي مشرق بألوان الأبيض الناصع والأزرق التونسي لوكالات السفر والبيوت الشاطئية.",
+  "colors": {
+    "--accent": "#0066cc",
+    "--accent-2": "#00a8e8"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "031-spectrum-bevel",
+    "032-lilac-slipstream",
+    "033-spectral-slot",
+    "034-botanical-current",
+    "035-chromatic-tile",
+    "036-violet-constellation",
+    "037-sunset-ribbon",
+    "038-coal-pearl",
+    "039-mint-dispatch",
+    "040-ember-buckle"
+  ]
+}

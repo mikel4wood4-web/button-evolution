@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="30 قالب موقع عربي فريد ومتكامل (120 صفحة تفاعلية RTL)">
+  <title>معرض القوالب العربية الفريدة — 30 تصميماً</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Cairo', system-ui, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.6; }
+    .wrap { width: min(1240px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 32px; border-bottom: 1px solid #e2e8f0; padding-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.8rem, 3.6vw, 2.6rem); }
+    .sub { margin: 0; color: #475569; max-width: 65ch; }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .search { padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; font: inherit; min-width: 220px; }
+    .filters { display: flex; gap: 8px; }
+    .fbtn { padding: 8px 14px; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-weight: 700; font-family: inherit; }
+    .fbtn[aria-pressed="true"] { background: #0f172a; color: #fff; border-color: #0f172a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 20px; }
+    .hub-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 16px rgba(15,23,42,0.05); display: flex; flex-direction: column; }
+    .hub-swatch { padding: 22px; display: flex; flex-direction: column; gap: 6px; }
+    .hub-num { font-family: ui-monospace, monospace; font-size: 0.78rem; opacity: 0.75; }
+    .hub-body { padding: 18px 22px 22px; display: flex; flex-direction: column; gap: 16px; flex: 1; justify-content: space-between; }
+    .hub-desc { margin: 0; color: #475569; font-size: 0.92rem; }
+    .hub-links { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .hub-btn { text-align: center; text-decoration: none; padding: 8px 4px; border-radius: 8px; border: 1px solid #cbd5e1; color: #0f172a; font-size: 0.82rem; font-weight: 700; transition: background 0.15s ease; }
+    .hub-btn:hover { background: #f1f5f9; }
+    .hub-btn.primary { background: #0f172a; color: #fff; border-color: #0f172a; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div>
+        <h1>معرض القوالب العربية الفريدة (30)</h1>
+        <p class="sub">30 قالب موقع عربي كامل ومستقل بـ RTL أصيل (120 صفحة تفاعلية: الرئيسية، لوحة التحكم، تسجيل الدخول، والكروت).</p>
+      </div>
+      <div class="controls">
+        <input class="search" id="hub-search" type="search" placeholder="ابحث باسم التصميم أو المجال..." aria-label="بحث في القوالب">
+        <div class="filters" role="group" aria-label="تصفية حسب الوضع">
+          <button class="fbtn" type="button" data-m="all" aria-pressed="true">الكل (30)</button>
+          <button class="fbtn" type="button" data-m="light" aria-pressed="false">فاتح (21)</button>
+          <button class="fbtn" type="button" data-m="dark" aria-pressed="false">داكن (9)</button>
+        </div>
+      </div>
+    </header>
+    <section class="grid" id="hub-grid">
+      <article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f8f5ef;color:#1f1d1a;border-bottom:3px solid #2d5a3c;">
+          <span class="hub-num">01</span>
+          <strong style="font-size:1.3rem;">ياسمين الشام</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">عمارة دمشقية · Damascus Architecture</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">ضيافة تراثية دمشقية بأصالة الأبلق والياسمين الدافئ.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="01-damascus-yasmin/index.html">الرئيسية</a>
+            <a class="hub-btn" href="01-damascus-yasmin/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="01-damascus-yasmin/login.html">الدخول</a>
+            <a class="hub-btn" href="01-damascus-yasmin/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#081629;color:#f2f7ff;border-bottom:3px solid #38bdf8;">
+          <span class="hub-num">02</span>
+          <strong style="font-size:1.3rem;">زخرف الأندلس</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">فسيفساء أندلسية · Andalusian Mosaic</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تصميم مستلهم من قصر الحمراء واللازورد الأندلسي الساحر.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="02-andalus-mosaic/index.html">الرئيسية</a>
+            <a class="hub-btn" href="02-andalus-mosaic/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="02-andalus-mosaic/login.html">الدخول</a>
+            <a class="hub-btn" href="02-andalus-mosaic/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f2e8da;color:#2c1e16;border-bottom:3px solid #8f3224;">
+          <span class="hub-num">03</span>
+          <strong style="font-size:1.3rem;">أصالة نجد</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">أصالة نجد · Najd Mud Heritage</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تصميم مستوحى من العمارة النجدية الطينية والدرعية التاريخية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="03-najd-heritage/index.html">الرئيسية</a>
+            <a class="hub-btn" href="03-najd-heritage/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="03-najd-heritage/login.html">الدخول</a>
+            <a class="hub-btn" href="03-najd-heritage/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f3efe7;color:#1c1a17;border-bottom:3px solid #8c693e;">
+          <span class="hub-num">04</span>
+          <strong style="font-size:1.3rem;">أعمدة تدمر</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">حجر تدمر العتيق · Palmyra Limestone</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">وقار الحجر الأثري والبرونز للمتاحف والمؤسسات الثقافية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="04-palmyra-stone/index.html">الرئيسية</a>
+            <a class="hub-btn" href="04-palmyra-stone/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="04-palmyra-stone/login.html">الدخول</a>
+            <a class="hub-btn" href="04-palmyra-stone/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#0c0a09;color:#f7f1e6;border-bottom:3px solid #d4a853;">
+          <span class="hub-num">05</span>
+          <strong style="font-size:1.3rem;">ديوان العود</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">عود وعطور ملكية · Royal Oud &amp; Perfumery</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">فخامة داكنة للعطور الشرقية الفاخرة ودهن العود الملكي.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="05-oud-royal/index.html">الرئيسية</a>
+            <a class="hub-btn" href="05-oud-royal/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="05-oud-royal/login.html">الدخول</a>
+            <a class="hub-btn" href="05-oud-royal/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f7f3ec;color:#18241e;border-bottom:3px solid #14533c;">
+          <span class="hub-num">06</span>
+          <strong style="font-size:1.3rem;">زليج فاس</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">زليج فاس المغربي · Moroccan Zellige</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">حرفية مغربية أصيلة بالأخضر الزمردي والتيراكوتا الفاسي.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="06-moroccan-zellige/index.html">الرئيسية</a>
+            <a class="hub-btn" href="06-moroccan-zellige/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="06-moroccan-zellige/login.html">الدخول</a>
+            <a class="hub-btn" href="06-moroccan-zellige/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f6f0e8;color:#231710;border-bottom:3px solid #6f3c1e;">
+          <span class="hub-num">07</span>
+          <strong style="font-size:1.3rem;">قهوة الصباح</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">قهوة ومحمصة مختصة · Specialty Coffee Roastery</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">محمصة قهوة مختصة بطابع دافئ ولون الإسبريسو والهيل.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="07-levant-coffee/index.html">الرئيسية</a>
+            <a class="hub-btn" href="07-levant-coffee/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="07-levant-coffee/login.html">الدخول</a>
+            <a class="hub-btn" href="07-levant-coffee/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f4ede0;color:#171412;border-bottom:3px solid #8b1e3f;">
+          <span class="hub-num">08</span>
+          <strong style="font-size:1.3rem;">مرسم الخط</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">مرسم الخط العربي · Arabic Calligraphy Atelier</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">ورق المخطوطات العتيق مع حبر أسود وياقوتي لفنون الخط العربي.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="08-diwani-calligraphy/index.html">الرئيسية</a>
+            <a class="hub-btn" href="08-diwani-calligraphy/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="08-diwani-calligraphy/login.html">الدخول</a>
+            <a class="hub-btn" href="08-diwani-calligraphy/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#fbf4f1;color:#2c1b18;border-bottom:3px solid #c2594a;">
+          <span class="hub-num">09</span>
+          <strong style="font-size:1.3rem;">المدينة الوردية</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">المدينة الوردية · Petra Rose Sandstone</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">ألوان صخر البتراء الوردي الدافئ للسياحة والمنتجعات.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="09-petra-rose/index.html">الرئيسية</a>
+            <a class="hub-btn" href="09-petra-rose/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="09-petra-rose/login.html">الدخول</a>
+            <a class="hub-btn" href="09-petra-rose/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#faf8f7;color:#1f1419;border-bottom:3px solid #7a1632;">
+          <span class="hub-num">10</span>
+          <strong style="font-size:1.3rem;">لؤلؤة الخليج</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">لؤلؤة الخليج · Gulf Pearl Luxury</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">فخامة اللؤلؤ الأبيض والعنابي الملكي لليخوت والمشاريع البحرية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="10-qatar-pearl/index.html">الرئيسية</a>
+            <a class="hub-btn" href="10-qatar-pearl/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="10-qatar-pearl/login.html">الدخول</a>
+            <a class="hub-btn" href="10-qatar-pearl/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f6faf8;color:#0d1f18;border-bottom:3px solid #047857;">
+          <span class="hub-num">11</span>
+          <strong style="font-size:1.3rem;">مدى المالية</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">فينتك وبنك رقمي · Riyadh Digital Fintech</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تطبيق بنكي رقمي ومدفوعات فورية بوضوح وموثوقية عالية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="11-riyadh-fintech/index.html">الرئيسية</a>
+            <a class="hub-btn" href="11-riyadh-fintech/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="11-riyadh-fintech/login.html">الدخول</a>
+            <a class="hub-btn" href="11-riyadh-fintech/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#0a1220;color:#f4f8ff;border-bottom:3px solid #60a5fa;">
+          <span class="hub-num">12</span>
+          <strong style="font-size:1.3rem;">أفق دبي</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">عقارات وأفق دبي · Dubai Luxury Real Estate</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منصة عقارات فاخرة بأسلوب زجاجي ليلي وإطلالة سماوية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="12-dubai-skyline/index.html">الرئيسية</a>
+            <a class="hub-btn" href="12-dubai-skyline/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="12-dubai-skyline/login.html">الدخول</a>
+            <a class="hub-btn" href="12-dubai-skyline/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f8f9fc;color:#111827;border-bottom:3px solid #2563eb;">
+          <span class="hub-num">13</span>
+          <strong style="font-size:1.3rem;">نبض القاهرة</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">شركات ناشئة وتقنية · Cairo Startup Hub</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">حاضنة أعمال وشركات تقنية ناشئة بطاقة مشرقة وحركة تفاعلية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="13-cairo-startup/index.html">الرئيسية</a>
+            <a class="hub-btn" href="13-cairo-startup/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="13-cairo-startup/login.html">الدخول</a>
+            <a class="hub-btn" href="13-cairo-startup/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f8fafc;color:#0f172a;border-bottom:3px solid #0284c7;">
+          <span class="hub-num">14</span>
+          <strong style="font-size:1.3rem;">سحابة عمّان</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">سحابة ومنصة SaaS · Amman Cloud SaaS</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">بنية سحابية عربية نظيفة لإدارة الفرق والمنتجات الرقمية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="14-amman-cloud/index.html">الرئيسية</a>
+            <a class="hub-btn" href="14-amman-cloud/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="14-amman-cloud/login.html">الدخول</a>
+            <a class="hub-btn" href="14-amman-cloud/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#fafafa;color:#18181b;border-bottom:3px solid #be123c;">
+          <span class="hub-num">15</span>
+          <strong style="font-size:1.3rem;">درهم باي</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">مدفوعات وتجارة رقمية · Bahrain Commerce Pay</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">بوابة مدفوعات إلكترونية سريعة بأناقة الأحمر البحريني والأبيض.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="15-bahrain-pay/index.html">الرئيسية</a>
+            <a class="hub-btn" href="15-bahrain-pay/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="15-bahrain-pay/login.html">الدخول</a>
+            <a class="hub-btn" href="15-bahrain-pay/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#081424;color:#f1f6fc;border-bottom:3px solid #facc15;">
+          <span class="hub-num">16</span>
+          <strong style="font-size:1.3rem;">مسار الخليج</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">شحن ولوجستيات ذكية · Gulf Smart Logistics</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تتبع الشحن البحري والبري بتصميم بحري عميق وإشارات دقيقة.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="16-kuwait-logistics/index.html">الرئيسية</a>
+            <a class="hub-btn" href="16-kuwait-logistics/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="16-kuwait-logistics/login.html">الدخول</a>
+            <a class="hub-btn" href="16-kuwait-logistics/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#ffffff;color:#09090b;border-bottom:3px solid #d91b6b;">
+          <span class="hub-num">17</span>
+          <strong style="font-size:1.3rem;">استوديو بيروت</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">وكالة إبداعية جريئة · Beirut Creative Agency</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تباين حبري جريء مع فوشيا فني للوكالات الإبداعية والهويات.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="17-beirut-creative/index.html">الرئيسية</a>
+            <a class="hub-btn" href="17-beirut-creative/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="17-beirut-creative/login.html">الدخول</a>
+            <a class="hub-btn" href="17-beirut-creative/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f4f7f5;color:#172620;border-bottom:3px solid #2b7a62;">
+          <span class="hub-num">18</span>
+          <strong style="font-size:1.3rem;">واحة مسقط</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">واحة صحة وعافية · Muscat Calm Wellness</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">هدوء اللبان العماني وألوان النعناع الرملي للعافية والمنتجعات.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="18-muscat-wellness/index.html">الرئيسية</a>
+            <a class="hub-btn" href="18-muscat-wellness/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="18-muscat-wellness/login.html">الدخول</a>
+            <a class="hub-btn" href="18-muscat-wellness/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f5faff;color:#0c2240;border-bottom:3px solid #0066cc;">
+          <span class="hub-num">19</span>
+          <strong style="font-size:1.3rem;">أزرق قرطاج</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">أزرق قرطاج المتوسطي · Carthage Mediterranean Blue</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">نقاء الأبيض وأزرق سيدي بوسعيد للسياحة والسفر المتوسطي.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="19-tunis-mediterranean/index.html">الرئيسية</a>
+            <a class="hub-btn" href="19-tunis-mediterranean/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="19-tunis-mediterranean/login.html">الدخول</a>
+            <a class="hub-btn" href="19-tunis-mediterranean/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f4f2ea;color:#23261b;border-bottom:3px solid #4d632e;">
+          <span class="hub-num">20</span>
+          <strong style="font-size:1.3rem;">حرفة حلب</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">حرفة حلب الطبيعية · Aleppo Olive Craft</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منتجات طبيعية وصابون غار حلبي أصيل بألوان الزيتون والكتان.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="20-aleppo-craft/index.html">الرئيسية</a>
+            <a class="hub-btn" href="20-aleppo-craft/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="20-aleppo-craft/login.html">الدخول</a>
+            <a class="hub-btn" href="20-aleppo-craft/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f7f8fc;color:#171c30;border-bottom:3px solid #3730a3;">
+          <span class="hub-num">21</span>
+          <strong style="font-size:1.3rem;">منصة إقرأ</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">أكاديمية تعليم إلكتروني · Arabic E-Learning Academy</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">أكاديمية عربية تفاعلية للدورات والمسارات المهنية والشهادات.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="21-arabic-academy/index.html">الرئيسية</a>
+            <a class="hub-btn" href="21-arabic-academy/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="21-arabic-academy/login.html">الدخول</a>
+            <a class="hub-btn" href="21-arabic-academy/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#080b0f;color:#f1f7f5;border-bottom:3px solid #22d388;">
+          <span class="hub-num">22</span>
+          <strong style="font-size:1.3rem;">ساحة الأبطال</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">بطولات وألعاب Esports · MENA Esports Arena</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">واجهة بطولات ألعاب عربية عالية التباين بإضاءة ليزر خضراء.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="22-mena-esports/index.html">الرئيسية</a>
+            <a class="hub-btn" href="22-mena-esports/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="22-mena-esports/login.html">الدخول</a>
+            <a class="hub-btn" href="22-mena-esports/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#110e10;color:#faf5f2;border-bottom:3px solid #e11d48;">
+          <span class="hub-num">23</span>
+          <strong style="font-size:1.3rem;">دار السينما</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">سينما وأفلام عربية · Arab Cinema Streaming</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منصة أفلام ومهرجانات سينمائية عربية بعمق القرمزي والفحمي.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="23-arab-cinema/index.html">الرئيسية</a>
+            <a class="hub-btn" href="23-arab-cinema/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="23-arab-cinema/login.html">الدخول</a>
+            <a class="hub-btn" href="23-arab-cinema/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#120f1c;color:#faf7ff;border-bottom:3px solid #fb7185;">
+          <span class="hub-num">24</span>
+          <strong style="font-size:1.3rem;">إذاعة صدى</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">بودكاست وكتب صوتية · Arabic Podcast &amp; Audio</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منصة بودكاست وكتب صوتية عربية بأجواء ليلية دافئة ومرجانية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="24-arabic-podcast/index.html">الرئيسية</a>
+            <a class="hub-btn" href="24-arabic-podcast/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="24-arabic-podcast/login.html">الدخول</a>
+            <a class="hub-btn" href="24-arabic-podcast/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f9f6ef;color:#1f1916;border-bottom:3px solid #7c2d3b;">
+          <span class="hub-num">25</span>
+          <strong style="font-size:1.3rem;">دار الحكمة</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">دار نشر ومعرض كتاب · Sharjah Book &amp; Publishing</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">ورق الكتب الدافئ مع العنابي الأكاديمي لدور النشر والمكتبات.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="25-sharjah-books/index.html">الرئيسية</a>
+            <a class="hub-btn" href="25-sharjah-books/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="25-sharjah-books/login.html">الدخول</a>
+            <a class="hub-btn" href="25-sharjah-books/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#060d14;color:#f0f9ff;border-bottom:3px solid #2dd4bf;">
+          <span class="hub-num">26</span>
+          <strong style="font-size:1.3rem;">أفق المستقبل</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">مدن ذكية ومستقبل · Future Smart Cities</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">تصميم مستقبلي للمدن الذكية والطاقة النظيفة بإضاءة فيروزية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="26-neom-future/index.html">الرئيسية</a>
+            <a class="hub-btn" href="26-neom-future/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="26-neom-future/login.html">الدخول</a>
+            <a class="hub-btn" href="26-neom-future/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f7f3ea;color:#172030;border-bottom:3px solid #1d4e89;">
+          <span class="hub-num">27</span>
+          <strong style="font-size:1.3rem;">حجر القدس</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">حجر القدس الذهبي · Jerusalem Golden Stone</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">دفء الحجر المقدسي الذهبي مع أزرق القبة للمؤسسات الثقافية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="27-jerusalem-stone/index.html">الرئيسية</a>
+            <a class="hub-btn" href="27-jerusalem-stone/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="27-jerusalem-stone/login.html">الدخول</a>
+            <a class="hub-btn" href="27-jerusalem-stone/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f8f9fa;color:#14181f;border-bottom:3px solid #ea580c;">
+          <span class="hub-num">28</span>
+          <strong style="font-size:1.3rem;">سوق إكسبرس</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">سوق ومتجر إلكتروني · Arab E-Commerce Marketplace</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">متجر إلكتروني عربي سريع بألوان البرتقالي التجاري والأخضر.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="28-souq-express/index.html">الرئيسية</a>
+            <a class="hub-btn" href="28-souq-express/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="28-souq-express/login.html">الدخول</a>
+            <a class="hub-btn" href="28-souq-express/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="light">
+        <div class="hub-swatch" style="background:#f5fafe;color:#0d2136;border-bottom:3px solid #0284c7;">
+          <span class="hub-num">29</span>
+          <strong style="font-size:1.3rem;">عيادة شفاء</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">تطبيب وعيادة رقمية · Shifa Digital Clinic</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منصة طبية عربية نظيفة لحجز المواعيد والاستشارات عن بُعد.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="29-medical-shifa/index.html">الرئيسية</a>
+            <a class="hub-btn" href="29-medical-shifa/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="29-medical-shifa/login.html">الدخول</a>
+            <a class="hub-btn" href="29-medical-shifa/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article><article class="hub-card" data-mode="dark">
+        <div class="hub-swatch" style="background:#060a13;color:#eef5ff;border-bottom:3px solid #38bdf8;">
+          <span class="hub-num">30</span>
+          <strong style="font-size:1.3rem;">مختبر ذكاء</strong>
+          <span style="opacity:0.82;font-size:0.88rem;">مختبر ذكاء اصطناعي عربي · Arabic AI &amp; LLM Lab</span>
+        </div>
+        <div class="hub-body">
+          <p class="hub-desc">منصة نماذج لغة عربية وأبحاث ذكاء اصطناعي بإضاءة سيان ذكية.</p>
+          <div class="hub-links">
+            <a class="hub-btn primary" href="30-arabic-ai-lab/index.html">الرئيسية</a>
+            <a class="hub-btn" href="30-arabic-ai-lab/dashboard.html">اللوحة</a>
+            <a class="hub-btn" href="30-arabic-ai-lab/login.html">الدخول</a>
+            <a class="hub-btn" href="30-arabic-ai-lab/cards.html">الكروت</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <script>
+    const btns = document.querySelectorAll('.fbtn');
+    const cards = document.querySelectorAll('.hub-card');
+    const search = document.getElementById('hub-search');
+    let mode = 'all';
+    function applyFilter() {
+      const q = (search.value || '').trim().toLowerCase();
+      cards.forEach(c => {
+        const okMode = (mode === 'all' || c.dataset.mode === mode);
+        const okText = (!q || c.textContent.toLowerCase().includes(q));
+        c.style.display = (okMode && okText) ? '' : 'none';
+      });
+    }
+    btns.forEach(b => b.addEventListener('click', () => {
+      mode = b.dataset.m;
+      btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      applyFilter();
+    }));
+    search.addEventListener('input', applyFilter);
+  </script>
+</body>
+</html>

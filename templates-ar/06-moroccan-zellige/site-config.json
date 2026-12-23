@@ -1,0 +1,36 @@
+{
+  "template": "06-moroccan-zellige",
+  "category": "زليج فاس المغربي",
+  "categoryEn": "Moroccan Zellige",
+  "brandName": "زليج فاس",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "دفء الزليج الفاسي وإبداع الحرفيين في متجر عصري.",
+  "heroSubtitle": "مناسب للرياض المغربية، متاجر الديكور اليدوي، والمنتجات الحرفية بألوان الزمرد والتيراكوتا المشرقة.",
+  "colors": {
+    "--accent": "#14533c",
+    "--accent-2": "#c85a32"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

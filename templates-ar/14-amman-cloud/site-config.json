@@ -1,0 +1,36 @@
+{
+  "template": "14-amman-cloud",
+  "category": "سحابة ومنصة SaaS",
+  "categoryEn": "Amman Cloud SaaS",
+  "brandName": "سحابة عمّان",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "أطلق خدماتك السحابية بسرعة فائقة وموثوقية عربية.",
+  "heroSubtitle": "استضافة خوادم إقليمية، مراقبة أداء فورية، وإدارة صلاحيات الفرق داخل واجهة SaaS عربية نظيفة وعصرية.",
+  "colors": {
+    "--accent": "#0284c7",
+    "--accent-2": "#0f172a"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "091-porcelain-access",
+    "092-carbon-mode-switch",
+    "093-green-document-submit",
+    "094-status-ready",
+    "095-terminal-dispatch",
+    "096-silver-dispatch",
+    "097-bookmark-badge",
+    "098-slate-command",
+    "099-azure-inline-action",
+    "100-developer-notebook"
+  ]
+}

@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="23-arab-cinema">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب دار السينما">
+  <title>الكروت والعناصر — دار السينما</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">د</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">دار السينما</span>
+          <span class="brand-sub" data-config="category-label">سينما وأفلام عربية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت سينما وأفلام عربية</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="ظلال الياسمين — نسخة المخرج" data-desc="دراما إنسانية حائزة على 6 جوائز مهرجانات بجودة 4K وصوت محيطي." data-price="مشمول" data-meta="114 دقيقة">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="110" cy="80" r="46" fill="#e11d48" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#eab308" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عرض أول</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ ظلال الياسمين — نسخة المخرج" data-fav-id="c1">☆</button>
+          </div>
+          <h3>ظلال الياسمين — نسخة المخرج</h3>
+          <p class="muted" style="font-size:0.92rem;">دراما إنسانية حائزة على 6 جوائز مهرجانات بجودة 4K وصوت محيطي.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">مشمول</div>
+              <div class="muted" style="font-size:0.78rem;">114 دقيقة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="حكايات البحر والصحراء" data-desc="سلسلة وثائقية من 4 حلقات تستكشف العمارة والموسيقى العربية." data-price="جديد" data-meta="4 حلقات">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#e11d48" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#e11d48" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">وثائقي</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ حكايات البحر والصحراء" data-fav-id="c2">☆</button>
+          </div>
+          <h3>حكايات البحر والصحراء</h3>
+          <p class="muted" style="font-size:0.92rem;">سلسلة وثائقية من 4 حلقات تستكشف العمارة والموسيقى العربية.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">جديد</div>
+              <div class="muted" style="font-size:0.78rem;">4 حلقات</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="حفظ التراث السينمائي" data-desc="ترميم أكثر من 90 فيلماً عربياً كلاسيكياً بدقة 4K." data-price="90+ فيلماً" data-meta="أرشيف">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><polygon points="160,26 232,126 88,126" fill="#eab308" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#e11d48" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ترميم</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ حفظ التراث السينمائي" data-fav-id="c3">☆</button>
+          </div>
+          <h3>حفظ التراث السينمائي</h3>
+          <p class="muted" style="font-size:0.92rem;">ترميم أكثر من 90 فيلماً عربياً كلاسيكياً بدقة 4K.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">90+ فيلماً</div>
+              <div class="muted" style="font-size:0.78rem;">أرشيف</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="نادين كرم" data-desc="مديرة البرمجة السينمائية — اختيار الأعمال المستقلة للمهرجانات." data-price="متاحة" data-meta="بيروت / القاهرة">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="120" cy="78" r="34" fill="#e11d48" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#eab308" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">برمجة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ نادين كرم" data-fav-id="c4">☆</button>
+          </div>
+          <h3>نادين كرم</h3>
+          <p class="muted" style="font-size:0.92rem;">مديرة البرمجة السينمائية — اختيار الأعمال المستقلة للمهرجانات.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متاحة</div>
+              <div class="muted" style="font-size:0.78rem;">بيروت / القاهرة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="اشتراك دار السينما السنوي" data-desc="مشاهدة غير محدودة بدون إعلانات مع دعوات لحضور العروض الخاصة." data-price="79$/سنة" data-meta="وفر 30%">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#e11d48" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#eab308" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#e11d48" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عضوية</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ اشتراك دار السينما السنوي" data-fav-id="c5">☆</button>
+          </div>
+          <h3>اشتراك دار السينما السنوي</h3>
+          <p class="muted" style="font-size:0.92rem;">مشاهدة غير محدودة بدون إعلانات مع دعوات لحضور العروض الخاصة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">79$/سنة</div>
+              <div class="muted" style="font-size:0.78rem;">وفر 30%</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="طارق المصري" data-desc="خبير ترميم أفلام — تحويل شرائط 35mm إلى نسخ رقمية فائقة." data-price="متصل" data-meta="القاهرة">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#eab308" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#e11d48"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ترميم</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ طارق المصري" data-fav-id="c6">☆</button>
+          </div>
+          <h3>طارق المصري</h3>
+          <p class="muted" style="font-size:0.92rem;">خبير ترميم أفلام — تحويل شرائط 35mm إلى نسخ رقمية فائقة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصل</div>
+              <div class="muted" style="font-size:0.78rem;">القاهرة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-051-switchline" type="button"><span class="be-label">Modern button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#051 Switchline</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-052-ink-curtain" type="button"><span class="be-label">Primary button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#052 Ink curtain</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-053-wave-basin" type="button"><span class="be-label">Wavy button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#053 Wave basin</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-054-sky-carriage" type="button"><span class="be-label">Hover me!</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#054 Sky carriage</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-055-violet-concierge" type="button"><span class="be-label">Contact us</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#055 Violet concierge</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-056-festival-hinge" type="button"><span class="be-label">Click here</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#056 Festival hinge</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-057-greeting-rail" type="button"><span class="be-label">Hello</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#057 Greeting rail</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-058-tangerine-fan" type="button"><span class="be-label">Click me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#058 Tangerine fan</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-059-code-shutter" type="button"><span class="be-label">Code</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#059 Code shutter</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-060-magenta-spring" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#060 Magenta spring</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">دار السينما</strong> · قالب سينما وأفلام عربية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

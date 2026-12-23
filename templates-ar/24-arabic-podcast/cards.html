@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="24-arabic-podcast">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب إذاعة صدى">
+  <title>الكروت والعناصر — إذاعة صدى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">إ</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">إذاعة صدى</span>
+          <span class="brand-sub" data-config="category-label">بودكاست وكتب صوتية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت بودكاست وكتب صوتية</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="فنجان فكر — حوارات عميقة" data-desc="حلقات أسبوعية مع مفكرين ورواد أعمال عرب حول المعرفة والحياة." data-price="مجاني" data-meta="الأحد والخميس">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="110" cy="80" r="46" fill="#fb7185" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#fbbf24" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">بودكاست</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ فنجان فكر — حوارات عميقة" data-fav-id="c1">☆</button>
+          </div>
+          <h3>فنجان فكر — حوارات عميقة</h3>
+          <p class="muted" style="font-size:0.92rem;">حلقات أسبوعية مع مفكرين ورواد أعمال عرب حول المعرفة والحياة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">مجاني</div>
+              <div class="muted" style="font-size:0.78rem;">الأحد والخميس</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="مكتبة الكتب الصوتية العربية" data-desc="أكثر من 320 كتاباً مسجلاً بأداء صوتي احترافي في الأدب والأعمال." data-price="7$/شهر" data-meta="استماع بلا نت">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#fb7185" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#fb7185" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">كتاب صوتي</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ مكتبة الكتب الصوتية العربية" data-fav-id="c2">☆</button>
+          </div>
+          <h3>مكتبة الكتب الصوتية العربية</h3>
+          <p class="muted" style="font-size:0.92rem;">أكثر من 320 كتاباً مسجلاً بأداء صوتي احترافي في الأدب والأعمال.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">7$/شهر</div>
+              <div class="muted" style="font-size:0.78rem;">استماع بلا نت</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="معدل إكمال الحلقات" data-desc="أعلى نسبة إكمال استماع للبودكاست العربي الطويل في المنطقة." data-price="84.2%" data-meta="موثّق">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><polygon points="160,26 232,126 88,126" fill="#fbbf24" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#fb7185" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ولاء</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ معدل إكمال الحلقات" data-fav-id="c3">☆</button>
+          </div>
+          <h3>معدل إكمال الحلقات</h3>
+          <p class="muted" style="font-size:0.92rem;">أعلى نسبة إكمال استماع للبودكاست العربي الطويل في المنطقة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">84.2%</div>
+              <div class="muted" style="font-size:0.78rem;">موثّق</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="أنس الحربي" data-desc="معد ومقدم برامج صوتية — أكثر من 30 مليون استماع عبر السلاسل." data-price="في الاستوديو" data-meta="الرياض">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="120" cy="78" r="34" fill="#fb7185" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#fbbf24" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">مقدّم</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ أنس الحربي" data-fav-id="c4">☆</button>
+          </div>
+          <h3>أنس الحربي</h3>
+          <p class="muted" style="font-size:0.92rem;">معد ومقدم برامج صوتية — أكثر من 30 مليون استماع عبر السلاسل.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">في الاستوديو</div>
+              <div class="muted" style="font-size:0.78rem;">الرياض</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="عضوية صدى بلس" data-desc="استماع بدون إعلانات، حلقات إضافية، وكامل مكتبة الكتب الصوتية." data-price="59$/سنة" data-meta="الأكثر طلباً">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#fb7185" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#fbbf24" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#fb7185" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">بلس</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ عضوية صدى بلس" data-fav-id="c5">☆</button>
+          </div>
+          <h3>عضوية صدى بلس</h3>
+          <p class="muted" style="font-size:0.92rem;">استماع بدون إعلانات، حلقات إضافية، وكامل مكتبة الكتب الصوتية.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">59$/سنة</div>
+              <div class="muted" style="font-size:0.78rem;">الأكثر طلباً</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="سارة المنصور" data-desc="مهندسة صوت وبودكاست — إخراج صوتي ومعالجة استوديو احترافية." data-price="متصلة" data-meta="عمّان">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#fbbf24" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#fb7185"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">هندسة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ سارة المنصور" data-fav-id="c6">☆</button>
+          </div>
+          <h3>سارة المنصور</h3>
+          <p class="muted" style="font-size:0.92rem;">مهندسة صوت وبودكاست — إخراج صوتي ومعالجة استوديو احترافية.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصلة</div>
+              <div class="muted" style="font-size:0.78rem;">عمّان</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-001-prismatic-capsule" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#001 Prismatic capsule</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-002-crimson-interlock" type="button"><span class="be-label">Delete</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#002 Crimson interlock</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-003-ion-latch" type="button"><span class="be-label">Hold me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#003 Ion latch</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-004-signal-brackets" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#004 Signal brackets</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-005-halo-power" type="button"><span class="be-label">Power</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#005 Halo power</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-006-aurora-sign-up" type="button"><span class="be-label">Sign up</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#006 Aurora sign-up</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-007-night-orbit" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#007 Night orbit</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-008-phosphor-copy" type="button"><span class="be-label">Copy</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#008 Phosphor copy</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-009-mirror-tube" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#009 Mirror tube</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-010-rose-filament" type="button"><span class="be-label">Neon</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#010 Rose filament</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">إذاعة صدى</strong> · قالب بودكاست وكتب صوتية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

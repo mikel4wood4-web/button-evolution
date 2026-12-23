@@ -1,0 +1,36 @@
+{
+  "template": "25-sharjah-books",
+  "category": "دار نشر ومعرض كتاب",
+  "categoryEn": "Sharjah Book & Publishing",
+  "brandName": "دار الحكمة",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "إصدارات عربية رصينة تفتح آفاق المعرفة والترجمة.",
+  "heroSubtitle": "متجر كتب متكامل ومنصة إدارة مخطوطات وترجمات لدور النشر ومعارض الكتاب العربية.",
+  "colors": {
+    "--accent": "#7c2d3b",
+    "--accent-2": "#1f5a44"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}
