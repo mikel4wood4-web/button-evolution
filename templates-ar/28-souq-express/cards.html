@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="28-souq-express">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب سوق إكسبرس">
+  <title>الكروت والعناصر — سوق إكسبرس</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">س</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">سوق إكسبرس</span>
+          <span class="brand-sub" data-config="category-label">سوق ومتجر إلكتروني</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت سوق ومتجر إلكتروني</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="سماعات عزل ضوضاء احترافية" data-desc="بطارية 36 ساعة وصوت نقي مع ضمان استبدال فوري لمدة سنتين." data-price="299 ر.س" data-meta="خصم 25%">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#ea580c" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#15803d" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عرض اليوم</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ سماعات عزل ضوضاء احترافية" data-fav-id="c1">☆</button>
+          </div>
+          <h3>سماعات عزل ضوضاء احترافية</h3>
+          <p class="muted" style="font-size:0.92rem;">بطارية 36 ساعة وصوت نقي مع ضمان استبدال فوري لمدة سنتين.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">299 ر.س</div>
+              <div class="muted" style="font-size:0.78rem;">خصم 25%</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="آلة إسبريسو مدمجة 15 بار" data-desc="تحضير سريع خلال 30 ثانية بتصميم ستانلس ستيل أنيق." data-price="649 ر.س" data-meta="توصيل مجاني">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#ea580c" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#ea580c" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">منزل</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ آلة إسبريسو مدمجة 15 بار" data-fav-id="c2">☆</button>
+          </div>
+          <h3>آلة إسبريسو مدمجة 15 بار</h3>
+          <p class="muted" style="font-size:0.92rem;">تحضير سريع خلال 30 ثانية بتصميم ستانلس ستيل أنيق.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">649 ر.س</div>
+              <div class="muted" style="font-size:0.78rem;">توصيل مجاني</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="التزام التوصيل السريع" data-desc="98.6% من طلبات المدن الرئيسية تصل خلال أقل من ساعتين." data-price="98.6%" data-meta="مضمون">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#15803d" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#ea580c" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">سرعة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ التزام التوصيل السريع" data-fav-id="c3">☆</button>
+          </div>
+          <h3>التزام التوصيل السريع</h3>
+          <p class="muted" style="font-size:0.92rem;">98.6% من طلبات المدن الرئيسية تصل خلال أقل من ساعتين.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">98.6%</div>
+              <div class="muted" style="font-size:0.78rem;">مضمون</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="طارق السالم" data-desc="مدير سلاسل التوصيل — إدارة المستودعات السحابية والتوزيع." data-price="متاح" data-meta="الرياض">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#ea580c" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#15803d" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عمليات</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ طارق السالم" data-fav-id="c4">☆</button>
+          </div>
+          <h3>طارق السالم</h3>
+          <p class="muted" style="font-size:0.92rem;">مدير سلاسل التوصيل — إدارة المستودعات السحابية والتوزيع.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متاح</div>
+              <div class="muted" style="font-size:0.78rem;">الرياض</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="عضوية إكسبرس بلس" data-desc="توصيل مجاني غير محدود، عروض مبكرة، واسترجاع مجاني خلال 30 يوماً." data-price="19 ر.س/شهر" data-meta="الأكثر طلباً">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#ea580c" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#15803d" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#ea580c" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">برايم</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ عضوية إكسبرس بلس" data-fav-id="c5">☆</button>
+          </div>
+          <h3>عضوية إكسبرس بلس</h3>
+          <p class="muted" style="font-size:0.92rem;">توصيل مجاني غير محدود، عروض مبكرة، واسترجاع مجاني خلال 30 يوماً.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">19 ر.س/شهر</div>
+              <div class="muted" style="font-size:0.78rem;">الأكثر طلباً</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="سارة الحربي" data-desc="مديرة شركاء البيع — مساعدة العلامات المحلية على مضاعفة مبيعاتها." data-price="متصلة" data-meta="جدة">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#15803d" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#ea580c"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">تجار</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ سارة الحربي" data-fav-id="c6">☆</button>
+          </div>
+          <h3>سارة الحربي</h3>
+          <p class="muted" style="font-size:0.92rem;">مديرة شركاء البيع — مساعدة العلامات المحلية على مضاعفة مبيعاتها.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصلة</div>
+              <div class="muted" style="font-size:0.78rem;">جدة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-061-submit-stamp" type="button"><span class="be-label">Submit</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#061 Submit stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-062-violet-boarding-pass" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#062 Violet boarding pass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-063-premium-talisman" type="button"><span class="be-label">Go premium</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#063 Premium talisman</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-064-pro-activation" type="button"><span class="be-label">Get Pro now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#064 Pro activation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-065-download-track" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#065 Download track</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-066-petal-purchase" type="button"><span class="be-label">Buy now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#066 Petal purchase</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-067-violet-viewing-lens" type="button"><span class="be-label">Quick view</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#067 Violet viewing lens</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-068-document-dock" type="button"><span class="be-label">Docs</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#068 Document dock</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-069-slate-transfer" type="button"><span class="be-label">Download</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#069 Slate transfer</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-070-transfer-frame" type="button"><span class="be-label">Download now</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#070 Transfer frame</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">سوق إكسبرس</strong> · قالب سوق ومتجر إلكتروني العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

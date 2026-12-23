@@ -1,0 +1,36 @@
+{
+  "template": "28-souq-express",
+  "category": "سوق ومتجر إلكتروني",
+  "categoryEn": "Arab E-Commerce Marketplace",
+  "brandName": "سوق إكسبرس",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "تسوّق بذكاء واطلب كل ما تحتاجه بتوصيل في نفس اليوم.",
+  "heroSubtitle": "قالب متجر متعدد التجار جاهز للبيع الفوري مع لوحة مبيعات للتاجر، بطاقات منتجات، ونظام دخول سلس.",
+  "colors": {
+    "--accent": "#ea580c",
+    "--accent-2": "#15803d"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

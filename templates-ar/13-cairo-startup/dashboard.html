@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="13-cairo-startup">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="أداء الشركات الناشئة، جولات التمويل، وجلسات الإرشاد">
+  <title>لوحة التحكم — نبض القاهرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">ن</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">نبض القاهرة</span>
+          <span class="brand-sub" data-config="category-label">شركات ناشئة وتقنية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link active" href="dashboard.html" aria-current="page">لوحة التحكم</a>
+        <a class="nav-link" href="cards.html">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <div class="dash-shell">
+    <aside class="sidebar" aria-label="أقسام لوحة التحكم">
+      <a class="side-link active" href="dashboard.html">نظرة عامة <span>●</span></a>
+      <a class="side-link" href="cards.html">الكروت والعناصر <span>10</span></a>
+      <a class="side-link" href="index.html">الصفحة الرئيسية <span>↖</span></a>
+      <a class="side-link" href="login.html">تسجيل الدخول <span>🔒</span></a>
+    </aside>
+    <main class="dash-main" id="main-content">
+      <div class="dash-toolbar">
+        <div>
+          <h1>لوحة متابعة الدفعة 14</h1>
+          <p class="muted" style="margin:0;">أداء الشركات الناشئة، جولات التمويل، وجلسات الإرشاد</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+          <div class="segmented" role="group" aria-label="الفترة الزمنية">
+            <button class="seg-btn" type="button" id="range-7d" data-range="7d" aria-pressed="true">7 أيام</button>
+            <button class="seg-btn" type="button" id="range-30d" data-range="30d" aria-pressed="false">30 يوماً</button>
+            <button class="seg-btn" type="button" id="range-90d" data-range="90d" aria-pressed="false">90 يوماً</button>
+          </div>
+          <button id="open-new-entry-btn" class="be-051-switchline" type="button"><span class="be-label">+ إضافة سجل</span></button>
+        </div>
+      </div>
+
+      <section class="grid-4" id="kpi-grid" aria-label="المؤشرات الرئيسية" style="margin-bottom:20px;">
+        <article class="kpi-card" data-kpi-idx="0">
+            <div class="kpi-label">شركة بالدفعة</div>
+            <div class="kpi-value">28</div>
+            <div class="kpi-delta">+12.4%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="1">
+            <div class="kpi-label">تمويل مستهدف</div>
+            <div class="kpi-value">4.2M$</div>
+            <div class="kpi-delta">+8.6%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="2">
+            <div class="kpi-label">ساعة إرشاد</div>
+            <div class="kpi-value">140</div>
+            <div class="kpi-delta">+5.2%</div>
+          </article>
+<article class="kpi-card" data-kpi-idx="3">
+            <div class="kpi-label">نمو شهري</div>
+            <div class="kpi-value">+38%</div>
+            <div class="kpi-delta">+14.1%</div>
+          </article>
+      </section>
+
+      <section class="panel" style="margin-bottom:20px;">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2>مؤشر الأداء الأسبوعي</h2>
+            <p class="muted" id="chart-readout" style="margin:0;">مرّر المؤشر على أي عمود لعرض تفاصيل اليوم.</p>
+          </div>
+          <span class="tag" id="active-range-badge">آخر 7 أيام</span>
+        </div>
+        <div class="chart-wrap" id="dash-chart" aria-label="مخطط الأداء الأسبوعي">
+          <div class="chart-col">
+              <div class="chart-bar" style="height: 54%;" data-value="54" title="السبت: 54%"></div>
+              <span class="chart-day">السبت</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 62%;" data-value="62" title="الأحد: 62%"></div>
+              <span class="chart-day">الأحد</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 69%;" data-value="69" title="الإثنين: 69%"></div>
+              <span class="chart-day">الإثنين</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 74%;" data-value="74" title="الثلاثاء: 74%"></div>
+              <span class="chart-day">الثلاثاء</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 81%;" data-value="81" title="الأربعاء: 81%"></div>
+              <span class="chart-day">الأربعاء</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 88%;" data-value="88" title="الخميس: 88%"></div>
+              <span class="chart-day">الخميس</span>
+            </div>
+<div class="chart-col">
+              <div class="chart-bar" style="height: 94%;" data-value="94" title="الجمعة: 94%"></div>
+              <span class="chart-day">الجمعة</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="dash-toolbar" style="margin-bottom:16px;">
+          <h2 style="margin:0;">أحدث السجلات</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label for="dash-search" class="skip-link">بحث في السجلات</label>
+            <input class="input" id="dash-search" type="search" placeholder="ابحث بالاسم أو المسؤول..." style="width:220px;">
+            <label for="dash-status-filter" class="skip-link">تصفية حسب الحالة</label>
+            <select class="select" id="dash-status-filter" style="width:140px;">
+              <option value="all">كل الحالات</option>
+              <option value="نشط">نشط</option>
+              <option value="مراجعة">مراجعة</option>
+              <option value="متوقف">متوقف</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table id="dash-table">
+            <thead>
+              <tr>
+                <th>الرمز</th>
+                <th>البند</th>
+                <th>المسؤول</th>
+                <th>الحالة</th>
+                <th>المؤشر</th>
+                <th>آخر تحديث</th>
+              </tr>
+            </thead>
+            <tbody id="dash-tbody">
+              <tr data-status="نشط">
+              <td><strong>ST-01</strong></td>
+              <td>تطبيق توصيل صيدليات</td>
+              <td>كريم محمود</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>350K$ جولة</td>
+              <td class="muted">منذ 4 د</td>
+            </tr>
+<tr data-status="نشط">
+              <td><strong>ST-02</strong></td>
+              <td>منصة أتمتة محاسبية</td>
+              <td>ندى الشريف</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>+42% نمو</td>
+              <td class="muted">منذ 15 د</td>
+            </tr>
+<tr data-status="مراجعة">
+              <td><strong>ST-03</strong></td>
+              <td>عرض المستثمرين التجريبي</td>
+              <td>طارق حسن</td>
+              <td><span class="status-pill status-Review">مراجعة</span></td>
+              <td>الخميس</td>
+              <td class="muted">منذ 38 د</td>
+            </tr>
+<tr data-status="نشط">
+              <td><strong>ST-04</strong></td>
+              <td>أداة ذكاء للتجارة</td>
+              <td>يوسف عادل</td>
+              <td><span class="status-pill status-Active">نشط</span></td>
+              <td>12K مستخدم</td>
+              <td class="muted">منذ ساعة</td>
+            </tr>
+<tr data-status="متوقف">
+              <td><strong>ST-05</strong></td>
+              <td>فتح التقديم للدفعة 15</td>
+              <td>إدارة البرامج</td>
+              <td><span class="status-pill status-Paused">متوقف</span></td>
+              <td>الشهر القادم</td>
+              <td class="muted">منذ 3 س</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal" id="new-entry-modal" aria-labelledby="new-entry-title">
+    <div class="modal-head">
+      <h2 id="new-entry-title" style="margin:0;">إضافة سجل جديد</h2>
+      <button class="icon-btn" type="button" id="close-new-entry-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <form id="new-entry-form">
+      <div class="field">
+        <label for="entry-name">اسم البند</label>
+        <input class="input" id="entry-name" required placeholder="مثال: إطلاق المرحلة الجديدة">
+      </div>
+      <div class="field">
+        <label for="entry-owner">المسؤول</label>
+        <input class="input" id="entry-owner" required placeholder="مثال: سارة العلي">
+      </div>
+      <div class="field">
+        <label for="entry-status">الحالة</label>
+        <select class="select" id="entry-status">
+          <option value="نشط">نشط</option>
+          <option value="مراجعة">مراجعة</option>
+          <option value="متوقف">متوقف</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="entry-metric">القيمة أو المؤشر</label>
+        <input class="input" id="entry-metric" required placeholder="مثال: 99% أو 4,500$">
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:18px;">
+        <button class="btn-outline" type="button" id="cancel-new-entry-btn">إلغاء</button>
+        <button class="btn-solid" type="submit" id="submit-new-entry-btn">حفظ السجل</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script id="dash-data" type="application/json">{"kpis": {"7d": [{"label": "شركة بالدفعة", "value": "28", "delta": "+12.4%"}, {"label": "تمويل مستهدف", "value": "4.2M$", "delta": "+8.6%"}, {"label": "ساعة إرشاد", "value": "140", "delta": "+5.2%"}, {"label": "نمو شهري", "value": "+38%", "delta": "+14.1%"}], "30d": [{"label": "شركة بالدفعة", "value": "28 · 30ي", "delta": "+21.8%"}, {"label": "تمويل مستهدف", "value": "4.2M$ · 30ي", "delta": "+16.4%"}, {"label": "ساعة إرشاد", "value": "140 · 30ي", "delta": "+11.0%"}, {"label": "نمو شهري", "value": "+38% · 30ي", "delta": "+24.5%"}], "90d": [{"label": "شركة بالدفعة", "value": "28 · 90ي", "delta": "+38.2%"}, {"label": "تمويل مستهدف", "value": "4.2M$ · 90ي", "delta": "+29.7%"}, {"label": "ساعة إرشاد", "value": "140 · 90ي", "delta": "+19.5%"}, {"label": "نمو شهري", "value": "+38% · 90ي", "delta": "+42.0%"}]}, "chart_series": {"7d": [54, 62, 69, 74, 81, 88, 94], "30d": [46, 56, 64, 71, 79, 86, 93], "90d": [38, 48, 59, 68, 77, 87, 96]}}</script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">نبض القاهرة</strong> · قالب شركات ناشئة وتقنية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

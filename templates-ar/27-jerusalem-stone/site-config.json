@@ -1,0 +1,36 @@
+{
+  "template": "27-jerusalem-stone",
+  "category": "حجر القدس الذهبي",
+  "categoryEn": "Jerusalem Golden Stone",
+  "brandName": "حجر القدس",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "ذاكرة الحجر الذهبي وحكاية المكان في منصة ثقافية حية.",
+  "heroSubtitle": "مبادرة ثقافية ومعمارية لتوثيق المباني التاريخية، دعم الحرفيين، وإطلاق المنح البحثية والمعمارية.",
+  "colors": {
+    "--accent": "#1d4e89",
+    "--accent-2": "#c99736"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "041-obsidian-invitation",
+    "042-ink-seal",
+    "043-noir-compass",
+    "044-editorial-rule",
+    "045-amethyst-stationery",
+    "046-jade-signet",
+    "047-indigo-lapel",
+    "048-gilded-ingot",
+    "049-blue-shortcut-chip",
+    "050-forest-stamp"
+  ]
+}

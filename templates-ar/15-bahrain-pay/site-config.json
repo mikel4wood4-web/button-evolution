@@ -1,0 +1,36 @@
+{
+  "template": "15-bahrain-pay",
+  "category": "مدفوعات وتجارة رقمية",
+  "categoryEn": "Bahrain Commerce Pay",
+  "brandName": "درهم باي",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "اقبل المدفوعات الخليجية والعالمية بسطر كود واحد.",
+  "heroSubtitle": "ربط فوري مع مدى وبنفت وApple Pay، تسوية خلال 24 ساعة، ولوحة متابعة مبيعات واسترداد واضحة للتجار.",
+  "colors": {
+    "--accent": "#be123c",
+    "--accent-2": "#18181b"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "061-submit-stamp",
+    "062-violet-boarding-pass",
+    "063-premium-talisman",
+    "064-pro-activation",
+    "065-download-track",
+    "066-petal-purchase",
+    "067-violet-viewing-lens",
+    "068-document-dock",
+    "069-slate-transfer",
+    "070-transfer-frame"
+  ]
+}

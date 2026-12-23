@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="10-qatar-pearl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب لؤلؤة الخليج">
+  <title>الكروت والعناصر — لؤلؤة الخليج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Tajawal:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">ل</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">لؤلؤة الخليج</span>
+          <span class="brand-sub" data-config="category-label">لؤلؤة الخليج</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت لؤلؤة الخليج</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="يخت اللؤلؤة 85 قدماً" data-desc="تأجير خاص مع طاقم متكامل وضيافة فاخرة لرحلات الخليج." data-price="4,500 ر.ق" data-meta="4 ساعات">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="110" cy="80" r="46" fill="#7a1632" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#c49a45" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">يخت</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ يخت اللؤلؤة 85 قدماً" data-fav-id="c1">☆</button>
+          </div>
+          <h3>يخت اللؤلؤة 85 قدماً</h3>
+          <p class="muted" style="font-size:0.92rem;">تأجير خاص مع طاقم متكامل وضيافة فاخرة لرحلات الخليج.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">4,500 ر.ق</div>
+              <div class="muted" style="font-size:0.78rem;">4 ساعات</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="مرسى سنوي لكبار الشخصيات" data-desc="خدمة وقود ومياه وكهرباء وحراسة 24 ساعة مع صالة خاصة." data-price="48,000 ر.ق" data-meta="سنوياً">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#7a1632" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#7a1632" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">مرسى</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ مرسى سنوي لكبار الشخصيات" data-fav-id="c2">☆</button>
+          </div>
+          <h3>مرسى سنوي لكبار الشخصيات</h3>
+          <p class="muted" style="font-size:0.92rem;">خدمة وقود ومياه وكهرباء وحراسة 24 ساعة مع صالة خاصة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">48,000 ر.ق</div>
+              <div class="muted" style="font-size:0.78rem;">سنوياً</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="اعتماد العلم الأزرق" data-desc="معايير بيئية وملاحية عالمية لنظافة المياه وسلامة الإبحار." data-price="100%" data-meta="معتمد">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><polygon points="160,26 232,126 88,126" fill="#c49a45" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#7a1632" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">سلامة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ اعتماد العلم الأزرق" data-fav-id="c3">☆</button>
+          </div>
+          <h3>اعتماد العلم الأزرق</h3>
+          <p class="muted" style="font-size:0.92rem;">معايير بيئية وملاحية عالمية لنظافة المياه وسلامة الإبحار.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">100%</div>
+              <div class="muted" style="font-size:0.78rem;">معتمد</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="حمد الكواري" data-desc="كبير القباطنة — خبرة 20 عاماً في الملاحة البحرية بالخليج." data-price="في المرسى" data-meta="الدوحة">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><circle cx="120" cy="78" r="34" fill="#7a1632" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#c49a45" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">قبطان</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ حمد الكواري" data-fav-id="c4">☆</button>
+          </div>
+          <h3>حمد الكواري</h3>
+          <p class="muted" style="font-size:0.92rem;">كبير القباطنة — خبرة 20 عاماً في الملاحة البحرية بالخليج.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">في المرسى</div>
+              <div class="muted" style="font-size:0.78rem;">الدوحة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="عضوية نادي المارينا" data-desc="دخول غير محدود للشاطئ الخاص وأولوية حجز اليخوت والمطاعم." data-price="12,000 ر.ق" data-meta="سنوياً">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#7a1632" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#c49a45" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#7a1632" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">نادي</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ عضوية نادي المارينا" data-fav-id="c5">☆</button>
+          </div>
+          <h3>عضوية نادي المارينا</h3>
+          <p class="muted" style="font-size:0.92rem;">دخول غير محدود للشاطئ الخاص وأولوية حجز اليخوت والمطاعم.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">12,000 ر.ق</div>
+              <div class="muted" style="font-size:0.78rem;">سنوياً</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="مريم المهندي" data-desc="مديرة الكونسيرج البحري — تنسيق الرحلات والمناسبات الخاصة." data-price="متصلة" data-meta="اللؤلؤة">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#eef1f6"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#c49a45" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#7a1632"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ضيافة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ مريم المهندي" data-fav-id="c6">☆</button>
+          </div>
+          <h3>مريم المهندي</h3>
+          <p class="muted" style="font-size:0.92rem;">مديرة الكونسيرج البحري — تنسيق الرحلات والمناسبات الخاصة.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصلة</div>
+              <div class="muted" style="font-size:0.78rem;">اللؤلؤة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-041-obsidian-invitation" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#041 Obsidian invitation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-042-ink-seal" type="button"><span class="be-label">Hover over me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#042 Ink seal</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-043-noir-compass" type="button"><span class="be-label">Explorar</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#043 Noir compass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-044-editorial-rule" type="button"><span class="be-label">Hover this button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#044 Editorial rule</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-045-amethyst-stationery" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#045 Amethyst stationery</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-046-jade-signet" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#046 Jade signet</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-047-indigo-lapel" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#047 Indigo lapel</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-048-gilded-ingot" type="button"><span class="be-label">Golden button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#048 Gilded ingot</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-049-blue-shortcut-chip" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#049 Blue shortcut chip</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-050-forest-stamp" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#050 Forest stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">لؤلؤة الخليج</strong> · قالب لؤلؤة الخليج العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

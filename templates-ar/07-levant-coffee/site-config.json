@@ -1,0 +1,36 @@
+{
+  "template": "07-levant-coffee",
+  "category": "قهوة ومحمصة مختصة",
+  "categoryEn": "Specialty Coffee Roastery",
+  "brandName": "قهوة الصباح",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "تحميص يومي طازج يبدأ منه صباحك بكل شغف.",
+  "heroSubtitle": "قالب متكامل للمحامص والمقاهي المختصة، يدعم الاشتراكات الشهرية، تتبع دفعات التحميص، وطلبات الجملة.",
+  "colors": {
+    "--accent": "#6f3c1e",
+    "--accent-2": "#3b6e4c"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "021-berry-rocker",
+    "022-porcelain-saddle",
+    "023-tilted-graphite",
+    "024-iridescent-slab",
+    "025-ceramic-blue-cap",
+    "026-winter-tram",
+    "027-safety-mushroom",
+    "028-ivory-return-key",
+    "029-inset-porcelain-well",
+    "030-candy-green-lever"
+  ]
+}

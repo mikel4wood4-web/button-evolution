@@ -1,0 +1,36 @@
+{
+  "template": "23-arab-cinema",
+  "category": "سينما وأفلام عربية",
+  "categoryEn": "Arab Cinema Streaming",
+  "brandName": "دار السينما",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "أجمل الأفلام العربية والوثائقية بجودة صالات العرض.",
+  "heroSubtitle": "مكتبة منتقاة من السينما العربية المستقلة والكلاسيكيات المرممة، مع حجز العروض الأولى ونقاشات المخرجين.",
+  "colors": {
+    "--accent": "#e11d48",
+    "--accent-2": "#eab308"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "051-switchline",
+    "052-ink-curtain",
+    "053-wave-basin",
+    "054-sky-carriage",
+    "055-violet-concierge",
+    "056-festival-hinge",
+    "057-greeting-rail",
+    "058-tangerine-fan",
+    "059-code-shutter",
+    "060-magenta-spring"
+  ]
+}

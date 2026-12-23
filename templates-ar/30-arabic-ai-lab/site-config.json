@@ -1,0 +1,36 @@
+{
+  "template": "30-arabic-ai-lab",
+  "category": "مختبر ذكاء اصطناعي عربي",
+  "categoryEn": "Arabic AI & LLM Lab",
+  "brandName": "مختبر ذكاء",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "ذكاء اصطناعي يفهم العربية الفصحى واللهجات بدقة فائقة.",
+  "heroSubtitle": "واجهات برمجية فائقة السرعة، تدريب نماذج مخصصة للمؤسسات، ولوحة مراقبة استهلاك التوكنات والأداء.",
+  "colors": {
+    "--accent": "#38bdf8",
+    "--accent-2": "#10b981"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "001-prismatic-capsule",
+    "002-crimson-interlock",
+    "003-ion-latch",
+    "004-signal-brackets",
+    "005-halo-power",
+    "006-aurora-sign-up",
+    "007-night-orbit",
+    "008-phosphor-copy",
+    "009-mirror-tube",
+    "010-rose-filament"
+  ]
+}

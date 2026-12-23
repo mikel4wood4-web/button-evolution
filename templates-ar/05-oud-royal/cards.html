@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-template="05-oud-royal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="كروت تفاعلية و10 أزرار Evolution لقالب ديوان العود">
+  <title>الكروت والعناصر — ديوان العود</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles/theme.css">
+  <link rel="stylesheet" href="styles/buttons.css">
+  <script defer src="scripts/buttons.js"></script>
+  <script defer src="scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">تخطّي إلى المحتوى الرئيسي</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" data-config="brand-mark">د</span>
+        <span>
+          <span class="brand-name" data-config="brand-name">ديوان العود</span>
+          <span class="brand-sub" data-config="category-label">عود وعطور ملكية</span>
+        </span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a class="nav-link" href="index.html">الرئيسية</a>
+        <a class="nav-link" href="dashboard.html">لوحة التحكم</a>
+        <a class="nav-link active" href="cards.html" aria-current="page">الكروت والعناصر</a>
+        <a class="nav-link" href="login.html">تسجيل الدخول</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="dir-toggle" type="button" aria-label="تبديل اتجاه الصفحة">LTR</button>
+        <a class="btn-outline" href="../index.html">جميع القوالب (30)</a>
+        <button class="icon-btn mobile-toggle" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+  <main id="main-content" class="container section">
+    <div class="section-head">
+      <div>
+        <span class="hero-badge">مكتبة كروت عود وعطور ملكية</span>
+        <h1>الكروت التفاعلية وعناصر الواجهة</h1>
+        <p class="muted" style="margin:0;">صفّ البطاقات حسب التصنيف، احفظ المفضلة، استعرض التفاصيل، وجرّب أزرار Evolution العشرة الحية.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+        <span class="icon-btn" id="saved-counter" aria-live="polite">★ المحفوظات: <strong id="saved-count-num">0</strong></span>
+        <label for="cards-search" class="skip-link">بحث في الكروت</label>
+        <input class="input" id="cards-search" type="search" placeholder="ابحث في الكروت..." style="width:200px;">
+      </div>
+    </div>
+
+    <div class="segmented" role="group" aria-label="تصفية الكروت" style="margin-bottom:24px;flex-wrap:wrap;">
+      <button class="seg-btn card-filter-btn" type="button" data-filter="all" aria-pressed="true">الكل (6)</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="featured" aria-pressed="false">مميز</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="metrics" aria-pressed="false">مؤشرات</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="team" aria-pressed="false">الفريق</button>
+      <button class="seg-btn card-filter-btn" type="button" data-filter="pricing" aria-pressed="false">الباقات</button>
+    </div>
+
+    <section class="grid-3" id="cards-grid" aria-label="معرض الكروت">
+      <article class="card interactive-card" data-category="featured" data-card-id="c1" data-title="دهن عود كمبودي معتّق" data-desc="تعتيق طبيعي لمدة 8 سنوات بنفحات خشبية دافئة وثبات استثنائي." data-price="1,450 ر.س" data-meta="ربع تولة">
+          <div class="card-media" data-image-slot="card-1">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="110" cy="80" r="46" fill="#d4a853" fill-opacity="0.3"/><rect x="168" y="46" width="110" height="68" rx="12" fill="#f2d694" fill-opacity="0.28"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ملكي</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ دهن عود كمبودي معتّق" data-fav-id="c1">☆</button>
+          </div>
+          <h3>دهن عود كمبودي معتّق</h3>
+          <p class="muted" style="font-size:0.92rem;">تعتيق طبيعي لمدة 8 سنوات بنفحات خشبية دافئة وثبات استثنائي.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">1,450 ر.س</div>
+              <div class="muted" style="font-size:0.78rem;">ربع تولة</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="featured" data-card-id="c2" data-title="عطر عنبر الصحراء" data-desc="مزيج العنبر الملكي والزعفران وخشب الصندل في زجاجة كريستال." data-price="640 ر.س" data-meta="100 مل">
+          <div class="card-media" data-image-slot="card-2">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="52" y="42" width="216" height="76" rx="14" fill="#d4a853" fill-opacity="0.2"/><path d="M72 96 L124 62 L176 84 L244 52" stroke="#d4a853" stroke-width="4" stroke-linecap="round"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">نيش</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ عطر عنبر الصحراء" data-fav-id="c2">☆</button>
+          </div>
+          <h3>عطر عنبر الصحراء</h3>
+          <p class="muted" style="font-size:0.92rem;">مزيج العنبر الملكي والزعفران وخشب الصندل في زجاجة كريستال.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">640 ر.س</div>
+              <div class="muted" style="font-size:0.78rem;">100 مل</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="metrics" data-card-id="c3" data-title="نسبة إعادة الشراء" data-desc="أكثر من 78% من عملائنا يعودون لاقتناء الإصدارات الموسمية." data-price="78.4%" data-meta="موثّق">
+          <div class="card-media" data-image-slot="card-3">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><polygon points="160,26 232,126 88,126" fill="#f2d694" fill-opacity="0.26"/><circle cx="160" cy="84" r="24" fill="#d4a853" fill-opacity="0.45"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ثقة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ نسبة إعادة الشراء" data-fav-id="c3">☆</button>
+          </div>
+          <h3>نسبة إعادة الشراء</h3>
+          <p class="muted" style="font-size:0.92rem;">أكثر من 78% من عملائنا يعودون لاقتناء الإصدارات الموسمية.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">78.4%</div>
+              <div class="muted" style="font-size:0.78rem;">موثّق</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c4" data-title="خالد الماجد" data-desc="خبير تركيب العطور الشرقية واختيار أندر أخشاب العود الطبيعي." data-price="في المختبر" data-meta="الرياض">
+          <div class="card-media" data-image-slot="card-4">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><circle cx="120" cy="78" r="34" fill="#d4a853" fill-opacity="0.35"/><circle cx="195" cy="78" r="34" fill="#f2d694" fill-opacity="0.35"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">عطّار</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ خالد الماجد" data-fav-id="c4">☆</button>
+          </div>
+          <h3>خالد الماجد</h3>
+          <p class="muted" style="font-size:0.92rem;">خبير تركيب العطور الشرقية واختيار أندر أخشاب العود الطبيعي.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">في المختبر</div>
+              <div class="muted" style="font-size:0.78rem;">الرياض</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="pricing" data-card-id="c5" data-title="صندوق الديوان الفاخر" data-desc="ثلاثة عطور نيش مع مبخرة نحاسية محفورة بالاسم وتوصيل مجاني." data-price="1,290 ر.س" data-meta="تغليف ملكي">
+          <div class="card-media" data-image-slot="card-5">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="64" y="38" width="56" height="84" rx="10" fill="#d4a853" fill-opacity="0.32"/><rect x="132" y="54" width="56" height="68" rx="10" fill="#f2d694" fill-opacity="0.32"/><rect x="200" y="30" width="56" height="92" rx="10" fill="#d4a853" fill-opacity="0.5"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">إهداء</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ صندوق الديوان الفاخر" data-fav-id="c5">☆</button>
+          </div>
+          <h3>صندوق الديوان الفاخر</h3>
+          <p class="muted" style="font-size:0.92rem;">ثلاثة عطور نيش مع مبخرة نحاسية محفورة بالاسم وتوصيل مجاني.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">1,290 ر.س</div>
+              <div class="muted" style="font-size:0.78rem;">تغليف ملكي</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+<article class="card interactive-card" data-category="team" data-card-id="c6" data-title="مها الدوسري" data-desc="مديرة تجربة كبار الشخصيات — تنسيق هدايا المناسبات الرسمية." data-price="متصلة" data-meta="دبي">
+          <div class="card-media" data-image-slot="card-6">
+            <svg class="card-media-svg" viewBox="0 0 320 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="320" height="156" fill="#141d2e"/><rect x="56" y="46" width="208" height="68" rx="34" fill="#f2d694" fill-opacity="0.22"/><circle cx="104" cy="80" r="22" fill="#d4a853"/></svg>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <span class="tag" style="margin:0;">ضيافة</span>
+            <button class="icon-btn fav-btn" type="button" aria-pressed="false" aria-label="حفظ مها الدوسري" data-fav-id="c6">☆</button>
+          </div>
+          <h3>مها الدوسري</h3>
+          <p class="muted" style="font-size:0.92rem;">مديرة تجربة كبار الشخصيات — تنسيق هدايا المناسبات الرسمية.</p>
+          <div class="card-foot">
+            <div>
+              <div class="card-price">متصلة</div>
+              <div class="muted" style="font-size:0.78rem;">دبي</div>
+            </div>
+            <button class="btn-outline quick-view-btn" type="button">معاينة سريعة</button>
+          </div>
+        </article>
+    </section>
+
+    <section class="section" style="padding-bottom:0;">
+      <div class="section-head">
+        <div>
+          <h2>أزرار Evolution المدمجة في هذا القالب (10 أزرار)</h2>
+          <p class="muted" style="margin:0;">أزرار حية ومستقلة بدون مكتبات خارجية جاهزة للنسخ والاستخدام المباشر.</p>
+        </div>
+      </div>
+      <div class="btn-stage-grid" id="evolution-buttons-grid">
+        <div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-041-obsidian-invitation" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#041 Obsidian invitation</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-042-ink-seal" type="button"><span class="be-label">Hover over me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#042 Ink seal</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-043-noir-compass" type="button"><span class="be-label">Explorar</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#043 Noir compass</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#191b28;" dir="ltr">
+            <button class="be-044-editorial-rule" type="button"><span class="be-label">Hover this button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#044 Editorial rule</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-045-amethyst-stationery" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#045 Amethyst stationery</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-046-jade-signet" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#046 Jade signet</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-047-indigo-lapel" type="button"><span class="be-label">Hover me</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#047 Indigo lapel</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-048-gilded-ingot" type="button"><span class="be-label">Golden button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#048 Gilded ingot</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-049-blue-shortcut-chip" type="button"><span class="be-label">Get started</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#049 Blue shortcut chip</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+<div class="btn-stage-card">
+          <div class="btn-stage-canvas" style="background:#e7e8ed;" dir="ltr">
+            <button class="be-050-forest-stamp" type="button"><span class="be-label">Button</span></button>
+          </div>
+          <div class="btn-stage-meta">
+            <strong>#050 Forest stamp</strong>
+            <span class="muted">Evolution</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal" id="card-detail-modal" aria-labelledby="detail-modal-title">
+    <div class="modal-head">
+      <h2 id="detail-modal-title" style="margin:0;">تفاصيل البطاقة</h2>
+      <button class="icon-btn" type="button" id="close-detail-btn" aria-label="إغلاق">✕</button>
+    </div>
+    <p id="detail-modal-desc" class="muted"></p>
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:var(--radius-sm);background:var(--surface-2);margin:16px 0;">
+      <strong id="detail-modal-price"></strong>
+      <span id="detail-modal-meta" class="muted"></span>
+    </div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;">
+      <button class="btn-outline" type="button" id="close-detail-btn-2">إغلاق</button>
+      <a class="btn-solid" href="login.html">متابعة</a>
+    </div>
+  </dialog>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong data-config="brand-name">ديوان العود</strong> · قالب عود وعطور ملكية العربي</span>
+      <span>مبني ضمن Button Evolution بواسطة ZoZoPeak · HTML/CSS/JS خالص</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

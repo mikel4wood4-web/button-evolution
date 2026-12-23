@@ -1,0 +1,36 @@
+{
+  "template": "22-mena-esports",
+  "category": "بطولات وألعاب Esports",
+  "categoryEn": "MENA Esports Arena",
+  "brandName": "ساحة الأبطال",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "نافس أقوى الفرق العربية في بطولات بجوائز فورية.",
+  "heroSubtitle": "خوادم إقليمية ببنغ منخفض، لوحات صدارة حية، وتسجيل فرق فوري بتصميم تكتيكي مستوحى من ساحات البطولات.",
+  "colors": {
+    "--accent": "#22d388",
+    "--accent-2": "#38bdf8"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "071-purple-circuit-gate",
+    "072-arcade-ignition",
+    "073-retro-cartridge",
+    "074-hazard-race-pedal",
+    "075-voxel-console",
+    "076-spectral-terminal",
+    "077-warp-conduit",
+    "078-crosshair-launch",
+    "079-glitch-split",
+    "080-pixel-blue-relay"
+  ]
+}

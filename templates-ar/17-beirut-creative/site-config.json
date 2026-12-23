@@ -1,0 +1,36 @@
+{
+  "template": "17-beirut-creative",
+  "category": "وكالة إبداعية جريئة",
+  "categoryEn": "Beirut Creative Agency",
+  "brandName": "استوديو بيروت",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "نصنع هويات عربية جريئة لا تُنسى من النظرة الأولى.",
+  "heroSubtitle": "وكالة تصميم وإعلان متكاملة لإطلاق العلامات التجارية، الحملات الإبداعية، وتجارب الويب غير التقليدية.",
+  "colors": {
+    "--accent": "#d91b6b",
+    "--accent-2": "#09090b"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "081-heart-keepsake",
+    "082-chromatic-signature",
+    "083-paper-cascade",
+    "084-embossed-slate",
+    "085-peek-orbit",
+    "086-origami-hinge",
+    "087-pocket-file",
+    "088-sunbeam-wink",
+    "089-holographic-fold",
+    "090-golden-bell"
+  ]
+}

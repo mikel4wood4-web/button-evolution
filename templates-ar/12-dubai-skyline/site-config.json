@@ -1,0 +1,36 @@
+{
+  "template": "12-dubai-skyline",
+  "category": "عقارات وأفق دبي",
+  "categoryEn": "Dubai Luxury Real Estate",
+  "brandName": "أفق دبي",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "استثمر في أرقى الأبراج والفلل المطلة على الأفق.",
+  "heroSubtitle": "استكشف المخططات الحصرية، قارن العوائد الإيجارية، واحجز جولاتك الخاصة مع مستشاري العقار المعتمدين.",
+  "colors": {
+    "--accent": "#60a5fa",
+    "--accent-2": "#e2b857"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "011-sapphire-lens",
+    "012-charge-chamber",
+    "013-liquid-bloom",
+    "014-ruby-frost-tooltip",
+    "015-ice-tile",
+    "016-tidal-capsule",
+    "017-smoked-prism",
+    "018-cobalt-orb",
+    "019-aqua-aperture",
+    "020-crystal-cell"
+  ]
+}

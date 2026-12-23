@@ -1,0 +1,36 @@
+{
+  "template": "26-neom-future",
+  "category": "مدن ذكية ومستقبل",
+  "categoryEn": "Future Smart Cities",
+  "brandName": "أفق المستقبل",
+  "dir": "rtl",
+  "lang": "ar",
+  "heroTitle": "نبني مدناً عربية خالية من الكربون تعمل بالذكاء والطاقة المتجددة.",
+  "heroSubtitle": "مراقبة شبكات الهيدروجين الأخضر، النقل الذاتي، وكفاءة المباني الذكية من منصة قيادة مستقبلية.",
+  "colors": {
+    "--accent": "#2dd4bf",
+    "--accent-2": "#38bdf8"
+  },
+  "images": {
+    "hero": "",
+    "login": "",
+    "card-1": "",
+    "card-2": "",
+    "card-3": "",
+    "card-4": "",
+    "card-5": "",
+    "card-6": ""
+  },
+  "includedButtons": [
+    "001-prismatic-capsule",
+    "002-crimson-interlock",
+    "003-ion-latch",
+    "004-signal-brackets",
+    "005-halo-power",
+    "006-aurora-sign-up",
+    "007-night-orbit",
+    "008-phosphor-copy",
+    "009-mirror-tube",
+    "010-rose-filament"
+  ]
+}

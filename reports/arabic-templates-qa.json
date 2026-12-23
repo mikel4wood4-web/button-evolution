@@ -1,0 +1,2955 @@
+{
+  "hub": {
+    "status": 200,
+    "cards": 30,
+    "errors": [],
+    "pass": true
+  },
+  "templates": {
+    "01-damascus-yasmin": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "02-andalus-mosaic": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "03-najd-heritage": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "04-palmyra-stone": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "05-oud-royal": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "06-moroccan-zellige": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "07-levant-coffee": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "08-diwani-calligraphy": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "09-petra-rose": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "10-qatar-pearl": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "11-riyadh-fintech": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "12-dubai-skyline": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "13-cairo-startup": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "14-amman-cloud": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "15-bahrain-pay": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "16-kuwait-logistics": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "17-beirut-creative": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "18-muscat-wellness": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "19-tunis-mediterranean": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "20-aleppo-craft": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "21-arabic-academy": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "22-mena-esports": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "23-arab-cinema": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "24-arabic-podcast": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "25-sharjah-books": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "26-neom-future": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "27-jerusalem-stone": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "28-souq-express": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "29-medical-shifa": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    },
+    "30-arabic-ai-lab": {
+      "index.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "estimator_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "dashboard.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "range_works": true,
+            "filter_works": true,
+            "modal_add_works": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "login.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "validation_error": true,
+            "pw_toggle": true,
+            "login_success": true,
+            "signup_tab": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      },
+      "cards.html": {
+        "desktop": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {
+            "is_rtl": true,
+            "is_ar": true,
+            "card_filter": true,
+            "bookmark": true,
+            "quick_view": true,
+            "ten_buttons": true
+          },
+          "pass": true
+        },
+        "mobile": {
+          "status": 200,
+          "h1": 1,
+          "overflow": false,
+          "errors": [],
+          "interactive": {},
+          "pass": true
+        }
+      }
+    }
+  },
+  "summary": {
+    "total": 240,
+    "passed": 240,
+    "failed": 0
+  }
+}
