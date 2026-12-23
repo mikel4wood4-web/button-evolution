@@ -6,7 +6,7 @@
 
 ![Ten selected real before-and-after comparisons](previews/top-ten-comparisons.webp)
 
-[Open the interactive gallery | افتح المعرض المباشر](https://yazanzozopeak.github.io/button-evolution/) · [Open 30 Website Templates | افتح قوالب المواقع الـ 30](https://yazanzozopeak.github.io/button-evolution/templates/) · [Download all designs (ZIP) | تحميل الكل](downloads/button-evolution.zip)
+[Open the interactive gallery | افتح المعرض المباشر](https://yazanzozopeak.github.io/button-evolution/) · [Open 30 Website Templates | افتح قوالب المواقع الـ 30](https://yazanzozopeak.github.io/button-evolution/templates/) · [30 Unique Arabic Templates (RTL) | 30 قالباً عربياً فريداً](https://yazanzozopeak.github.io/button-evolution/templates-ar/) · [Download all designs (ZIP) | تحميل الكل](downloads/button-evolution.zip)
 
 Original and Evolution sit side by side. Try them, change the label or background, switch light/dark, copy HTML/CSS/JS, or download each pair. Each branch contains only its own ten comparisons and supporting files, ready to integrate. No React or external libraries are required for the Evolution buttons.
 
@@ -242,6 +242,136 @@ This repository includes **30 complete, distinct, standalone 4-page interactive 
 
 ---
 
+## 30 Unique Native-Arabic RTL Templates (120 Pages) | 30 قالباً عربياً فريداً (120 صفحة RTL)
+
+**[Open Live Arabic Gallery (30 Templates) | افتح المعرض العربي المباشر (30 قالباً)](https://yazanzozopeak.github.io/button-evolution/templates-ar/)** · [Arabic Branch Guide | دليل الفرع العربي](templates-ar/README.md)
+
+30 standalone native-Arabic (`lang="ar" dir="rtl"`) 4-page website templates with dedicated Arabic typography, unique regional & modern design systems, and live preview links for every page.
+
+30 قالب موقع عربي أصيل ومستقل (`RTL`) بـ 4 صفحات تفاعلية لكل تصميم مع روابط معاينة مباشرة لجميع الصفحات.
+
+### AR-01 · ياسمين الشام — عمارة دمشقية (Damascus Architecture)
+![ياسمين الشام — عمارة دمشقية](previews/templates-ar/01-damascus-yasmin.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/01-damascus-yasmin/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/01-damascus-yasmin/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/01-damascus-yasmin/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/01-damascus-yasmin/cards.html) · [Source](templates-ar/01-damascus-yasmin/)
+
+### AR-02 · زخرف الأندلس — فسيفساء أندلسية (Andalusian Mosaic)
+![زخرف الأندلس — فسيفساء أندلسية](previews/templates-ar/02-andalus-mosaic.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/02-andalus-mosaic/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/02-andalus-mosaic/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/02-andalus-mosaic/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/02-andalus-mosaic/cards.html) · [Source](templates-ar/02-andalus-mosaic/)
+
+### AR-03 · أصالة نجد — أصالة نجد (Najd Mud Heritage)
+![أصالة نجد — أصالة نجد](previews/templates-ar/03-najd-heritage.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/03-najd-heritage/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/03-najd-heritage/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/03-najd-heritage/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/03-najd-heritage/cards.html) · [Source](templates-ar/03-najd-heritage/)
+
+### AR-04 · أعمدة تدمر — حجر تدمر العتيق (Palmyra Limestone)
+![أعمدة تدمر — حجر تدمر العتيق](previews/templates-ar/04-palmyra-stone.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/04-palmyra-stone/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/04-palmyra-stone/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/04-palmyra-stone/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/04-palmyra-stone/cards.html) · [Source](templates-ar/04-palmyra-stone/)
+
+### AR-05 · ديوان العود — عود وعطور ملكية (Royal Oud & Perfumery)
+![ديوان العود — عود وعطور ملكية](previews/templates-ar/05-oud-royal.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/05-oud-royal/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/05-oud-royal/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/05-oud-royal/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/05-oud-royal/cards.html) · [Source](templates-ar/05-oud-royal/)
+
+### AR-06 · زليج فاس — زليج فاس المغربي (Moroccan Zellige)
+![زليج فاس — زليج فاس المغربي](previews/templates-ar/06-moroccan-zellige.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/06-moroccan-zellige/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/06-moroccan-zellige/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/06-moroccan-zellige/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/06-moroccan-zellige/cards.html) · [Source](templates-ar/06-moroccan-zellige/)
+
+### AR-07 · قهوة الصباح — قهوة ومحمصة مختصة (Specialty Coffee Roastery)
+![قهوة الصباح — قهوة ومحمصة مختصة](previews/templates-ar/07-levant-coffee.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/07-levant-coffee/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/07-levant-coffee/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/07-levant-coffee/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/07-levant-coffee/cards.html) · [Source](templates-ar/07-levant-coffee/)
+
+### AR-08 · مرسم الخط — مرسم الخط العربي (Arabic Calligraphy Atelier)
+![مرسم الخط — مرسم الخط العربي](previews/templates-ar/08-diwani-calligraphy.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/08-diwani-calligraphy/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/08-diwani-calligraphy/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/08-diwani-calligraphy/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/08-diwani-calligraphy/cards.html) · [Source](templates-ar/08-diwani-calligraphy/)
+
+### AR-09 · المدينة الوردية — المدينة الوردية (Petra Rose Sandstone)
+![المدينة الوردية — المدينة الوردية](previews/templates-ar/09-petra-rose.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/09-petra-rose/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/09-petra-rose/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/09-petra-rose/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/09-petra-rose/cards.html) · [Source](templates-ar/09-petra-rose/)
+
+### AR-10 · لؤلؤة الخليج — لؤلؤة الخليج (Gulf Pearl Luxury)
+![لؤلؤة الخليج — لؤلؤة الخليج](previews/templates-ar/10-qatar-pearl.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/10-qatar-pearl/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/10-qatar-pearl/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/10-qatar-pearl/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/10-qatar-pearl/cards.html) · [Source](templates-ar/10-qatar-pearl/)
+
+### AR-11 · مدى المالية — فينتك وبنك رقمي (Riyadh Digital Fintech)
+![مدى المالية — فينتك وبنك رقمي](previews/templates-ar/11-riyadh-fintech.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/11-riyadh-fintech/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/11-riyadh-fintech/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/11-riyadh-fintech/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/11-riyadh-fintech/cards.html) · [Source](templates-ar/11-riyadh-fintech/)
+
+### AR-12 · أفق دبي — عقارات وأفق دبي (Dubai Luxury Real Estate)
+![أفق دبي — عقارات وأفق دبي](previews/templates-ar/12-dubai-skyline.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/12-dubai-skyline/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/12-dubai-skyline/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/12-dubai-skyline/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/12-dubai-skyline/cards.html) · [Source](templates-ar/12-dubai-skyline/)
+
+### AR-13 · نبض القاهرة — شركات ناشئة وتقنية (Cairo Startup Hub)
+![نبض القاهرة — شركات ناشئة وتقنية](previews/templates-ar/13-cairo-startup.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/13-cairo-startup/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/13-cairo-startup/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/13-cairo-startup/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/13-cairo-startup/cards.html) · [Source](templates-ar/13-cairo-startup/)
+
+### AR-14 · سحابة عمّان — سحابة ومنصة SaaS (Amman Cloud SaaS)
+![سحابة عمّان — سحابة ومنصة SaaS](previews/templates-ar/14-amman-cloud.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/14-amman-cloud/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/14-amman-cloud/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/14-amman-cloud/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/14-amman-cloud/cards.html) · [Source](templates-ar/14-amman-cloud/)
+
+### AR-15 · درهم باي — مدفوعات وتجارة رقمية (Bahrain Commerce Pay)
+![درهم باي — مدفوعات وتجارة رقمية](previews/templates-ar/15-bahrain-pay.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/15-bahrain-pay/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/15-bahrain-pay/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/15-bahrain-pay/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/15-bahrain-pay/cards.html) · [Source](templates-ar/15-bahrain-pay/)
+
+### AR-16 · مسار الخليج — شحن ولوجستيات ذكية (Gulf Smart Logistics)
+![مسار الخليج — شحن ولوجستيات ذكية](previews/templates-ar/16-kuwait-logistics.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/16-kuwait-logistics/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/16-kuwait-logistics/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/16-kuwait-logistics/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/16-kuwait-logistics/cards.html) · [Source](templates-ar/16-kuwait-logistics/)
+
+### AR-17 · استوديو بيروت — وكالة إبداعية جريئة (Beirut Creative Agency)
+![استوديو بيروت — وكالة إبداعية جريئة](previews/templates-ar/17-beirut-creative.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/17-beirut-creative/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/17-beirut-creative/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/17-beirut-creative/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/17-beirut-creative/cards.html) · [Source](templates-ar/17-beirut-creative/)
+
+### AR-18 · واحة مسقط — واحة صحة وعافية (Muscat Calm Wellness)
+![واحة مسقط — واحة صحة وعافية](previews/templates-ar/18-muscat-wellness.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/18-muscat-wellness/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/18-muscat-wellness/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/18-muscat-wellness/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/18-muscat-wellness/cards.html) · [Source](templates-ar/18-muscat-wellness/)
+
+### AR-19 · أزرق قرطاج — أزرق قرطاج المتوسطي (Carthage Mediterranean Blue)
+![أزرق قرطاج — أزرق قرطاج المتوسطي](previews/templates-ar/19-tunis-mediterranean.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/19-tunis-mediterranean/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/19-tunis-mediterranean/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/19-tunis-mediterranean/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/19-tunis-mediterranean/cards.html) · [Source](templates-ar/19-tunis-mediterranean/)
+
+### AR-20 · حرفة حلب — حرفة حلب الطبيعية (Aleppo Olive Craft)
+![حرفة حلب — حرفة حلب الطبيعية](previews/templates-ar/20-aleppo-craft.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/20-aleppo-craft/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/20-aleppo-craft/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/20-aleppo-craft/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/20-aleppo-craft/cards.html) · [Source](templates-ar/20-aleppo-craft/)
+
+### AR-21 · منصة إقرأ — أكاديمية تعليم إلكتروني (Arabic E-Learning Academy)
+![منصة إقرأ — أكاديمية تعليم إلكتروني](previews/templates-ar/21-arabic-academy.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/21-arabic-academy/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/21-arabic-academy/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/21-arabic-academy/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/21-arabic-academy/cards.html) · [Source](templates-ar/21-arabic-academy/)
+
+### AR-22 · ساحة الأبطال — بطولات وألعاب Esports (MENA Esports Arena)
+![ساحة الأبطال — بطولات وألعاب Esports](previews/templates-ar/22-mena-esports.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/22-mena-esports/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/22-mena-esports/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/22-mena-esports/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/22-mena-esports/cards.html) · [Source](templates-ar/22-mena-esports/)
+
+### AR-23 · دار السينما — سينما وأفلام عربية (Arab Cinema Streaming)
+![دار السينما — سينما وأفلام عربية](previews/templates-ar/23-arab-cinema.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/23-arab-cinema/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/23-arab-cinema/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/23-arab-cinema/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/23-arab-cinema/cards.html) · [Source](templates-ar/23-arab-cinema/)
+
+### AR-24 · إذاعة صدى — بودكاست وكتب صوتية (Arabic Podcast & Audio)
+![إذاعة صدى — بودكاست وكتب صوتية](previews/templates-ar/24-arabic-podcast.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/24-arabic-podcast/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/24-arabic-podcast/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/24-arabic-podcast/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/24-arabic-podcast/cards.html) · [Source](templates-ar/24-arabic-podcast/)
+
+### AR-25 · دار الحكمة — دار نشر ومعرض كتاب (Sharjah Book & Publishing)
+![دار الحكمة — دار نشر ومعرض كتاب](previews/templates-ar/25-sharjah-books.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/25-sharjah-books/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/25-sharjah-books/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/25-sharjah-books/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/25-sharjah-books/cards.html) · [Source](templates-ar/25-sharjah-books/)
+
+### AR-26 · أفق المستقبل — مدن ذكية ومستقبل (Future Smart Cities)
+![أفق المستقبل — مدن ذكية ومستقبل](previews/templates-ar/26-neom-future.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/26-neom-future/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/26-neom-future/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/26-neom-future/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/26-neom-future/cards.html) · [Source](templates-ar/26-neom-future/)
+
+### AR-27 · حجر القدس — حجر القدس الذهبي (Jerusalem Golden Stone)
+![حجر القدس — حجر القدس الذهبي](previews/templates-ar/27-jerusalem-stone.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/27-jerusalem-stone/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/27-jerusalem-stone/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/27-jerusalem-stone/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/27-jerusalem-stone/cards.html) · [Source](templates-ar/27-jerusalem-stone/)
+
+### AR-28 · سوق إكسبرس — سوق ومتجر إلكتروني (Arab E-Commerce Marketplace)
+![سوق إكسبرس — سوق ومتجر إلكتروني](previews/templates-ar/28-souq-express.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/28-souq-express/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/28-souq-express/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/28-souq-express/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/28-souq-express/cards.html) · [Source](templates-ar/28-souq-express/)
+
+### AR-29 · عيادة شفاء — تطبيب وعيادة رقمية (Shifa Digital Clinic)
+![عيادة شفاء — تطبيب وعيادة رقمية](previews/templates-ar/29-medical-shifa.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/29-medical-shifa/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/29-medical-shifa/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/29-medical-shifa/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/29-medical-shifa/cards.html) · [Source](templates-ar/29-medical-shifa/)
+
+### AR-30 · مختبر ذكاء — مختبر ذكاء اصطناعي عربي (Arabic AI & LLM Lab)
+![مختبر ذكاء — مختبر ذكاء اصطناعي عربي](previews/templates-ar/30-arabic-ai-lab.png)
+[معاينة الرئيسية](https://yazanzozopeak.github.io/button-evolution/templates-ar/30-arabic-ai-lab/) · [لوحة التحكم](https://yazanzozopeak.github.io/button-evolution/templates-ar/30-arabic-ai-lab/dashboard.html) · [تسجيل الدخول](https://yazanzozopeak.github.io/button-evolution/templates-ar/30-arabic-ai-lab/login.html) · [الكروت](https://yazanzozopeak.github.io/button-evolution/templates-ar/30-arabic-ai-lab/cards.html) · [Source](templates-ar/30-arabic-ai-lab/)
+
+---
+
 ## How to Pull & Customize a Template | طريقة سحب وتعديل أي قالب
 
 ### Option A — Interactive AI Design Agent (`agent/`) | الطريقة الأسرع عبر وكيل التصميم
@@ -288,6 +418,7 @@ Then open `templates/23-mint-fintech/site-config.json` to customize `brandName`,
 ## Test report | تقرير الاختبارات
 
 - [Buttons QA summary / تقرير اختبارات الأزرار](reports/QA-SUMMARY.md) — 100 individual comparisons verified, 20 category × viewport tests, aggregate ZIP checked.
+- [Arabic 30 Templates QA report / تقرير اختبارات القوالب العربية الـ 30](reports/ARABIC-TEMPLATES-QA.md) — 240/240 Playwright headless Chromium checks passed across all 30 Arabic RTL templates × 4 pages × desktop & mobile viewports.
 - [Website Templates QA report / تقرير اختبارات القوالب الكاملة](reports/TEMPLATES-QA.md) — 240/240 Playwright headless Chromium checks passed across all 30 templates × 4 pages × desktop & mobile viewports.
 
 ## Related ZoZoPeak projects | مشاريع ZoZoPeak المرتبطة
