@@ -11,10 +11,12 @@ Interactive & non-interactive CLI tool that:
 """
 
 import argparse
+import html
 import json
 import re
 import shutil
 import sys
+import unicodedata
 from pathlib import Path
 
 AGENT_DIR = Path(__file__).resolve().parent.parent
@@ -48,8 +50,34 @@ def score_templates(answers, q_data):
 
 
 def slugify(text):
-    s = re.sub(r"[^a-zA-Z0-9]+", "-", text.strip().lower()).strip("-")
-    return s or "my-website"
+    # Keep letters, marks and digits of any script, so Arabic names stay distinct.
+    kept = "".join(c if unicodedata.category(c)[0] in "LMN" else " " for c in text.lower())
+    return "-".join(kept.split()) or "my-website"
+
+
+def check_output_dir(out_path, force, images=()):
+    """Refuse an --out that could destroy anything but a previous wizard result."""
+    for protected in (REPO_ROOT, Path.cwd().resolve(), Path.home().resolve()):
+        if out_path == protected or out_path in protected.parents:
+            raise SystemExit(f"Refusing to use {out_path} as output directory.")
+    for sources in (TEMPLATES_DIR, REPO_ROOT / "templates-ar"):
+        if out_path == sources or sources in out_path.parents:
+            raise SystemExit("Output directory cannot be inside the template sources.")
+    for image in images:
+        path = Path(image).expanduser().resolve()
+        if not path.is_file():
+            raise SystemExit(f"Image not found: {path}")
+        if out_path in path.parents:
+            raise SystemExit(f"Image is inside the output directory: {path}")
+    if not out_path.exists():
+        return
+    if not out_path.is_dir():
+        raise SystemExit(f"{out_path} is not a directory.")
+    if any(out_path.iterdir()) and not (force and (out_path / "site-config.json").is_file()):
+        raise SystemExit(
+            f"{out_path} is not empty. Choose another --out, or pass --force "
+            "to replace a previously generated site."
+        )
 
 
 def ask_interactive(q_data, lang="ar"):
@@ -98,12 +126,15 @@ def apply_customizations(
     hero_image=None,
     login_image=None,
     card_images=None,
+    force=False,
 ):
     src_dir = TEMPLATES_DIR / template_slug
     if not src_dir.exists():
         raise FileNotFoundError(f"Template directory not found: {src_dir}")
 
     out_path = Path(out_dir).resolve()
+    images = [p for p in (hero_image, login_image, *(card_images or [])) if p]
+    check_output_dir(out_path, force, images)
     if out_path.exists():
         shutil.rmtree(out_path)
     shutil.copytree(src_dir, out_path)
@@ -111,6 +142,7 @@ def apply_customizations(
     cfg_path = out_path / "site-config.json"
     cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
 
+    original_brand = cfg.get("brandName", "")
     if answers.get("brand_name"):
         cfg["brandName"] = answers["brand_name"].strip()
     if answers.get("hero_title"):
@@ -121,7 +153,7 @@ def apply_customizations(
         cfg["dir"] = answers["direction"]
     if answers.get("accent_color"):
         accent = answers["accent_color"].strip()
-        if re.match(r"^#[0-9a-fA-F]{3,8}$", accent):
+        if re.match(r"^#(?:[0-9a-fA-F]{3,4}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$", accent):
             cfg.setdefault("colors", {})["--accent"] = accent
 
     images_dir = out_path / "assets" / "images"
@@ -145,11 +177,14 @@ def apply_customizations(
         text = html_file.read_text(encoding="utf-8")
         if cfg["dir"] == "rtl":
             text = text.replace('lang="en" dir="ltr"', 'lang="ar" dir="rtl"')
-        if answers.get("brand_name"):
-            brand = answers["brand_name"].strip()
+        if answers.get("brand_name") and original_brand:
+            # Swap only the brand: it sits before or after the dash depending on the page.
+            new_brand = html.escape(cfg["brandName"])
             text = re.sub(
-                r"(<title>[^<]*—\s*)([^<]+)(</title>)",
-                lambda m: f"{m.group(1)}{brand}{m.group(3)}",
+                r"(<title>)(.*?)(</title>)",
+                lambda m: m.group(1)
+                + m.group(2).replace(html.escape(original_brand), new_brand)
+                + m.group(3),
                 text,
                 count=1,
             )
@@ -169,6 +204,7 @@ def main():
     parser.add_argument("--hero-image", help="Path to custom hero image")
     parser.add_argument("--login-image", help="Path to custom login showcase image")
     parser.add_argument("--card-images", nargs="*", help="Paths to up to 6 custom card images")
+    parser.add_argument("--force", action="store_true", help="Replace a previously generated site")
     args = parser.parse_args()
 
     q_data = load_questions()
@@ -188,6 +224,7 @@ def main():
         hero_image=args.hero_image,
         login_image=args.login_image,
         card_images=args.card_images,
+        force=args.force,
     )
 
     summary = {
